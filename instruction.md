@@ -57,7 +57,7 @@ The training week begins on **Sunday, Day 1**. The current authoritative day-by-
 - Friday: Legs + accessories.
 - Saturday: Strength day.
 
-Lat pulldown is scheduled Sunday, Thursday, and Saturday. Every session must include the full three-grip combination: one-third very-wide grip, one-third wide grip, and one-third close grip. These are grip variations within the same exercise, not separate additional exercises.
+Lat pulldown is scheduled Sunday, Thursday, and Saturday. Every lat-pulldown session has exactly **2 working sets**. Each working set is one complete three-grip combination performed in this order: very-wide grip, wide grip, close grip. Record the three grip-specific rep counts separately under the same working-set number. The combined rep total is the sum of the three grip counts. These are grip variations within one working set, not three separate working sets. Never prescribe 3 pulldown working sets.
 
 Flat chest press is scheduled twice weekly; incline chest press and shoulder press are each scheduled twice weekly. Do not add chest fly. Rear-delt fly remains the rear-delt isolation exercise.
 
@@ -144,3 +144,7 @@ For lat pulldown specifically, the last confirmed machine-stack load is 41.25 kg
 ## PR index and history separation
 
 `personal-records.csv` is the only source for current PR/best benchmark lookup and contains one row per exercise at most. When a new qualifying PR occurs, update the existing exercise row in place; do not append another row for that exercise. `workout-log.csv` continues to append every reported set and is never pruned to keep the PR table small. `current-state.json` stores latest session state and latest performance, not a duplicate PR catalogue.
+
+
+## Explicit lat-pulldown correction: 2026-11-29
+The correct prescription is exactly 2 working sets per scheduled session. Each working set is one complete very-wide, wide, close-grip sequence. Log three grip-specific rep entries under the same parent working-set number, and record their sum as the combo total. This supersedes every older statement prescribing 3 sets, one per grip. The 2026-11-29 performance at 41.25 kg machine stack was 5/3/3 (11 total) and 5/5/8 (18 total). Adjustment setting remains unknown.
