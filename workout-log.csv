@@ -6,7 +6,7 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-10-30,Friday,Seated row,,unspecified,1,30,machine stack,10,,Machine adjustment setting unknown.
 2026-10-30,Friday,Back extension,1,unspecified,2,37.5,machine stack,10,,
 2026-10-30,Friday,Back extension,1,unspecified,3,41.25,machine stack,10,,Reported as 37.5 + 3.75.
-2026-10-30,Friday,Triceps,5,unspecified,2,35.75,uncertain,7,,Ambiguous user notation; previous assistant interpreted as 35.75 kg, not confirmed.
+2026-10-30,Friday,Triceps,5,unspecified,2,35.75,uncertain,7,,"Ambiguous user notation; previous assistant interpreted as 35.75 kg, not confirmed."
 2026-10-30,Friday,Rear-delt fly,5,unspecified,2,30,machine stack,10,,
 2026-10-30,Friday,Biceps curl,5,unspecified,2,30,machine stack,10,,
 2026-10-30,Friday,Rear-delt fly,5,unspecified,3,37.5,machine stack,6,,
