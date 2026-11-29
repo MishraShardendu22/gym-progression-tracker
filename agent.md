@@ -65,12 +65,7 @@ Wednesday is fully off. Do not add any movement to Wednesday.
 
 ### Lat-pulldown grip sequence
 
-Every lat-pulldown session (Sunday, Thursday, Saturday) must contain all three grips, divided as evenly as practical:
-- one-third very-wide grip;
-- one-third wide grip;
-- one-third close grip.
-
-This is one exercise with three grip variations, not three separate exercises. Never omit the combination.
+Every lat-pulldown session (Sunday, Thursday, Saturday) has exactly **2 working sets**. Each working set is one complete sequence in this order: very-wide, wide, close. Log each grip's reps as a sub-entry under the same working-set number, and record the combined total as the sum of those three counts. The grips are not separate working sets. Do not prescribe 3 pulldown working sets.
 
 ### Working sets and failure
 
@@ -167,3 +162,7 @@ Before writing "load unknown" or asking the user for a load, inspect earlier row
 
 ### PR index maintenance
 Read `personal-records.csv` directly for PR lookup. Keep one row per exercise and overwrite that row only when a new qualifying PR is achieved. Do not rebuild or append a PR history. Use `workout-log.csv` and dated session notes for historical progression and all individual sets. `current-state.json` must not contain a second PR catalogue.
+
+
+## Explicit lat-pulldown correction (2026-11-29)
+Exactly 2 combo working sets per session. Each combo is one sequence of very-wide, wide, close grips. Record each grip's reps as sub-entries under the parent set and sum them for the combo total. This overrides any conflicting older instructions in this file or automation prompt.
