@@ -114,3 +114,12 @@ See `personal-records.csv` for current PRs, `workout-log.csv` for complete set-l
 - Deadlift: 60 kg reported; repetitions, set count, and load basis not supplied.
 - Farmer's carry: 22.5 kg for 3 sets; per-hand basis unconfirmed.
 - Side-lying leg raise: 15 kg reported; repetitions not supplied.
+
+
+## Latest session update: 2026-11-29
+- Chest press setting 3: 33.75 kg x 14 (rep count ambiguous, message also included '10 reps') and 37.5 kg x 11. The 37.5 kg x 11 set establishes a new qualifying load PR.
+- Biceps curl setting 5: 33.75 kg x 13, then 37.5 kg x 7. New qualifying load PR: 33.75 kg x 13.
+- Triceps setting 5: 37.5 kg x 8 and x 6; both below the 10-rep load threshold.
+- Seated cable row: 45 kg x 12, then 48.75 kg with repetitions not reported. New qualifying load PR: 45 kg x 12. Machine setting remains unknown.
+- Lat pulldown: 41.25 kg machine stack for exactly 2 combo working sets. Very-wide/wide/close reps were 5/3/3 (11 total) and 5/5/8 (18 total). Machine setting remains unknown.
+- Lat-pulldown rule: 2 working sets total, each one complete very-wide/wide/close sequence. Three grip sub-entries belong to one working set.
