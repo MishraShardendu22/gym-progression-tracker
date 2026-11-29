@@ -219,3 +219,13 @@ The user confirmed that all six lat-pulldown sets reported on 2026-11-27 used 41
 
 ## PR index policy
 `personal-records.csv` is the single fast-lookup PR table, with one current row per exercise. Update a row in place only when that exercise establishes a new qualifying PR or best comparable benchmark. Do not append PR history or duplicate the table in `current-state.json`. Historical sets and progression remain in `workout-log.csv` and dated session notes.
+
+
+## Confirmed update: 2026-11-29 Sunday
+- Upper Body A completed. Chest press: 33.75 kg x 14 (rep count ambiguous due to conflicting '10 reps' phrase) and 37.5 kg x 11. The 37.5 kg set qualifies as a new load PR.
+- Biceps curl: 33.75 kg x 13 and 37.5 kg x 7. New qualifying load PR: 33.75 kg x 13.
+- Triceps: 37.5 kg x 8 and x 6; both below 10 reps.
+- Seated row: 45 kg x 12, then 48.75 kg with reps not reported. New qualifying load PR: 45 kg x 12.
+- Lat pulldown: 41.25 kg machine stack, two combo working sets, each very-wide/wide/close. Reps 5/3/3 (11 total) and 5/5/8 (18 total). Machine adjustment setting unknown.
+- Lat-pulldown rule correction: exactly 2 working sets per scheduled session. Each set is a three-grip sequence (very-wide, wide, close). Record each grip's reps separately under its parent combo set and sum them for the set total. This supersedes all prior instructions that prescribed 3 working sets, one per grip.
+- No reps were reported for seated-row set 2 at 48.75 kg; preserve as unknown.
