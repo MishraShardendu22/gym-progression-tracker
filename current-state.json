@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_reconstructed_from_chat": "2026-11-28",
+  "last_reconstructed_from_chat": "2026-11-29",
   "weekly_schedule": {
     "sunday": "Upper body A: flat chest press, lat pulldown (very-wide/wide/close-grip combination), seated cable row, biceps, triceps",
     "monday": "Legs + core: wide-stance leg press, calf raises, seated knee raises, standing side leg raises, Farmer's carry",
@@ -68,12 +68,12 @@
   "known_records": {
     "chest_press": {
       "machine_setting": 3,
-      "load_kg": 33.75,
+      "load_kg": 37.5,
       "reps": [
-        10,
-        7
+        14,
+        11
       ],
-      "status": "2026-11-26: 33.75 kg (30 + 3.75) x 10 and x 7."
+      "status": "2026-11-29: 33.75 kg x 14 (rep count conflicts with a second '10 reps' phrase; confirm), then 37.5 kg x 11. 37.5 kg x 11 qualifies as a new load PR."
     },
     "incline_press": {
       "machine_setting": 4,
@@ -96,24 +96,51 @@
       "machine_setting": null,
       "load_kg": 41.25,
       "load_basis": "machine stack",
-      "reps": [
-        5,
-        2,
-        2,
-        5,
-        3,
-        3
+      "working_sets": [
+        {
+          "sequence_reps": [
+            5,
+            3,
+            3
+          ],
+          "total_reps": 11,
+          "grip_order": [
+            "very-wide",
+            "wide",
+            "close"
+          ]
+        },
+        {
+          "sequence_reps": [
+            5,
+            5,
+            8
+          ],
+          "total_reps": 18,
+          "grip_order": [
+            "very-wide",
+            "wide",
+            "close"
+          ]
+        }
       ],
-      "status": "2026-11-27: two very-wide/wide/close grip sequences, reps 5/2/2 and 5/3/3. User confirmed on 2026-11-28 that all six sets used the same 41.25 kg machine-stack load as 2026-11-25. Adjustment setting remains unknown."
+      "status": "2026-11-29: 2 combo working sets at 41.25 kg machine stack; reps 5/3/3 (11 total) and 5/5/8 (18 total). Each combo includes very-wide, wide, close grips. Adjustment setting unknown."
     },
     "seated_row": {
       "machine_setting": null,
-      "load_kg": 45,
-      "reps": [
-        9,
-        9
+      "latest_sets": [
+        {
+          "load_kg": 45,
+          "reps": 12,
+          "date": "2026-11-29"
+        },
+        {
+          "load_kg": 48.75,
+          "reps": null,
+          "date": "2026-11-29"
+        }
       ],
-      "status": "2026-11-25: 45 kg x 9, then 45 kg x 9. Machine setting unknown."
+      "status": "2026-11-29: 45 kg x 12, then 48.75 kg (45 + 3.75) with reps not reported. Machine setting unknown."
     },
     "rear_delt_fly": {
       "machine_setting": 5,
@@ -128,48 +155,33 @@
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 37.5,
-          "reps": 6,
-          "date": "2026-11-27"
-        },
-        {
-          "load_kg": 30,
-          "reps": 10,
-          "date": "2026-11-26"
-        },
-        {
           "load_kg": 33.75,
-          "reps": 8,
-          "date": "2026-11-26"
+          "reps": 13,
+          "date": "2026-11-29"
+        },
+        {
+          "load_kg": 37.5,
+          "reps": 7,
+          "date": "2026-11-29"
         }
       ],
-      "status": "2026-11-27: 37.5 kg x 6, one set reported; below the 10-rep threshold."
+      "status": "2026-11-29: 33.75 kg x 13, then 37.5 kg x 7."
     },
     "triceps": {
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 33.75,
-          "reps": 11,
-          "date": "2026-11-27"
+          "load_kg": 37.5,
+          "reps": 8,
+          "date": "2026-11-29"
         },
         {
-          "load_kg": null,
-          "reps": 11,
-          "date": "2026-11-27"
-        },
-        {
-          "load_kg": 30,
-          "reps": 15,
-          "date": "2026-11-26"
-        },
-        {
-          "load_kg": 33.75,
-          "reps": 9,
-          "date": "2026-11-26"
+          "load_kg": 37.5,
+          "reps": 6,
+          "date": "2026-11-29"
         }
       ],
-      "status": "2026-11-27: 33.75 kg (30 + 3.75) x 11, then 11 reps with load not stated."
+      "status": "2026-11-29: 37.5 kg x 8 and x 6."
     },
     "abdominal_machine": {
       "machine_setting": 7,
@@ -284,7 +296,8 @@
     "2026-11-26: side-lying leg raise interpreted as 15 kg per side x 30 reps per leg; seated knee raises recorded as 75 reps with no added load reported. Farmer's carry load was 20 kg each hand; rounds were not reported.",
     "2026-11-26: pull-up count of 6 recorded as reported; number of sets/attempts not specified.",
     "2026-11-28: deadlift reported at 60 kg without reps, set count, or load basis; retained as incomplete. Farmer's carry reported as 22.5 kg for 3 sets, but per-hand basis is unconfirmed. Side-lying leg raise reported at 15 kg without reps.",
-    "2026-11-28 user confirmation: all six 2026-11-27 lat-pulldown sets used 41.25 kg machine stack, the same load as the 2026-11-25 session. The six CSV rows and session note have been corrected. The machine adjustment setting remains unknown."
+    "2026-11-28 user confirmation: all six 2026-11-27 lat-pulldown sets used 41.25 kg machine stack, the same load as the 2026-11-25 session. The six CSV rows and session note have been corrected. The machine adjustment setting remains unknown.",
+    "2026-11-29: first chest-press set at 33.75 kg has conflicting rep information (leading 14 and trailing '10 reps'); 14 provisionally stored and requires confirmation. Second seated-row set at 48.75 kg has no reported reps."
   ],
   "daily_coaching_protocol": [
     "Read instruction.md, agent.md, PROGRAM.md, current-state.json, EXERCISES.md, workout-log.csv, and relevant session notes before coaching or logging.",
@@ -300,13 +313,7 @@
     "Missing-load carry-forward: distinguish a missing load in the latest session from an unknown historical load. Search the latest prior confirmed load for that same exercise and equipment. If the user explicitly confirms that an omitted load was unchanged, apply that exact load to every affected set in the log and carry it into current-state and exercise references. Do not mark it unknown or ask again. If there is no prior confirmed load or no confirmation that it was unchanged, preserve the missing value and ask one focused clarification only when needed.",
     "PR source of truth: read personal-records.csv for the single current PR/best benchmark row per exercise. Update that row in place only when a new qualifying PR is established. Do not duplicate PR tables or PR payloads in current-state.json. Keep current-state.json for latest session state and latest confirmed performance; workout-log.csv remains the complete append-only set history."
   ],
-  "latest_session_reference": {
-    "date": "2026-11-28",
-    "day": "Saturday",
-    "split": "Legs + Shoulders + Hips",
-    "file": "sessions/2026-11-28.md",
-    "status": "Completed"
-  },
+  "latest_session_reference": "sessions/2026-11-29.md",
   "week_start_day": "Sunday",
   "active_phase": {
     "name": "Two-week return-to-training / maintenance phase",
