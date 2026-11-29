@@ -32,7 +32,7 @@ See [`personal-records.csv`](personal-records.csv) for the current PR/best bench
 | Seated row | Unknown | 45 kg × 9, 9 | Latest session 2026-11-25. |
 | Rear-delt fly | 5 | 37.5 kg × 10; 41.25 kg × 5 | Latest session 2026-11-24: 37.5 × 10, then 41.25 × 5. |
 | Biceps curl machine | 5 | 30 kg × 10; 33.75 kg × 8 | Latest session 2026-11-26. New qualifying load PR: 30 kg × 10; 33.75 kg × 8 is below the 10-rep threshold. |
-| Triceps exercise/machine | 5 | 30 kg × 15; 33.75 kg × 9 | Latest session 2026-11-26. New qualifying load PR: 30 kg × 15; 33.75 kg × 9 is below the 10-rep threshold. |
+| Triceps exercise/machine | 5 | 33.75 kg × 11; second set 11 reps at unreported load | Latest session 2026-11-27. First set establishes a qualifying load PR at 33.75 kg × 11; second-set load remains unknown. |
 | Abdominal machine | 7 | 48.75 kg × 18, 16 | Latest session 2026-11-25; 48.75 = 45 + 3.75. |
 | Back extension | 1 | 45 kg × 15, 8 | Latest session 2026-11-25. |
 | Leg press (historical stance unspecified) | 5 | 63.75 kg × 21 | Latest historical session 2026-11-03: 52.5 × 20, 60 × 21, 63.75 × 21. Stance was not recorded. |
