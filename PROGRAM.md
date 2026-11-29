@@ -61,7 +61,7 @@ Every scheduled lat-pulldown session (Sunday, Thursday, and Saturday) must use a
 2. One-third with a wide grip.
 3. One-third with a close grip.
 
-Every scheduled session has exactly 3 working sets for this exercise: Set 1 very-wide grip, Set 2 wide grip, Set 3 close grip. Use one set per grip in that exact order. These are grip variations within one lat-pulldown exercise, not three additional exercises. Do not omit a grip or replace the sequence with another format.
+Every scheduled session has exactly **2 working sets** for this exercise. Each working set is one complete combination in this order: very-wide grip, wide grip, close grip. Record grip-specific reps separately within each combination and calculate the combination total from those three counts. These are three grip variations inside one working set, not three separate working sets. Do not prescribe 3 working sets or omit a grip.
 
 Latest confirmed load history: 41.25 kg on the machine stack. The 2026-11-27 session used 41.25 kg for all six reported sets (two grip sequences), confirmed by the user on 2026-11-28. Latest reps were 5/2/2 and 5/3/3. Keep the machine adjustment setting unknown. Use the load-progression rules and latest performance when deciding the next session's starting load.
 
@@ -170,3 +170,7 @@ Record sets individually with date, exercise, current machine setting, set type 
 ## Temporary 14-day return-to-training phase
 
 See [PHASE-2026-11-22-to-2026-12-05.md](PHASE-2026-11-22-to-2026-12-05.md). The user requested training across all 14 calendar days. Wednesday 2026-11-25 and 2026-12-02 are temporary active-recovery days. This exception expires after 2026-12-05; permanent Wednesday full rest resumes 2026-12-06. Other weekday split assignments remain unchanged.
+
+
+### Lat-pulldown working-set clarification (2026-11-29)
+Exactly 2 working sets per session. Each set contains the complete very-wide/wide/close sequence. The three grip entries are sub-entries of one set, not three separate sets. This is the current authoritative interpretation.
