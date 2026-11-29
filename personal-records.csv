@@ -1,11 +1,11 @@
 exercise,pr_type,load_value,load_unit,reps_or_rounds,date,machine_setting,notes
-chest_press,load_pr,33.75,kg,10,2026-11-26,3,New qualifying load PR: 33.75 kg x 10. Second set 33.75 kg x 7.
+chest_press,load_pr,37.5,kg,11,2026-11-29,3,New qualifying load PR: 37.5 kg x 11.
 incline_press,load_pr,26.25,kg,10,2026-11-26,4,New qualifying load PR: 26.25 kg x 10; only one set reported.
 shoulder_press,load_pr,22.5,kg,18,2026-11-28,5,New qualifying load PR: 22.5 kg x 18.
-lat_pulldown,load_pr,33.75,kg,10,,,
-seated_row,load_pr,37.5,kg,10,,,
+lat_pulldown,load_pr,41.25,kg,18,2026-11-29,,Two combo-set format; second combo total 18 reps (5/5/8 very-wide/wide/close). Machine setting unknown.
+seated_row,load_pr,45,kg,12,2026-11-29,,New qualifying load PR: 45 kg x 12; machine adjustment setting unknown.
 rear_delt_fly,load_pr,37.5,kg,10,2026-11-03,5,Best confirmed set at or above the 10-rep minimum: 37.5 kg x 10. Heavier 45 kg x 5 historical and 41.25 kg x 5 on 2026-11-24 do not qualify for the 10+ rep load benchmark.
-biceps_curl,load_pr,30,kg,10,2026-11-26,5,New qualifying load PR: 30 kg x 10. Heavier 33.75 kg x 8 does not qualify for the 10-rep load benchmark.
+biceps_curl,load_pr,33.75,kg,13,2026-11-29,5,New qualifying load PR: 33.75 kg x 13.
 triceps,load_pr,33.75,kg,11,2026-11-27,5,New qualifying load PR: 33.75 kg x 11. Second set also reached 11 reps but its load was not reported.
 abdominal_machine,load_pr,45,kg,10,,7,
 back_extension,load_pr,45,kg,10,,1,
