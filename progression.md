@@ -229,3 +229,11 @@ The user confirmed that all six lat-pulldown sets reported on 2026-11-27 used 41
 - Lat pulldown: 41.25 kg machine stack, two combo working sets, each very-wide/wide/close. Reps 5/3/3 (11 total) and 5/5/8 (18 total). Machine adjustment setting unknown.
 - Lat-pulldown rule correction: exactly 2 working sets per scheduled session. Each set is a three-grip sequence (very-wide, wide, close). Record each grip's reps separately under its parent combo set and sum them for the set total. This supersedes all prior instructions that prescribed 3 working sets, one per grip.
 - No reps were reported for seated-row set 2 at 48.75 kg; preserve as unknown.
+
+
+## Confirmed update: 2026-11-30 Monday
+- Wide-stance leg press setting 5: 75 kg x 23 and x 18. New qualifying load PR: 75 kg x 23. Assess the smallest practical increase next exposure, using both sets and the user's failure-based progression rule.
+- Calf raise setting 5: 52.5 kg x 29, then 48.75 kg x 10. New qualifying load PR: 52.5 kg x 29. The second set is logged at its separately reported lower load.
+- Seated knee raises: bodyweight x 50 for two sets. The existing 75-rep best benchmark remains unchanged.
+- Standing side leg raise: 15 kg per leg x 30 reps per side for two sets. This is a standing variation and must not be conflated with side-lying hip abduction.
+- Farmer's carry: 22.5 kg each hand for two reported carries/rounds. Distance and duration were not supplied. Do not compare as a volume PR against the previous 20 kg each hand x 3-round benchmark.
