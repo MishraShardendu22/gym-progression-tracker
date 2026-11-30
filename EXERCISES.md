@@ -123,3 +123,11 @@ See `personal-records.csv` for current PRs, `workout-log.csv` for complete set-l
 - Seated cable row: 45 kg x 12, then 48.75 kg with repetitions not reported. New qualifying load PR: 45 kg x 12. Machine setting remains unknown.
 - Lat pulldown: 41.25 kg machine stack for exactly 2 combo working sets. Very-wide/wide/close reps were 5/3/3 (11 total) and 5/5/8 (18 total). Machine setting remains unknown.
 - Lat-pulldown rule: 2 working sets total, each one complete very-wide/wide/close sequence. Three grip sub-entries belong to one working set.
+
+
+## Latest session update: 2026-11-30
+- Wide-stance leg press setting 5: 75 kg x 23 and x 18. New qualifying load PR: 75 kg x 23.
+- Calf raise setting 5: 52.5 kg x 29, then 48.75 kg x 10. New qualifying load PR: 52.5 kg x 29.
+- Seated knee raises: bodyweight x 50 for two sets; previous 75-rep benchmark remains unchanged.
+- Standing side leg raise: 15 kg per leg x 30 reps per side for two sets. Keep this distinct from side-lying hip abduction.
+- Farmer's carry: 22.5 kg each hand for two reported carries/rounds. Distance and duration not supplied; previous 20 kg each hand x 3-round benchmark remains the comparable volume benchmark.
