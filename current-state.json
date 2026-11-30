@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_reconstructed_from_chat": "2026-11-29",
+  "last_reconstructed_from_chat": "2026-11-30",
   "weekly_schedule": {
     "sunday": "Upper body A: flat chest press, lat pulldown (very-wide/wide/close-grip combination), seated cable row, biceps, triceps",
     "monday": "Legs + core: wide-stance leg press, calf raises, seated knee raises, standing side leg raises, Farmer's carry",
@@ -203,18 +203,35 @@
     },
     "leg_press": {
       "machine_setting": 5,
-      "load_kg": 63.75,
-      "reps": 21,
-      "status": "latest session 2026-11-03; 52.5 x 20, 60 x 21, 63.75 x 21"
+      "latest_sets": [
+        {
+          "load_kg": 75,
+          "reps": 23,
+          "date": "2026-11-30"
+        },
+        {
+          "load_kg": 75,
+          "reps": 18,
+          "date": "2026-11-30"
+        }
+      ],
+      "status": "2026-11-30: 75 kg x 23 and x 18."
     },
     "calf_raise": {
       "machine_setting": 5,
-      "load_kg": 45,
-      "reps": [
-        10,
-        12
+      "latest_sets": [
+        {
+          "load_kg": 52.5,
+          "reps": 29,
+          "date": "2026-11-30"
+        },
+        {
+          "load_kg": 48.75,
+          "reps": 10,
+          "date": "2026-11-30"
+        }
       ],
-      "status": "2026-11-28: 41.25 kg x 10, then 45 kg x 12."
+      "status": "2026-11-30: 52.5 kg x 29, then 48.75 kg x 10."
     },
     "cable_lateral_raise": {
       "load_kg_per_hand": 5,
@@ -241,23 +258,39 @@
     },
     "seated_knee_raises": {
       "load": "bodyweight",
-      "reps": 75,
-      "status": "2026-11-26: 75 reps; user did not report added load."
+      "latest_sets": [
+        50,
+        50
+      ],
+      "previous_benchmark": 75,
+      "status": "2026-11-30: bodyweight x 50 for two sets; previous best benchmark remains 75 reps."
     },
     "farmers_carry": {
-      "load_kg_each_hand": null,
-      "rounds": 3,
-      "route": "walking to and fro inside gym",
-      "status": "2026-11-28: 22.5 kg x 3 sets reported; whether 22.5 kg is per hand is unconfirmed."
+      "load_kg_each_hand": 22.5,
+      "latest_sets": [
+        1,
+        1
+      ],
+      "unit": "carry/round",
+      "distance": "not reported",
+      "duration": "not reported",
+      "status": "2026-11-30: 22.5 kg each hand, one carry/round on each of two sets; distance and duration not reported."
     },
     "wide_stance_leg_press": {
       "machine_setting": 5,
-      "load_kg": 70.75,
-      "reps": [
-        18,
-        12
+      "latest_sets": [
+        {
+          "load_kg": 75,
+          "reps": 23,
+          "date": "2026-11-30"
+        },
+        {
+          "load_kg": 75,
+          "reps": 18,
+          "date": "2026-11-30"
+        }
       ],
-      "status": "2026-11-28: 67 kg x 18, then 70.75 kg (67 + 3.75) x 12."
+      "status": "2026-11-30: 75 kg x 23 and x 18."
     },
     "pull_ups": {
       "load": "bodyweight",
@@ -274,6 +307,15 @@
       "added_load_kg": 7.5,
       "reps": 4,
       "status": "2026-11-28: +7.5 kg x 4 reps; set/attempt structure not specified."
+    },
+    "standing_side_leg_raise": {
+      "load_kg_per_leg": 15,
+      "latest_sets": [
+        30,
+        30
+      ],
+      "reps_basis": "per side",
+      "status": "2026-11-30: 15 kg per side x 30 reps each side for two sets."
     }
   },
   "data_quality_notes": [
@@ -297,7 +339,8 @@
     "2026-11-26: pull-up count of 6 recorded as reported; number of sets/attempts not specified.",
     "2026-11-28: deadlift reported at 60 kg without reps, set count, or load basis; retained as incomplete. Farmer's carry reported as 22.5 kg for 3 sets, but per-hand basis is unconfirmed. Side-lying leg raise reported at 15 kg without reps.",
     "2026-11-28 user confirmation: all six 2026-11-27 lat-pulldown sets used 41.25 kg machine stack, the same load as the 2026-11-25 session. The six CSV rows and session note have been corrected. The machine adjustment setting remains unknown.",
-    "2026-11-29: first chest-press set at 33.75 kg has conflicting rep information (leading 14 and trailing '10 reps'); 14 provisionally stored and requires confirmation. Second seated-row set at 48.75 kg has no reported reps."
+    "2026-11-29: first chest-press set at 33.75 kg has conflicting rep information (leading 14 and trailing '10 reps'); 14 provisionally stored and requires confirmation. Second seated-row set at 48.75 kg has no reported reps.",
+    "2026-11-30: Monday legs + core. Wide-stance leg press 75 kg x 23 and x 18; calf raise 52.5 kg x 29 then 48.75 kg x 10; seated knee raises bodyweight x 50 twice; standing side leg raise 15 kg per side x 30 each side twice; Farmer's carry 22.5 kg each hand for two reported carries/rounds, distance and duration not supplied."
   ],
   "daily_coaching_protocol": [
     "Read instruction.md, agent.md, PROGRAM.md, current-state.json, EXERCISES.md, workout-log.csv, and relevant session notes before coaching or logging.",
@@ -313,7 +356,7 @@
     "Missing-load carry-forward: distinguish a missing load in the latest session from an unknown historical load. Search the latest prior confirmed load for that same exercise and equipment. If the user explicitly confirms that an omitted load was unchanged, apply that exact load to every affected set in the log and carry it into current-state and exercise references. Do not mark it unknown or ask again. If there is no prior confirmed load or no confirmation that it was unchanged, preserve the missing value and ask one focused clarification only when needed.",
     "PR source of truth: read personal-records.csv for the single current PR/best benchmark row per exercise. Update that row in place only when a new qualifying PR is established. Do not duplicate PR tables or PR payloads in current-state.json. Keep current-state.json for latest session state and latest confirmed performance; workout-log.csv remains the complete append-only set history."
   ],
-  "latest_session_reference": "sessions/2026-11-29.md",
+  "latest_session_reference": "sessions/2026-11-30.md",
   "week_start_day": "Sunday",
   "active_phase": {
     "name": "Two-week return-to-training / maintenance phase",
