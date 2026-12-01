@@ -131,3 +131,7 @@ See `personal-records.csv` for current PRs, `workout-log.csv` for complete set-l
 - Seated knee raises: bodyweight x 50 for two sets; previous 75-rep benchmark remains unchanged.
 - Standing side leg raise: 15 kg per leg x 30 reps per side for two sets. Keep this distinct from side-lying hip abduction.
 - Farmer's carry: 22.5 kg each hand for two reported carries/rounds. Distance and duration not supplied; previous 20 kg each hand x 3-round benchmark remains the comparable volume benchmark.
+
+
+## Current lat-pulldown prescription correction: 2026-12-01
+Every scheduled session now has exactly 3 separate working sets in this order: very-wide grip, wide grip, close grip. Each grip is its own working set. The historical 2026-11-27 and 2026-11-29 sessions retain their original two-sequence records and are not reinterpreted. Latest confirmed machine-stack load remains 41.25 kg; adjustment setting remains unknown.
