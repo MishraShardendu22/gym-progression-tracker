@@ -26,14 +26,14 @@ See [`personal-records.csv`](personal-records.csv) for the current PR/best bench
 | Exercise | Machine setting | Known load × reps | Confidence / notes |
 |---|---:|---|---|
 | Chest press | 3 | 33.75 kg × 10, then × 7 | Latest session 2026-11-26; 33.75 = 30 + 3.75. New qualifying load PR: 33.75 kg × 10. |
-| Incline press | 4 | 26.25 kg × 10 | Latest session 2026-11-26; 26.25 = 22.5 + 3.75. One set reported; new qualifying load PR. |
-| Shoulder press | 5 | 15 kg × 17, 10 | Latest session 2026-11-24: 15 × 17 and 15 × 10. |
+| Incline press | 4 | 26.25 kg × 7; 30 kg × 5 | Latest session 2026-12-01. Both sets below 10 reps; do not increase load. |
+| Shoulder press | 5 | 26.5 kg × 4; 26.25 kg × 6 | Latest session 2026-12-01. First load was reported as 26.5 kg and requires confirmation; second was 22.5 + 3.75 kg. |
 | Lat pulldown | Unknown | 41.25 kg × 5/2/2, then 5/3/3 | Latest session 2026-11-27: two very-wide/wide/close sequences. User confirmed on 2026-11-28 that the load was the same 41.25 kg machine-stack load used on 2026-11-25. |
 | Seated row | Unknown | 45 kg × 9, 9 | Latest session 2026-11-25. |
-| Rear-delt fly | 5 | 37.5 kg × 10; 41.25 kg × 5 | Latest session 2026-11-24: 37.5 × 10, then 41.25 × 5. |
+| Rear-delt fly | 5 | 45 kg × 8, then × 4 | Latest session 2026-12-01; both sets below 10 reps. |
 | Biceps curl machine | 5 | 30 kg × 10; 33.75 kg × 8 | Latest session 2026-11-26. New qualifying load PR: 30 kg × 10; 33.75 kg × 8 is below the 10-rep threshold. |
 | Triceps exercise/machine | 5 | 33.75 kg × 11; second set 11 reps at unreported load | Latest session 2026-11-27. First set establishes a qualifying load PR at 33.75 kg × 11; second-set load remains unknown. |
-| Abdominal machine | 7 | 48.75 kg × 18, 16 | Latest session 2026-11-25; 48.75 = 45 + 3.75. |
+| Abdominal machine | 7 | 52.5 kg × 16, then × 6 | Latest session 2026-12-01. New qualifying load PR at 52.5 kg × 16. |
 | Back extension | 1 | 45 kg × 15, 8 | Latest session 2026-11-25. |
 | Leg press (historical stance unspecified) | 5 | 63.75 kg × 21 | Latest historical session 2026-11-03: 52.5 × 20, 60 × 21, 63.75 × 21. Stance was not recorded. |
 | Wide-stance leg press | 5 | 60 kg × 23; 63.75 kg × 10 | Latest session 2026-11-24: 60 × 23, then 63.75 × 10. Earlier session 2026-11-22: 63.75 × 17 and × 9. |
@@ -135,3 +135,12 @@ See `personal-records.csv` for current PRs, `workout-log.csv` for complete set-l
 
 ## Current lat-pulldown prescription correction: 2026-12-01
 Every scheduled session now has exactly 3 separate working sets in this order: very-wide grip, wide grip, close grip. Each grip is its own working set. The historical 2026-11-27 and 2026-11-29 sessions retain their original two-sequence records and are not reinterpreted. Latest confirmed machine-stack load remains 41.25 kg; adjustment setting remains unknown.
+
+
+## Latest session update: 2026-12-01
+- Dumbbell RDL: 15 kg per dumbbell × 10; one set reported, second set not reported.
+- Incline chest press setting 4: 26.25 kg × 7, then 30 kg × 5.
+- Shoulder press setting 5: 26.5 kg × 4 (load as reported, confirm whether 26.5 or 26.25 kg), then 26.25 kg × 6.
+- Rear-delt fly setting 5: 45 kg × 8 and × 4.
+- Abdominal machine setting 7: 52.5 kg × 16 and × 6. New qualifying load PR: 52.5 kg × 16.
+- Neck isometrics: two rounds of 10-second holds in each of four directions.
