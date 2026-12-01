@@ -237,3 +237,7 @@ The user confirmed that all six lat-pulldown sets reported on 2026-11-27 used 41
 - Seated knee raises: bodyweight x 50 for two sets. The existing 75-rep best benchmark remains unchanged.
 - Standing side leg raise: 15 kg per leg x 30 reps per side for two sets. This is a standing variation and must not be conflated with side-lying hip abduction.
 - Farmer's carry: 22.5 kg each hand for two reported carries/rounds. Distance and duration were not supplied. Do not compare as a volume PR against the previous 20 kg each hand x 3-round benchmark.
+
+
+## Standing program correction: 2026-12-01
+The user changed the scheduled lat-pulldown prescription to exactly 3 separate working sets per session: Set 1 very-wide grip, Set 2 wide grip, Set 3 close grip. This replaces the prior two-combo-set format for future sessions. Historical sessions remain unchanged. The normal 2-working-set default continues for other exercises.
