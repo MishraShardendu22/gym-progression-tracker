@@ -241,3 +241,13 @@ The user confirmed that all six lat-pulldown sets reported on 2026-11-27 used 41
 
 ## Standing program correction: 2026-12-01
 The user changed the scheduled lat-pulldown prescription to exactly 3 separate working sets per session: Set 1 very-wide grip, Set 2 wide grip, Set 3 close grip. This replaces the prior two-combo-set format for future sessions. Historical sessions remain unchanged. The normal 2-working-set default continues for other exercises.
+
+
+## Confirmed update: 2026-12-01 Tuesday
+- Dumbbell RDL: 15 kg per dumbbell × 10 for one reported set; second set was not reported. Maintain technical execution and do not infer a second set.
+- Incline chest press setting 4: 26.25 kg × 7, then 30 kg × 5. Both sets below 10 reps; reduce or hold next exposure according to the minimum-10-rep load rule.
+- Shoulder press setting 5: first set reported as 26.5 kg × 4 (exact load requires confirmation), second set 26.25 kg × 6 (22.5 + 3.75). Both below 10 reps; do not increase.
+- Rear-delt fly setting 5: 45 kg × 8 and × 4. Both below 10 reps; reduce load next exposure.
+- Abdominal machine setting 7: 52.5 kg × 16 and × 6. The first set establishes a new qualifying load PR at 52.5 kg × 16; second set remains recorded at the same load.
+- Neck isometrics: two 10-second holds in each of four directions (front, back, left, right).
+- All reported working sets follow the standing failure-based method. No RIR was separately reported.
