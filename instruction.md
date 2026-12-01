@@ -22,7 +22,7 @@ The user normally takes **every working set to failure**. Choose a load expected
 
 ### Working-set count
 
-The normal prescription is **2 working sets per exercise**. When the user has enough time and chooses a third set, use **3 working sets for every exercise in that workout**. Do not mix 2 sets for some exercises and 3 for others unless the user explicitly asks for that exception.
+The normal prescription is **2 working sets per exercise**, except lat pulldown, which always has exactly **3 working sets**. If the user explicitly chooses 3 working sets across the workout, use 3 for the other exercises while preserving the lat-pulldown prescription of exactly 3 sets, one per grip.
 
 Any preparation activity, if later specified, does not count toward working-set volume.
 
@@ -57,7 +57,7 @@ The training week begins on **Sunday, Day 1**. The current authoritative day-by-
 - Friday: Legs + accessories.
 - Saturday: Strength day.
 
-Lat pulldown is scheduled Sunday, Thursday, and Saturday. Every lat-pulldown session has exactly **2 working sets**. Each working set is one complete three-grip combination performed in this order: very-wide grip, wide grip, close grip. Record the three grip-specific rep counts separately under the same working-set number. The combined rep total is the sum of the three grip counts. These are grip variations within one working set, not three separate working sets. Never prescribe 3 pulldown working sets.
+Lat pulldown is scheduled Sunday, Thursday, and Saturday. Every session has exactly **3 separate working sets**, in this order: Set 1 very-wide grip, Set 2 wide grip, Set 3 close grip. Each set uses only its assigned grip. Record each grip as its own working set. Do not combine the three grips into a sequence or omit a grip.
 
 Flat chest press is scheduled twice weekly; incline chest press and shoulder press are each scheduled twice weekly. Do not add chest fly. Rear-delt fly remains the rear-delt isolation exercise.
 
@@ -146,5 +146,5 @@ For lat pulldown specifically, the last confirmed machine-stack load is 41.25 kg
 `personal-records.csv` is the only source for current PR/best benchmark lookup and contains one row per exercise at most. When a new qualifying PR occurs, update the existing exercise row in place; do not append another row for that exercise. `workout-log.csv` continues to append every reported set and is never pruned to keep the PR table small. `current-state.json` stores latest session state and latest performance, not a duplicate PR catalogue.
 
 
-## Explicit lat-pulldown correction: 2026-11-29
-The correct prescription is exactly 2 working sets per scheduled session. Each working set is one complete very-wide, wide, close-grip sequence. Log three grip-specific rep entries under the same parent working-set number, and record their sum as the combo total. This supersedes every older statement prescribing 3 sets, one per grip. The 2026-11-29 performance at 41.25 kg machine stack was 5/3/3 (11 total) and 5/5/8 (18 total). Adjustment setting remains unknown.
+## Explicit lat-pulldown correction: 2026-12-01
+The current prescription is exactly 3 separate working sets per scheduled session: Set 1 very-wide grip, Set 2 wide grip, Set 3 close grip. Each grip is its own working set, not a sub-entry in a combined sequence. This supersedes the 2026-11-29 two-combo-set correction. Historical sessions remain recorded in their original format. The latest confirmed load remains 41.25 kg machine stack; the 2026-11-29 second combo recorded 5/5/8 reps across very-wide/wide/close grips. Reduce or hold the load according to the below-10-rep progression rule. Machine adjustment setting remains unknown.
