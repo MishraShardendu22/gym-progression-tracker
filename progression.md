@@ -251,3 +251,7 @@ The user changed the scheduled lat-pulldown prescription to exactly 3 separate w
 - Abdominal machine setting 7: 52.5 kg × 16 and × 6. The first set establishes a new qualifying load PR at 52.5 kg × 16; second set remains recorded at the same load.
 - Neck isometrics: two 10-second holds in each of four directions (front, back, left, right).
 - All reported working sets follow the standing failure-based method. No RIR was separately reported.
+
+
+## User correction: 2026-12-02 lat pulldown
+The 2026-12-01 repository entry prescribing 3 separate grip-specific working sets was erroneous and is superseded by the user's explicit correction on 2026-12-02. Current prescription is exactly 2 working sets per scheduled session, each one continuous very-wide → wide → close grip sequence. Record reps for each grip and the combined total per sequence. Historical 2026-11-27 and 2026-11-29 records remain unchanged. Latest confirmed load: 41.25 kg machine stack; adjustment setting unknown.
