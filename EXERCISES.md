@@ -28,7 +28,7 @@ See [`personal-records.csv`](personal-records.csv) for the current PR/best bench
 | Chest press | 3 | 33.75 kg × 10, then × 7 | Latest session 2026-11-26; 33.75 = 30 + 3.75. New qualifying load PR: 33.75 kg × 10. |
 | Incline press | 4 | 26.25 kg × 7; 30 kg × 5 | Latest session 2026-12-01. Both sets below 10 reps; do not increase load. |
 | Shoulder press | 5 | 26.5 kg × 4; 26.25 kg × 6 | Latest session 2026-12-01. First load was reported as 26.5 kg and requires confirmation; second was 22.5 + 3.75 kg. |
-| Lat pulldown | Unknown | 41.25 kg × 5/2/2, then 5/3/3 | Latest session 2026-11-27: two very-wide/wide/close sequences. User confirmed on 2026-11-28 that the load was the same 41.25 kg machine-stack load used on 2026-11-25. |
+| Lat pulldown | Unknown | 41.25 kg × 5/3/3 (11 total), then 5/5/8 (18 total) | Latest session 2026-11-29: 2 working sets, each very-wide/wide/close sequence. Machine-stack load confirmed; adjustment setting unknown. |
 | Seated row | Unknown | 45 kg × 9, 9 | Latest session 2026-11-25. |
 | Rear-delt fly | 5 | 45 kg × 8, then × 4 | Latest session 2026-12-01; both sets below 10 reps. |
 | Biceps curl machine | 5 | 30 kg × 10; 33.75 kg × 8 | Latest session 2026-11-26. New qualifying load PR: 30 kg × 10; 33.75 kg × 8 is below the 10-rep threshold. |
@@ -133,8 +133,8 @@ See `personal-records.csv` for current PRs, `workout-log.csv` for complete set-l
 - Farmer's carry: 22.5 kg each hand for two reported carries/rounds. Distance and duration not supplied; previous 20 kg each hand x 3-round benchmark remains the comparable volume benchmark.
 
 
-## Current lat-pulldown prescription correction: 2026-12-01
-Every scheduled session now has exactly 3 separate working sets in this order: very-wide grip, wide grip, close grip. Each grip is its own working set. The historical 2026-11-27 and 2026-11-29 sessions retain their original two-sequence records and are not reinterpreted. Latest confirmed machine-stack load remains 41.25 kg; adjustment setting remains unknown.
+## Lat-pulldown correction history
+The 2026-12-01 entry prescribing 3 separate grip-specific sets was incorrect and is superseded by the user's explicit correction on 2026-12-02. Current prescription: exactly 2 working sets per session, each one continuous very-wide → wide → close sequence. The 2026-11-27 and 2026-11-29 historical sequences retain their original records. Latest confirmed machine-stack load remains 41.25 kg; adjustment setting remains unknown.
 
 
 ## Latest session update: 2026-12-01
