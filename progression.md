@@ -255,3 +255,14 @@ The user changed the scheduled lat-pulldown prescription to exactly 3 separate w
 
 ## User correction: 2026-12-02 lat pulldown
 The 2026-12-01 repository entry prescribing 3 separate grip-specific working sets was erroneous and is superseded by the user's explicit correction on 2026-12-02. Current prescription is exactly 2 working sets per scheduled session, each one continuous very-wide → wide → close grip sequence. Record reps for each grip and the combined total per sequence. Historical 2026-11-27 and 2026-11-29 records remain unchanged. Latest confirmed load: 41.25 kg machine stack; adjustment setting unknown.
+
+
+## Confirmed update: 2026-12-03 Thursday
+- Flat chest press setting 3: 41.25 kg x 8 and x 9. Both below 10 reps; do not increase next exposure.
+- Lat pulldown: 2 combo working sets, very-wide/wide/close. Set 1: 45 kg x 5/4/4 (13 total); Set 2: 48.75 kg x 3/2/3 (8 total). New qualifying load PR: 45 kg x 13 combined reps. Adjustment setting unknown.
+- Seated cable row: 48.75 kg x 13, then 52.5 kg x 5. New qualifying load PR: 48.75 kg x 13. Adjustment setting unknown.
+- Biceps curl setting 5: 37.5 kg x 9, then 41.25 kg x 10. New qualifying load PR: 41.25 kg x 10.
+- Triceps setting 5: 41.25 kg x 10, then 37.5 kg x 7. New qualifying load PR: 41.25 kg x 10.
+- Calf raise setting 5: 56.25 kg x 6, then 52.5 kg x 10. Do not increase next exposure; the heavier set was below 10 reps.
+- Seated knee raises: bodyweight x 50 for both sets. Existing 75-rep benchmark remains unchanged.
+- All reported sets recorded as working sets under the standing failure rule; no separate RIR supplied.

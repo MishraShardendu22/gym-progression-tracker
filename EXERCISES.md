@@ -144,3 +144,13 @@ The 2026-12-01 entry prescribing 3 separate grip-specific sets was incorrect and
 - Rear-delt fly setting 5: 45 kg × 8 and × 4.
 - Abdominal machine setting 7: 52.5 kg × 16 and × 6. New qualifying load PR: 52.5 kg × 16.
 - Neck isometrics: two rounds of 10-second holds in each of four directions.
+
+
+## Latest session update: 2026-12-03
+- Flat chest press setting 3: 41.25 kg x 8 and x 9. Both below 10 reps; do not increase next exposure.
+- Lat pulldown: exactly 2 combo working sets. Set 1 at 45 kg: very-wide/wide/close 5/4/4 (13 total). Set 2 at 48.75 kg: 3/2/3 (8 total). New qualifying load PR: 45 kg x 13 combined reps. Adjustment setting unknown.
+- Seated cable row: 48.75 kg x 13, then 52.5 kg x 5. New qualifying load PR: 48.75 kg x 13. Adjustment setting unknown.
+- Biceps curl setting 5: 37.5 kg x 9, then 41.25 kg x 10. New qualifying load PR: 41.25 kg x 10.
+- Triceps setting 5: 41.25 kg x 10, then 37.5 kg x 7. New qualifying load PR: 41.25 kg x 10.
+- Calf raise setting 5: 56.25 kg x 6, then 52.5 kg x 10. Do not increase next exposure because the heavier set was below 10 reps.
+- Seated knee raises: bodyweight x 50 for two sets; the 75-rep best benchmark remains unchanged.
