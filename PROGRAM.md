@@ -9,7 +9,7 @@ The training week starts on **Sunday** (Day 1). The scheduled workout start time
 
 ### Sunday — Upper body A
 - Flat chest press
-- Lat pulldown, using 3 separate grip-specific working sets described below
+- Lat pulldown, exactly 2 combo working sets described below
 - Seated cable row
 - Biceps
 - Triceps
@@ -34,7 +34,7 @@ No gym training or scheduled exercise. Do not schedule neck work, abs, pull-ups,
 
 ### Thursday — Upper body B
 - Flat chest press
-- Lat pulldown, using 3 separate grip-specific working sets described below
+- Lat pulldown, exactly 2 combo working sets described below
 - Seated cable row
 - Biceps
 - Triceps
@@ -52,16 +52,16 @@ No gym training or scheduled exercise. Do not schedule neck work, abs, pull-ups,
 - Conventional deadlift
 - Incline chest press
 - Shoulder press
-- Lat pulldown, using 3 separate grip-specific working sets described below
+- Lat pulldown, exactly 2 combo working sets described below
 - Abdominal crunch
 
 ### Lat-pulldown working sets
-Every scheduled lat-pulldown session (Sunday, Thursday, and Saturday) has exactly **3 separate working sets**:
-1. Set 1: very-wide grip.
-2. Set 2: wide grip.
-3. Set 3: close grip.
+Every scheduled lat-pulldown session (Sunday, Thursday, and Saturday) has exactly **2 working sets**. Each working set is one continuous grip sequence:
+1. Very-wide grip.
+2. Wide grip.
+3. Close grip.
 
-Each grip is its own working set. Record reps separately for each set. Do not combine the grips into a sequence or omit a grip.
+Record reps for each grip separately and the combined total for each sequence. The three grips are sub-entries within one working set, not three separate working sets.
 
 Latest confirmed load history: 41.25 kg on the machine stack. The 2026-11-27 session used 41.25 kg for all six reported sets (two grip sequences), confirmed by the user on 2026-11-28. Latest reps were 5/2/2 and 5/3/3. Keep the machine adjustment setting unknown. Use the load-progression rules and latest performance when deciding the next session's starting load.
 
@@ -69,7 +69,7 @@ Latest confirmed load history: 41.25 kg on the machine stack. The 2026-11-27 ses
 - Flat chest press: 2× (Sunday, Thursday)
 - Incline chest press: 2× (Tuesday, Saturday)
 - Shoulder press: 2× (Tuesday, Saturday)
-- Lat pulldown: 3× (Sunday, Thursday, Saturday), each time using 3 separate working sets, one per grip
+- Lat pulldown: 3× (Sunday, Thursday, Saturday), exactly 2 working sets each time, each set a very-wide/wide/close sequence
 - Seated cable row: 2× (Sunday, Thursday)
 - Biceps: 2× (Sunday, Thursday)
 - Triceps: 2× (Sunday, Thursday)
@@ -127,10 +127,10 @@ Pull-ups are not part of the current weekly split. Do not prescribe daily pull-u
 Follow the exact day-by-day schedule and weekly frequencies in the Fixed weekly schedule section above.
 
 - Wide-stance leg press is the intended leg-press variation. Use this exact name.
-- Every lat-pulldown session uses exactly 3 separate working sets: very-wide, wide, and close grip, one set per grip.
+- Every lat-pulldown session uses exactly 2 working sets, each one continuous very-wide, wide, close grip sequence.
 - Wednesday is a complete rest day with no gym training or scheduled exercise.
 - Do not add chest fly. The user has chosen to retain flat and incline chest presses without chest-fly isolation.
-- Do not add exercises solely to increase session length. Keep the 2-set default for other exercises, with the fixed 3-set lat-pulldown exception, unless the user changes it.
+- Do not add exercises solely to increase session length. Keep the 2-set default for all exercises, including lat pulldown. Each lat-pulldown working set contains the three grip variations in sequence.
 
 ## Training method, exercise order, and working sets
 
@@ -147,7 +147,7 @@ The user normally takes **every working set to failure**. Select the heaviest pr
 
 ### Set count
 
-Normally use **2 working sets per exercise**, except lat pulldown, which always has exactly **3 working sets**, one per grip. If the user explicitly chooses 3 working sets across the workout, use 3 for the other exercises while preserving the fixed 3-set lat-pulldown format. Warm-up movements are separate and are not included in this working-set count.
+Normally use **2 working sets per exercise**, including lat pulldown. Each lat-pulldown working set is one continuous very-wide → wide → close grip sequence. If the user explicitly chooses 3 working sets across the workout, use 3 for the other exercises Warm-up movements are separate and are not included in this working-set count.
 
 ## Progress tracking and PRs
 
@@ -172,5 +172,5 @@ Record sets individually with date, exercise, current machine setting, set type 
 See [PHASE-2026-11-22-to-2026-12-05.md](PHASE-2026-11-22-to-2026-12-05.md). The user requested training across all 14 calendar days. Wednesday 2026-11-25 and 2026-12-02 are temporary active-recovery days. This exception expires after 2026-12-05; permanent Wednesday full rest resumes 2026-12-06. Other weekday split assignments remain unchanged.
 
 
-### Lat-pulldown working-set correction (2026-12-01)
-Exactly 3 separate working sets per session: Set 1 very-wide grip, Set 2 wide grip, Set 3 close grip. Each grip is its own working set, not a sub-entry in a combined sequence. This supersedes the 2026-11-29 correction.
+### Lat-pulldown correction history
+The 2026-12-01 entry prescribing 3 separate grip-specific sets was incorrect and is superseded by the user's explicit correction on 2026-12-02. Current prescription: exactly 2 working sets per session, each one continuous very-wide → wide → close sequence. Historical sessions remain unchanged.
