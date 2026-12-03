@@ -13,7 +13,7 @@ Private source of truth for the user's gym program, workout logs, exercise setti
 - Follow the user's failure-based loading method: choose the heaviest practical load that permits at least 10 clean reps, continue past 10 until failure, and log actual reps. If failure occurs above 10, evaluate the smallest practical load increase next session; if below 10, hold or reduce. Do not stop sets at 10 or prescribe RIR by default.
 - The full equipment inventory below is confirmed available in the current Bengaluru gym. Do not incorrectly classify chest/incline press, lat/row, abs/back, biceps/triceps, rear-delt or cable equipment as Kanpur-only. Continue to exclude only explicitly unavailable equipment such as the hamstring curl machine.
 - The training week starts Sunday as Day 1. Follow the exact weekly exercise split in `PROGRAM.md`; Wednesday is a complete rest day with no training.
-- Every lat-pulldown session has exactly 3 separate working sets: very-wide, wide, then close grip, one set per grip. Do not combine the grips into a sequence.
+- Every lat-pulldown session has exactly 2 working sets. Each set is one continuous very-wide → wide → close grip sequence. Record grip reps separately and the combined total per set.
 - Do not add chest fly; flat and incline chest presses are retained.
 - Record only confirmed workout data. Do not infer that a missing exercise was completed. Ask when required data is ambiguous.
 - Before declaring a recent exercise load unknown, check prior confirmed set records. If the user confirms the omitted load was unchanged, backfill all affected records and carry the value into current state and coaching; do not ask again. Read `personal-records.csv` for PRs rather than reconstructing them from history on every coaching run.
