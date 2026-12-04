@@ -4,10 +4,10 @@
   "weekly_schedule": {
     "sunday": "Upper body A: flat chest press, lat pulldown (2 working sets, each very-wide → wide → close sequence), seated cable row, biceps, triceps",
     "monday": "Legs + core: wide-stance leg press, calf raises, seated knee raises, standing side leg raises, Farmer's carry",
-    "tuesday": "Pressing + posterior chain: RDL, incline chest press, shoulder press, rear-delt fly, abdominal crunch, four-direction neck isometrics",
+    "tuesday": "Pressing + posterior chain: RDL, incline chest press, shoulder press, Pectoral fly, abdominal crunch, four-direction neck isometrics",
     "wednesday": "Complete rest: no gym training or scheduled exercise",
     "thursday": "Upper body B: flat chest press, lat pulldown (2 working sets, each very-wide → wide → close sequence), seated cable row, biceps, triceps, calf raises, seated knee raises",
-    "friday": "Legs + accessories: wide-stance leg press, rear-delt fly, standing side leg raises, four-direction neck isometrics, Farmer's carry",
+    "friday": "Legs + accessories: wide-stance leg press, Pectoral fly, standing side leg raises, four-direction neck isometrics, Farmer's carry",
     "saturday": "Strength day: conventional deadlift, incline chest press, shoulder press, lat pulldown (2 working sets, each very-wide → wide → close sequence), abdominal crunch"
   },
   "fixed_exercises": {
@@ -181,14 +181,21 @@
       ],
       "status": "2026-12-03: 48.75 kg x 13, then 52.5 kg x 5. Adjustment setting unknown."
     },
-    "rear_delt_fly": {
+    "pectoral_fly": {
       "machine_setting": 5,
-      "load_kg": 45,
-      "reps": [
-        8,
-        4
+      "latest_sets": [
+        {
+          "load_kg": 45,
+          "reps": 9,
+          "date": "2026-12-04"
+        },
+        {
+          "load_kg": 48.75,
+          "reps": 7,
+          "date": "2026-12-04"
+        }
       ],
-      "status": "2026-12-01: 45 kg x 8 and x 4."
+      "status": "2026-12-04: 45 kg x 9, then 48.75 kg x 7. Corrected exercise identity from rear-delt fly; setting 5 retained from the existing machine record."
     },
     "biceps_curl": {
       "machine_setting": 5,
@@ -312,23 +319,23 @@
       "unit": "carry/round",
       "distance": "not reported",
       "duration": "not reported",
-      "status": "2026-11-30: 22.5 kg each hand, one carry/round on each of two sets; distance and duration not reported."
+      "status": "2026-12-04: 22.5 kg each hand for two carries/rounds; distance and duration not reported."
     },
     "wide_stance_leg_press": {
       "machine_setting": 5,
       "latest_sets": [
         {
           "load_kg": 75,
-          "reps": 23,
-          "date": "2026-11-30"
+          "reps": 18,
+          "date": "2026-12-04"
         },
         {
           "load_kg": 75,
-          "reps": 18,
-          "date": "2026-11-30"
+          "reps": 11,
+          "date": "2026-12-04"
         }
       ],
-      "status": "2026-11-30: 75 kg x 23 and x 18."
+      "status": "2026-12-04: 75 kg x 18 and x 11."
     },
     "pull_ups": {
       "load": "bodyweight",
@@ -353,7 +360,7 @@
         30
       ],
       "reps_basis": "per side",
-      "status": "2026-11-30: 15 kg per side x 30 reps each side for two sets."
+      "status": "2026-12-04: 15 kg per leg x 30 reps per side for two sets."
     },
     "neck_isometrics": {
       "directions": [
@@ -364,7 +371,7 @@
       ],
       "sets": 2,
       "hold_seconds": 10,
-      "status": "2026-12-01: two 10-second holds per direction; four directions."
+      "status": "2026-12-04: two 10-second holds per direction; four directions."
     }
   },
   "data_quality_notes": [
@@ -391,9 +398,11 @@
     "2026-11-29: first chest-press set at 33.75 kg has conflicting rep information (leading 14 and trailing '10 reps'); 14 provisionally stored and requires confirmation. Second seated-row set at 48.75 kg has no reported reps.",
     "2026-11-30: Monday legs + core. Wide-stance leg press 75 kg x 23 and x 18; calf raise 52.5 kg x 29 then 48.75 kg x 10; seated knee raises bodyweight x 50 twice; standing side leg raise 15 kg per side x 30 each side twice; Farmer's carry 22.5 kg each hand for two reported carries/rounds, distance and duration not supplied.",
     "2026-12-01 lat-pulldown 3-separate-set instruction was erroneous and is superseded by the 2026-12-02 user correction: exactly 2 combo working sets, each very-wide → wide → close.",
-    "2026-12-01: Tuesday pressing + posterior chain session. RDL 15 kg per dumbbell x 10 (one set reported); incline 26.25 x 7 and 30 x 5; shoulder press first set load reported as 26.5 kg x 4 and second 26.25 kg x 6 (first load needs confirmation); rear-delt fly 45 x 8 and x 4; abdominal crunch 52.5 x 16 and x 6; neck isometrics 10 seconds per direction for two rounds. All lifting loads are machine stack unless otherwise noted.",
+    "2026-12-01: Tuesday pressing + posterior chain session. RDL 15 kg per dumbbell x 10 (one set reported); incline 26.25 x 7 and 30 x 5; shoulder press first set load reported as 26.5 kg x 4 and second 26.25 kg x 6 (first load needs confirmation); Pectoral fly 45 x 8 and x 4; abdominal crunch 52.5 x 16 and x 6; neck isometrics 10 seconds per direction for two rounds. All lifting loads are machine stack unless otherwise noted.",
     "2026-12-02 user correction: lat pulldown is exactly 2 working sets per scheduled session, each one continuous very-wide → wide → close grip sequence. The 2026-12-01 3-separate-set instruction was erroneous and is superseded. Historical sessions are unchanged.",
-    "2026-12-03 Thursday Upper Body B: 2 lat-pulldown combo working sets, very-wide/wide/close. Loads: 45 kg (5/4/4, 13 total) and 48.75 kg (3/2/3, 8 total); adjustment setting unknown. All reported sets recorded as working sets under standing failure rule; no separate RIR supplied."
+    "2026-12-03 Thursday Upper Body B: 2 lat-pulldown combo working sets, very-wide/wide/close. Loads: 45 kg (5/4/4, 13 total) and 48.75 kg (3/2/3, 8 total); adjustment setting unknown. All reported sets recorded as working sets under standing failure rule; no separate RIR supplied.",
+    "2026-12-04: pectoral fly is the correct exercise identity for historical entries previously labeled rear-delt fly. Historical loads, reps, settings, and dates are unchanged.",
+    "2026-12-04 Friday: pectoral fly 45 kg x 9 and 48.75 kg x 7; wide-stance leg press 75 kg x 18 and x 11; standing side leg raise 15 kg per leg x 30 per side twice; Farmer's carry 22.5 kg each hand for two carries; neck isometrics two 10-second holds in each of four directions."
   ],
   "daily_coaching_protocol": [
     "Read instruction.md, agent.md, PROGRAM.md, current-state.json, EXERCISES.md, workout-log.csv, and relevant session notes before coaching or logging.",
@@ -401,7 +410,7 @@
     "The 2026-11-22 to 2026-12-05 temporary no-rest phase was superseded on 2026-11-28. Do not schedule or recommend training on Wednesday.",
     "Lat pulldown is scheduled Sunday, Thursday, and Saturday. Each session has exactly 2 working sets, each a very-wide → wide → close sequence.",
     "Flat chest press is scheduled twice weekly; incline chest press and shoulder press are each scheduled twice weekly. Do not add chest fly.",
-    "Follow the listed weekly schedule for leg press, calves, RDL, deadlift, rows, arms, rear delts, abs, neck isometrics, side leg raises, and Farmer's carries. Do not restore the previous daily warm-up or daily pull-up rules unless the user explicitly requests them.",
+    "Follow the listed weekly schedule for leg press, calves, RDL, deadlift, rows, arms, pectoral flys, abs, neck isometrics, side leg raises, and Farmer's carries. Do not restore the previous daily warm-up or daily pull-up rules unless the user explicitly requests them.",
     "Strength-biased training method: normally 2 working sets per exercise. The user's established working-set approach is failure-based with at least 10 clean reps as the load-selection minimum, continuing beyond 10 until failure. Do not prescribe RIR by default. Stop technically sensitive lifts such as RDL/deadlift before technique deteriorates.",
     "Keep alternating sets available for non-competing exercises to save time, but do not pair exercises that substantially fatigue the same muscles when strength performance is the priority.",
     "Use latest confirmed performance records and preserve unknown loads, reps, machine settings, and load basis. Never fabricate completed sessions or shift a missed session.",
@@ -409,7 +418,7 @@
     "Missing-load carry-forward: distinguish a missing load in the latest session from an unknown historical load. Search the latest prior confirmed load for that same exercise and equipment. If the user explicitly confirms that an omitted load was unchanged, apply that exact load to every affected set in the log and carry it into current-state and exercise references. Do not mark it unknown or ask again. If there is no prior confirmed load or no confirmation that it was unchanged, preserve the missing value and ask one focused clarification only when needed.",
     "PR source of truth: read personal-records.csv for the single current PR/best benchmark row per exercise. Update that row in place only when a new qualifying PR is established. Do not duplicate PR tables or PR payloads in current-state.json. Keep current-state.json for latest session state and latest confirmed performance; workout-log.csv remains the complete append-only set history."
   ],
-  "latest_session_reference": "sessions/2026-12-03.md",
+  "latest_session_reference": "sessions/2026-12-04.md",
   "week_start_day": "Sunday",
   "active_phase": {
     "name": "Two-week return-to-training / maintenance phase",
@@ -463,7 +472,7 @@
         "setting": 5
       },
       {
-        "item": "Rear-delt fly machine",
+        "item": "Pectoral fly machine",
         "setting": 5
       },
       {

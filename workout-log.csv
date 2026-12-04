@@ -1,15 +1,15 @@
 date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,rir,notes
 2026-10-30,Friday,Biceps curl,5,unspecified,1,26.25,machine stack,10,,Reported as 22.5 + 3.75; set classification not confirmed.
 2026-10-30,Friday,Triceps,5,unspecified,1,30,machine stack,10,,
-2026-10-30,Friday,Rear-delt fly,5,unspecified,1,26.25,machine stack,10,,Reported as 22.5 + 3.75.
+2026-10-30,Friday,Pectoral fly,5,unspecified,1,26.25,machine stack,10,,Reported as 22.5 + 3.75.
 2026-10-30,Friday,Back extension,1,unspecified,1,37.5,machine stack,10,,
 2026-10-30,Friday,Seated row,,unspecified,1,30,machine stack,10,,Machine adjustment setting unknown.
 2026-10-30,Friday,Back extension,1,unspecified,2,37.5,machine stack,10,,
 2026-10-30,Friday,Back extension,1,unspecified,3,41.25,machine stack,10,,Reported as 37.5 + 3.75.
 2026-10-30,Friday,Triceps,5,unspecified,2,35.75,uncertain,7,,"Ambiguous user notation; previous assistant interpreted as 35.75 kg, not confirmed."
-2026-10-30,Friday,Rear-delt fly,5,unspecified,2,30,machine stack,10,,
+2026-10-30,Friday,Pectoral fly,5,unspecified,2,30,machine stack,10,,
 2026-10-30,Friday,Biceps curl,5,unspecified,2,30,machine stack,10,,
-2026-10-30,Friday,Rear-delt fly,5,unspecified,3,37.5,machine stack,6,,
+2026-10-30,Friday,Pectoral fly,5,unspecified,3,37.5,machine stack,6,,
 2026-10-30,Friday,Seated row,,unspecified,2,37.5,machine stack,10,,Machine adjustment setting unknown.
 2026-10-30,Friday,Seated row,,unspecified,3,37.5,machine stack,12,,Machine adjustment setting unknown.
 2026-10-30,Friday,Biceps curl,5,unspecified,3,33.75,machine stack,8,,User corrected initial report of 6 reps to 8 reps.
@@ -75,9 +75,9 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-11-03,Tuesday,Farmer's carry,,unspecified,1,17.5,each hand,,,2 rounds; walking to and fro inside gym; distance not specified.
 2026-11-03,Tuesday,Shoulder press,5,unspecified,1,15,machine stack,10,,
 2026-11-03,Tuesday,Shoulder press,5,unspecified,2,15,machine stack,8,,
-2026-11-03,Tuesday,Rear-delt fly,5,unspecified,1,33.75,machine stack,12,,Reported as 30 + 3.75 kg.
-2026-11-03,Tuesday,Rear-delt fly,5,unspecified,2,37.5,machine stack,10,,
-2026-11-03,Tuesday,Rear-delt fly,5,unspecified,3,45,machine stack,5,,
+2026-11-03,Tuesday,Pectoral fly,5,unspecified,1,33.75,machine stack,12,,Reported as 30 + 3.75 kg.
+2026-11-03,Tuesday,Pectoral fly,5,unspecified,2,37.5,machine stack,10,,
+2026-11-03,Tuesday,Pectoral fly,5,unspecified,3,45,machine stack,5,,
 2026-11-03,Tuesday,Cable lateral raise,,unspecified,1,2.5,each hand,10,,
 2026-11-03,Tuesday,Cable lateral raise,,unspecified,2,5,each side,10,,
 2026-11-03,Tuesday,Leg press,5,unspecified,1,52.5,machine stack,20,,
@@ -120,8 +120,8 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-11-23,Monday,Side-lying leg raise,,unspecified,1,10,per leg,20,,User confirmed 20 reps on each leg; daily exercise.
 2026-11-24,Tuesday,Wide-stance leg press,5,working,1,60,machine stack,23,0,User-reported set. User's standing method is working sets to failure; applied to this session per clarification on 2026-11-24.
 2026-11-24,Tuesday,Wide-stance leg press,5,working,2,63.75,machine stack,10,0,Reported as 60 + 3.75 kg. User's standing method is working sets to failure; applied to this session per clarification on 2026-11-24.
-2026-11-24,Tuesday,Rear-delt fly,5,working,1,37.5,machine stack,10,0,User-reported set. User's standing method is working sets to failure; applied to this session per clarification on 2026-11-24.
-2026-11-24,Tuesday,Rear-delt fly,5,working,2,41.25,machine stack,5,0,Reported as 37.5 + 3.75 kg. User's standing method is working sets to failure; applied to this session per clarification on 2026-11-24.
+2026-11-24,Tuesday,Pectoral fly,5,working,1,37.5,machine stack,10,0,User-reported set. User's standing method is working sets to failure; applied to this session per clarification on 2026-11-24.
+2026-11-24,Tuesday,Pectoral fly,5,working,2,41.25,machine stack,5,0,Reported as 37.5 + 3.75 kg. User's standing method is working sets to failure; applied to this session per clarification on 2026-11-24.
 2026-11-24,Tuesday,Dumbbell Romanian deadlift,,working,1,12.5,per dumbbell,10,0,15 kg per dumbbell = 30 kg total; user clarified load basis.
 2026-11-24,Tuesday,Dumbbell Romanian deadlift,,working,2,15,per dumbbell,10,0,15 kg per dumbbell = 30 kg total; user clarified load basis.
 2026-11-24,Tuesday,Calf raise,5,working,1,37.5,machine stack,19,0,User's standing method is working sets to failure; applied to this session per clarification on 2026-11-24.
@@ -169,8 +169,8 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-11-27,Friday,Lat pulldown,,working,4,41.25,machine stack,5,0,Very-wide grip; second reported grip sequence; 41.25 kg; same as the 2026-11-25 confirmed machine-stack load; user confirmed this on 2026-11-28.
 2026-11-27,Friday,Lat pulldown,,working,5,41.25,machine stack,3,0,Wide grip; second reported grip sequence; 41.25 kg; same as the 2026-11-25 confirmed machine-stack load; user confirmed this on 2026-11-28.
 2026-11-27,Friday,Lat pulldown,,working,6,41.25,machine stack,3,0,Close grip; second reported grip sequence; 41.25 kg; same as the 2026-11-25 confirmed machine-stack load; user confirmed this on 2026-11-28.
-2026-11-27,Friday,Rear-delt fly,5,working,1,41.25,machine stack,8,0,Reported as 37.5 + 3.75 kg.
-2026-11-27,Friday,Rear-delt fly,5,working,2,41.25,machine stack,8,0,Reported as 37.5 + 3.75 kg.
+2026-11-27,Friday,Pectoral fly,5,working,1,41.25,machine stack,8,0,Reported as 37.5 + 3.75 kg.
+2026-11-27,Friday,Pectoral fly,5,working,2,41.25,machine stack,8,0,Reported as 37.5 + 3.75 kg.
 2026-11-27,Friday,Biceps curl,5,working,1,37.5,machine stack,6,0,One set reported.
 2026-11-27,Friday,Triceps,5,working,1,33.75,machine stack,11,0,Reported as 30 + 3.75 kg.
 2026-11-27,Friday,Triceps,5,working,2,,machine stack,11,0,Load not stated for this set.
@@ -221,8 +221,8 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-01,Tuesday,Incline chest press,4,working,2,30,machine stack,5,0,
 2026-12-01,Tuesday,Shoulder press,5,working,1,26.5,machine stack,4,0,Load recorded exactly as reported; confirm whether 26.5 kg or 26.25 kg.
 2026-12-01,Tuesday,Shoulder press,5,working,2,26.25,machine stack,6,0,Reported as 22.5 + 3.75 kg.
-2026-12-01,Tuesday,Rear-delt fly,5,working,1,45,machine stack,8,0,
-2026-12-01,Tuesday,Rear-delt fly,5,working,2,45,machine stack,4,0,
+2026-12-01,Tuesday,Pectoral fly,5,working,1,45,machine stack,8,0,
+2026-12-01,Tuesday,Pectoral fly,5,working,2,45,machine stack,4,0,
 2026-12-01,Tuesday,Abdominal crunch,7,working,1,52.5,machine stack,16,0,
 2026-12-01,Tuesday,Abdominal crunch,7,working,2,52.5,machine stack,6,0,
 2026-12-01,Tuesday,Neck isometric - front,,working,1,,,,,10-second hold.
@@ -251,3 +251,19 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-03,Thursday,Seated knee raises,,working,2,bodyweight,bodyweight,50,0,
 2026-12-03,Thursday,Triceps,5,working,2,37.5,machine stack,7,0,
 2026-12-03,Thursday,Seated cable row,,working,2,52.5,machine stack,5,0,Adjustment setting unknown.
+2026-12-04,Friday,Pectoral fly,5,working,1,45,machine stack,9,0,Exercise previously mislabeled as rear-delt fly; pectoral fly confirmed by user.
+2026-12-04,Friday,Pectoral fly,5,working,2,48.75,machine stack,7,0,Reported as 45 + 3.75 kg; exercise previously mislabeled as rear-delt fly.
+2026-12-04,Friday,Wide-stance leg press,5,working,1,75,machine stack,18,0,
+2026-12-04,Friday,Wide-stance leg press,5,working,2,75,machine stack,11,0,
+2026-12-04,Friday,Standing side leg raise,,working,1,15,per leg,30,0,30 reps each side; 15 kg per leg.
+2026-12-04,Friday,Standing side leg raise,,working,2,15,per leg,30,0,30 reps each side; 15 kg per leg.
+2026-12-04,Friday,Farmer's carry,,working,1,22.5,per hand,1,0,One carry/round; distance and duration not reported.
+2026-12-04,Friday,Farmer's carry,,working,2,22.5,per hand,1,0,One carry/round; distance and duration not reported.
+2026-12-04,Friday,Neck isometric - front,,working,1,,,,,10-second hold.
+2026-12-04,Friday,Neck isometric - front,,working,2,,,,,10-second hold.
+2026-12-04,Friday,Neck isometric - back,,working,1,,,,,10-second hold.
+2026-12-04,Friday,Neck isometric - back,,working,2,,,,,10-second hold.
+2026-12-04,Friday,Neck isometric - left,,working,1,,,,,10-second hold.
+2026-12-04,Friday,Neck isometric - left,,working,2,,,,,10-second hold.
+2026-12-04,Friday,Neck isometric - right,,working,1,,,,,10-second hold.
+2026-12-04,Friday,Neck isometric - right,,working,2,,,,,10-second hold.

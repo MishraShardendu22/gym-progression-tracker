@@ -59,7 +59,7 @@ The training week begins on **Sunday, Day 1**. The current authoritative day-by-
 
 Lat pulldown is scheduled Sunday, Thursday, and Saturday. Every session has exactly **2 working sets**. Each working set is one continuous very-wide → wide → close grip sequence. Record reps for each grip separately and the combined total per working set. Do not count the three grips as three working sets.
 
-Flat chest press is scheduled twice weekly; incline chest press and shoulder press are each scheduled twice weekly. Do not add chest fly. Rear-delt fly remains the rear-delt isolation exercise.
+Flat chest press is scheduled twice weekly; incline chest press and shoulder press are each scheduled twice weekly. Do not add a second, separate fly movement. Rear-delt fly remains the rear-delt isolation exercise.
 
 Never shift the split to compensate for a missed workout. Wednesday remains the fixed complete rest day.
 

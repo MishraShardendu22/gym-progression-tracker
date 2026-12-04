@@ -10,7 +10,7 @@ The machine inventory below is confirmed for the user's current Bengaluru gym. T
 - Abdominal machine: setting 7.
 - Back extension machine: setting 1.
 - Combined biceps/triceps machine: setting 5.
-- Rear-delt fly machine: setting 5.
+- Pectoral fly machine: setting 5.
 - Cable machine: used for lateral raises and pulls only. Lateral raise load: 5 kg per hand.
 - Dumbbells for RDL: 15 kg per dumbbell, 30 kg total.
 - Pull-up station: daily bodyweight max-rep pull-ups.
@@ -30,7 +30,7 @@ See [`personal-records.csv`](personal-records.csv) for the current PR/best bench
 | Shoulder press | 5 | 26.5 kg × 4; 26.25 kg × 6 | Latest session 2026-12-01. First load was reported as 26.5 kg and requires confirmation; second was 22.5 + 3.75 kg. |
 | Lat pulldown | Unknown | 41.25 kg × 5/3/3 (11 total), then 5/5/8 (18 total) | Latest session 2026-11-29: 2 working sets, each very-wide/wide/close sequence. Machine-stack load confirmed; adjustment setting unknown. |
 | Seated row | Unknown | 45 kg × 9, 9 | Latest session 2026-11-25. |
-| Rear-delt fly | 5 | 45 kg × 8, then × 4 | Latest session 2026-12-01; both sets below 10 reps. |
+| Pectoral fly | 5 | 45 kg × 8, then × 4 | Latest session 2026-12-01; both sets below 10 reps. |
 | Biceps curl machine | 5 | 30 kg × 10; 33.75 kg × 8 | Latest session 2026-11-26. New qualifying load PR: 30 kg × 10; 33.75 kg × 8 is below the 10-rep threshold. |
 | Triceps exercise/machine | 5 | 33.75 kg × 11; second set 11 reps at unreported load | Latest session 2026-11-27. First set establishes a qualifying load PR at 33.75 kg × 11; second-set load remains unknown. |
 | Abdominal machine | 7 | 52.5 kg × 16, then × 6 | Latest session 2026-12-01. New qualifying load PR at 52.5 kg × 16. |
@@ -59,7 +59,7 @@ See [`personal-records.csv`](personal-records.csv) for the current PR/best bench
 | Abdominal machine | 7 | Bengaluru |
 | Back extension | 1 | Bengaluru |
 | Biceps / triceps | 5 | Bengaluru, combined machine |
-| Rear-delt fly | 5 | Bengaluru |
+| Pectoral fly | 5 | Bengaluru |
 | Cable machine | N/A | Lateral raises and pulls only |
 
 ## Current fixed performance references
@@ -96,7 +96,7 @@ See `personal-records.csv` for current PRs, `workout-log.csv` for complete set-l
 ## Latest session update: 2026-11-27
 - Lat pulldown: user confirmed on 2026-11-28 that all six reported sets used 41.25 kg machine stack, matching the last confirmed load from 2026-11-25. Reps: very-wide/wide/close 5/2/2, then 5/3/3. The load is now recorded in workout-log.csv; machine adjustment setting remains unknown.
 - Lat pulldown: two grip sequences, very-wide/wide/close. First sequence: 5/2/2 reps; second: 5/3/3 reps. User confirmed on 2026-11-28 that all six sets used 41.25 kg machine stack. Machine adjustment setting remains unknown.
-- Rear-delt fly setting 5: 41.25 kg (37.5 + 3.75) × 8 for both reported sets.
+- Pectoral fly setting 5: 41.25 kg (37.5 + 3.75) × 8 for both reported sets.
 - Biceps curl setting 5: 37.5 kg × 6; one set reported, below the 10-rep threshold.
 - Triceps setting 5: 33.75 kg (30 + 3.75) × 11, followed by 11 reps with load not reported.
 - Dumbbell RDL: 15 kg per dumbbell × 11, then × 10 (30 kg total).
@@ -141,7 +141,7 @@ The 2026-12-01 entry prescribing 3 separate grip-specific sets was incorrect and
 - Dumbbell RDL: 15 kg per dumbbell × 10; one set reported, second set not reported.
 - Incline chest press setting 4: 26.25 kg × 7, then 30 kg × 5.
 - Shoulder press setting 5: 26.5 kg × 4 (load as reported, confirm whether 26.5 or 26.25 kg), then 26.25 kg × 6.
-- Rear-delt fly setting 5: 45 kg × 8 and × 4.
+- Pectoral fly setting 5: 45 kg × 8 and × 4.
 - Abdominal machine setting 7: 52.5 kg × 16 and × 6. New qualifying load PR: 52.5 kg × 16.
 - Neck isometrics: two rounds of 10-second holds in each of four directions.
 
@@ -154,3 +154,11 @@ The 2026-12-01 entry prescribing 3 separate grip-specific sets was incorrect and
 - Triceps setting 5: 41.25 kg x 10, then 37.5 kg x 7. New qualifying load PR: 41.25 kg x 10.
 - Calf raise setting 5: 56.25 kg x 6, then 52.5 kg x 10. Do not increase next exposure because the heavier set was below 10 reps.
 - Seated knee raises: bodyweight x 50 for two sets; the 75-rep best benchmark remains unchanged.
+
+
+## Latest session update: 2026-12-04
+- Pectoral fly setting 5: 45 kg x 9, then 48.75 kg x 7. Both sets below the 10-rep minimum. This movement was previously mislabeled as rear-delt fly.
+- Wide-stance leg press setting 5: 75 kg x 18 and x 11. Existing best remains 75 kg x 23; retain 75 kg next exposure.
+- Standing side leg raise: 15 kg per leg x 30 reps per side for two sets.
+- Farmer's carry: 22.5 kg each hand for two carries; distance and duration not reported.
+- Neck isometrics: two 10-second holds per direction, four directions.

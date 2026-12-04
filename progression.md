@@ -15,7 +15,7 @@ The canonical rules are in [instruction.md](instruction.md). In brief:
 
 ## Confirmed Bengaluru equipment
 
-The current Bengaluru inventory is confirmed in [PROGRAM.md](PROGRAM.md) and [instruction.md](instruction.md): combined chest/incline/shoulder press (settings 3/4/5); combined leg press/calf raise (setting 5); combined lat pulldown/seated row; abdominal machine (setting 7); back extension (setting 1); combined biceps/triceps (setting 5); rear-delt fly (setting 5); cable machine used for lateral raises and pulls; dumbbells for RDL; pull-up station. Seated/lying hamstring curl is unavailable. Do not classify the confirmed machines as Kanpur-only.
+The current Bengaluru inventory is confirmed in [PROGRAM.md](PROGRAM.md) and [instruction.md](instruction.md): combined chest/incline/shoulder press (settings 3/4/5); combined leg press/calf raise (setting 5); combined lat pulldown/seated row; abdominal machine (setting 7); back extension (setting 1); combined biceps/triceps (setting 5); Pectoral fly (setting 5); cable machine used for lateral raises and pulls; dumbbells for RDL; pull-up station. Seated/lying hamstring curl is unavailable. Do not classify the confirmed machines as Kanpur-only.
 
 ## Automatic carry-forward
 
@@ -74,7 +74,7 @@ Follow the user's strength-biased hypertrophy style, failure-based minimum-10-re
 
 ## Confirmed update: 2026-11-03 Tuesday
 - Shoulder press setting 5: 15 kg x 10, 15 kg x 8.
-- Rear-delt fly setting 5: 33.75 kg x 12, 37.5 kg x 10, 45 kg x 5.
+- Pectoral fly setting 5: 33.75 kg x 12, 37.5 kg x 10, 45 kg x 5.
 - Cable lateral raise: 2.5 kg each hand x 10, then 5 kg each side x 10. The exact cable loading convention is recorded as reported.
 - Leg press setting 5: 52.5 kg x 20, 60 kg x 21, 63.75 kg x 21.
 - Calf raise setting 5: 30 kg x 23, 33.75 kg x 21, 37.5 kg x 23.
@@ -124,7 +124,7 @@ Follow the user's strength-biased hypertrophy style, failure-based minimum-10-re
 
 ## Confirmed update: 2026-11-24 Tuesday
 - Wide-stance leg press setting 5: 60 kg x 23, then 63.75 kg (60 + 3.75) x 10.
-- Rear-delt fly setting 5: 37.5 kg x 10, then 41.25 kg (37.5 + 3.75) x 5. The heavier set fell below the usual isolation rep range; do not increase load.
+- Pectoral fly setting 5: 37.5 kg x 10, then 41.25 kg (37.5 + 3.75) x 5. The heavier set fell below the usual isolation rep range; do not increase load.
 - Dumbbell RDL: 12.5 kg x 10, then 15 kg x 10. Per-dumbbell versus combined load was not specified.
 - Calf raise setting 5: 37.5 kg x 19 and x 18.
 - Shoulder press setting 5: 15 kg x 17 and x 10.
@@ -147,7 +147,7 @@ Follow the user's strength-biased hypertrophy style, failure-based minimum-10-re
 
 
 ## User confirmation and current-gym corrections: 2026-11-24
-- Full Bengaluru equipment inventory confirmed: combined chest/incline/shoulder press machine with settings 3/4/5; combined leg press/calf raise machine setting 5; combined lat pulldown/seated row machine; abdominal machine setting 7; back extension setting 1; combined biceps/triceps machine setting 5; rear-delt fly setting 5; cable machine used for lateral raises and pulls; dumbbells; pull-up station. These are not Kanpur-only machines. Seated/lying hamstring curl remains unavailable.
+- Full Bengaluru equipment inventory confirmed: combined chest/incline/shoulder press machine with settings 3/4/5; combined leg press/calf raise machine setting 5; combined lat pulldown/seated row machine; abdominal machine setting 7; back extension setting 1; combined biceps/triceps machine setting 5; Pectoral fly setting 5; cable machine used for lateral raises and pulls; dumbbells; pull-up station. These are not Kanpur-only machines. Seated/lying hamstring curl remains unavailable.
 - RDL load basis: 15 kg per dumbbell, 30 kg total. 2026-11-24 set data corrected accordingly.
 - Lateral raise: 5 kg per hand on the cable machine.
 - Side-lying leg raise: 20 kg per leg × 30 reps per leg. 2026-11-24 record corrected from the earlier ambiguous/wrong entry.
@@ -162,7 +162,7 @@ Follow the user's strength-biased hypertrophy style, failure-based minimum-10-re
 
 
 ## Explicit user correction: 2026-11-24
-- The complete machine inventory above is confirmed in Bengaluru. Do not confuse it with Kanpur equipment. The settings are: chest 3, incline 4, shoulder 5, leg press/calf 5, lat/row combined setting unknown, abs 7, back extension 1, biceps/triceps 5, rear delt 5.
+- The complete machine inventory above is confirmed in Bengaluru. Do not confuse it with Kanpur equipment. The settings are: chest 3, incline 4, shoulder 5, leg press/calf 5, lat/row combined setting unknown, abs 7, back extension 1, biceps/triceps 5, pectoral fly 5.
 - Daily pull-ups are a separate max-rep exercise, including Wednesdays. Latest is 4 bodyweight reps.
 - Side-lying leg raises are 20 kg per leg for 30 reps per leg.
 - Farmer's carry is 20 kg in each hand, 3 rounds on normal training days.
@@ -193,7 +193,7 @@ Follow the user's strength-biased hypertrophy style, failure-based minimum-10-re
 
 ## Confirmed update: 2026-11-27 Friday
 - Lat pulldown: two grip sequences, very-wide/wide/close, with reps 5/2/2 and 5/3/3. User confirmed on 2026-11-28 that all six sets used 41.25 kg machine stack, matching the 2026-11-25 load. Machine adjustment setting remains unknown; all reported reps were below 10.
-- Rear-delt fly setting 5: 41.25 kg × 8 for both sets. Below the 10-rep minimum; do not increase.
+- Pectoral fly setting 5: 41.25 kg × 8 for both sets. Below the 10-rep minimum; do not increase.
 - Biceps curl setting 5: 37.5 kg × 6. Below the 10-rep minimum; reduce or hold at a lower load next exposure.
 - Triceps setting 5: 33.75 kg × 11, then 11 reps with load unspecified. First set qualifies at 33.75 kg for the 10-rep load threshold; second set's load remains unknown.
 - Dumbbell RDL: 15 kg per dumbbell × 11, then × 10 (30 kg total). Keep the load for now; preserve technical execution.
@@ -247,7 +247,7 @@ The user changed the scheduled lat-pulldown prescription to exactly 3 separate w
 - Dumbbell RDL: 15 kg per dumbbell × 10 for one reported set; second set was not reported. Maintain technical execution and do not infer a second set.
 - Incline chest press setting 4: 26.25 kg × 7, then 30 kg × 5. Both sets below 10 reps; reduce or hold next exposure according to the minimum-10-rep load rule.
 - Shoulder press setting 5: first set reported as 26.5 kg × 4 (exact load requires confirmation), second set 26.25 kg × 6 (22.5 + 3.75). Both below 10 reps; do not increase.
-- Rear-delt fly setting 5: 45 kg × 8 and × 4. Both below 10 reps; reduce load next exposure.
+- Pectoral fly setting 5: 45 kg × 8 and × 4. Both below 10 reps; reduce load next exposure.
 - Abdominal machine setting 7: 52.5 kg × 16 and × 6. The first set establishes a new qualifying load PR at 52.5 kg × 16; second set remains recorded at the same load.
 - Neck isometrics: two 10-second holds in each of four directions (front, back, left, right).
 - All reported working sets follow the standing failure-based method. No RIR was separately reported.
@@ -266,3 +266,11 @@ The 2026-12-01 repository entry prescribing 3 separate grip-specific working set
 - Calf raise setting 5: 56.25 kg x 6, then 52.5 kg x 10. Do not increase next exposure; the heavier set was below 10 reps.
 - Seated knee raises: bodyweight x 50 for both sets. Existing 75-rep benchmark remains unchanged.
 - All reported sets recorded as working sets under the standing failure rule; no separate RIR supplied.
+
+
+## Confirmed update: 2026-12-04 Friday
+- Pectoral fly setting 5: 45 kg x 9, then 48.75 kg x 7. Both below 10 reps; hold or reduce next exposure. Historical entries previously labeled rear-delt fly refer to this same pectoral-fly exercise. The existing 37.5 kg x 10 qualifying benchmark remains unchanged.
+- Wide-stance leg press setting 5: 75 kg x 18 and x 11. Existing best remains 75 kg x 23; retain 75 kg next exposure.
+- Standing side leg raise: 15 kg per leg x 30 reps per side for two sets.
+- Farmer's carry: 22.5 kg each hand for two carries/rounds; distance and duration not reported. No new comparable carry benchmark.
+- Neck isometrics: two 10-second holds per direction, four directions.

@@ -84,7 +84,7 @@ Latest confirmed load history: 41.25 kg on the machine stack. The 2026-11-27 ses
 - Farmer's carry: 2× (Monday, Friday)
 - Four-direction neck isometrics: 2× (Tuesday, Friday)
 
-Do not add chest fly. Flat and incline chest presses remain the user's chest exercises; rear-delt fly remains the rear-delt isolation movement.
+Do not add a second, separate fly movement. Flat and incline chest presses remain the user's chest exercises; rear-delt fly remains the rear-delt isolation movement.
 
 Never shift the schedule to compensate for a missed workout. Wednesday remains the fixed full rest day.
 
@@ -129,7 +129,7 @@ Follow the exact day-by-day schedule and weekly frequencies in the Fixed weekly 
 - Wide-stance leg press is the intended leg-press variation. Use this exact name.
 - Every lat-pulldown session uses exactly 2 working sets, each one continuous very-wide, wide, close grip sequence.
 - Wednesday is a complete rest day with no gym training or scheduled exercise.
-- Do not add chest fly. The user has chosen to retain flat and incline chest presses without chest-fly isolation.
+- Do not add chest fly. The existing scheduled pectoral fly is the corrected identity of the movement previously mislabeled as rear-delt fly.
 - Do not add exercises solely to increase session length. Keep the 2-set default for all exercises, including lat pulldown. Each lat-pulldown working set contains the three grip variations in sequence.
 
 ## Training method, exercise order, and working sets
