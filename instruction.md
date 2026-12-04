@@ -78,7 +78,7 @@ All equipment and settings below are confirmed by the user as present in the cur
 | Abdominal machine | Abs | 7 |
 | Back extension machine | Back extension | 1 |
 | Combined biceps / triceps machine | Biceps and triceps exercises | 5 |
-| Pectoral fly machine | pectoral flys | 5 |
+| Pectoral fly machine | pectoral fly | 5 |
 | Cable machine | Lateral raises and pulls only | Lateral raise: 5 kg per hand |
 | Dumbbells | Romanian deadlifts | Latest: 15 kg per dumbbell |
 | Pull-up station | Daily bodyweight pull-ups | Bodyweight |
