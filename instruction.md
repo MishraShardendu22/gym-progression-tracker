@@ -59,7 +59,7 @@ The training week begins on **Sunday, Day 1**. The current authoritative day-by-
 
 Lat pulldown is scheduled Sunday, Thursday, and Saturday. Every session has exactly **2 working sets**. Each working set is one continuous very-wide → wide → close grip sequence. Record reps for each grip separately and the combined total per working set. Do not count the three grips as three working sets.
 
-Flat chest press is scheduled twice weekly; incline chest press and shoulder press are each scheduled twice weekly. Do not add a second, separate fly movement. Rear-delt fly remains the rear-delt isolation exercise.
+Flat chest press is scheduled twice weekly; incline chest press and shoulder press are each scheduled twice weekly. Do not add a second, separate fly movement. Pectoral fly remains the pectoral-fly isolation exercise.
 
 Never shift the split to compensate for a missed workout. Wednesday remains the fixed complete rest day.
 
@@ -78,7 +78,7 @@ All equipment and settings below are confirmed by the user as present in the cur
 | Abdominal machine | Abs | 7 |
 | Back extension machine | Back extension | 1 |
 | Combined biceps / triceps machine | Biceps and triceps exercises | 5 |
-| Rear-delt fly machine | Rear delts | 5 |
+| Pectoral fly machine | pectoral flys | 5 |
 | Cable machine | Lateral raises and pulls only | Lateral raise: 5 kg per hand |
 | Dumbbells | Romanian deadlifts | Latest: 15 kg per dumbbell |
 | Pull-up station | Daily bodyweight pull-ups | Bodyweight |
@@ -96,7 +96,7 @@ These are the latest confirmed baselines, not prescriptions to blindly repeat re
 | Wide-stance leg press | Setting 5. 60 kg × 23, then 63.75 kg × 10, on 2026-11-24 |
 | Calf raise | Setting 5. 37.5 kg × 19 and × 18, on 2026-11-24 |
 | Shoulder press | Setting 5. 15 kg × 17 and × 10, on 2026-11-24 |
-| Rear-delt fly | Setting 5. 37.5 kg × 10, then 41.25 kg × 5, on 2026-11-24 |
+| Pectoral fly | Setting 5. 37.5 kg × 10, then 41.25 kg × 5, on 2026-11-24 |
 | Dumbbell RDL | 12.5 kg per dumbbell × 10, then 15 kg per dumbbell × 10. The second set is 30 kg total |
 | Cable lateral raise | 5 kg per hand × 5 on 2026-11-24 |
 | Side-lying leg raise | 20 kg per leg × 30 reps per leg |
@@ -148,3 +148,7 @@ For lat pulldown specifically, the last confirmed machine-stack load is 41.25 kg
 
 ## Lat-pulldown correction history
 The 2026-12-01 repository entry prescribing 3 separate grip-specific working sets was incorrect and is superseded by the user's explicit correction on 2026-12-02. The current prescription is exactly 2 working sets per scheduled session. Each working set is one continuous very-wide → wide → close grip sequence. Record each grip's reps and the combined total for each sequence. Historical sessions remain recorded in their original format. The latest confirmed load remains 41.25 kg machine stack; the 2026-11-29 sequences were 5/3/3 (11 total) and 5/5/8 (18 total). Machine adjustment setting remains unknown.
+
+
+## Exercise identity correction: 2026-12-04
+The scheduled movement previously mislabeled as rear-delt fly is correctly identified as pectoral fly (chest fly / pec deck). This is a correction to the identity of the existing Tuesday/Friday movement, not an additional exercise. Preserve historical loads, repetitions, and the previously recorded machine setting of 5.

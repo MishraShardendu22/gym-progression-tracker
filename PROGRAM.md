@@ -25,7 +25,7 @@ The training week starts on **Sunday** (Day 1). The scheduled workout start time
 - Romanian deadlift (RDL)
 - Incline chest press
 - Shoulder press
-- Rear-delt fly
+- Pectoral fly
 - Abdominal crunch
 - Four-direction neck isometric holds
 
@@ -43,7 +43,7 @@ No gym training or scheduled exercise. Do not schedule neck work, abs, pull-ups,
 
 ### Friday — Legs + accessories
 - Wide-stance leg press
-- Rear-delt fly
+- Pectoral fly
 - Standing side leg raises with a weighted plate
 - Four-direction neck isometric holds
 - Farmer's carry
@@ -77,14 +77,14 @@ Latest confirmed load history: 41.25 kg on the machine stack. The 2026-11-27 ses
 - Calf raises: 2× (Monday, Thursday)
 - RDL: 1× (Tuesday)
 - Conventional deadlift: 1× (Saturday)
-- Rear-delt fly: 2× (Tuesday, Friday)
+- Pectoral fly: 2× (Tuesday, Friday)
 - Seated knee raises: 2× (Monday, Thursday)
 - Abdominal crunch: 2× (Tuesday, Saturday)
 - Standing side leg raises: 2× (Monday, Friday)
 - Farmer's carry: 2× (Monday, Friday)
 - Four-direction neck isometrics: 2× (Tuesday, Friday)
 
-Do not add a second, separate fly movement. Flat and incline chest presses remain the user's chest exercises; rear-delt fly remains the rear-delt isolation movement.
+Do not add a second, separate fly movement. Flat and incline chest presses remain the user's chest exercises; Pectoral fly remains the pectoral-fly isolation movement.
 
 Never shift the schedule to compensate for a missed workout. Wednesday remains the fixed full rest day.
 
@@ -98,7 +98,7 @@ The user is currently training in **Bengaluru**. The following equipment is expl
 - Abdominal machine, setting 7.
 - Back extension machine, setting 1.
 - Combined biceps/triceps machine, setting 5 for each exercise.
-- Rear-delt fly machine, setting 5.
+- Pectoral fly machine, setting 5.
 - Cable machine, used by the user for lateral raises and pulls only. Lateral raise load is 5 kg per hand.
 - Dumbbells, used for RDL. Latest RDL load is 15 kg per dumbbell, 30 kg total.
 - Pull-up bar / pull-up station.
@@ -129,7 +129,7 @@ Follow the exact day-by-day schedule and weekly frequencies in the Fixed weekly 
 - Wide-stance leg press is the intended leg-press variation. Use this exact name.
 - Every lat-pulldown session uses exactly 2 working sets, each one continuous very-wide, wide, close grip sequence.
 - Wednesday is a complete rest day with no gym training or scheduled exercise.
-- Do not add chest fly. The existing scheduled pectoral fly is the corrected identity of the movement previously mislabeled as rear-delt fly.
+- Do not add a separate additional fly movement beyond the existing scheduled pectoral fly. The existing scheduled pectoral fly is the corrected identity of the movement previously mislabeled as Pectoral fly.
 - Do not add exercises solely to increase session length. Keep the 2-set default for all exercises, including lat pulldown. Each lat-pulldown working set contains the three grip variations in sequence.
 
 ## Training method, exercise order, and working sets
@@ -174,3 +174,7 @@ See [PHASE-2026-11-22-to-2026-12-05.md](PHASE-2026-11-22-to-2026-12-05.md). The 
 
 ### Lat-pulldown correction history
 The 2026-12-01 entry prescribing 3 separate grip-specific sets was incorrect and is superseded by the user's explicit correction on 2026-12-02. Current prescription: exactly 2 working sets per session, each one continuous very-wide → wide → close sequence. Historical sessions remain unchanged.
+
+
+## Exercise identity correction: 2026-12-04
+The scheduled movement previously mislabeled as rear-delt fly is correctly identified as pectoral fly (chest fly / pec deck). This is a correction to the identity of the existing Tuesday/Friday movement, not an additional exercise. Preserve historical loads, repetitions, and the previously recorded machine setting of 5.
