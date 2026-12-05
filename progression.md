@@ -247,3 +247,12 @@ New 7-day split; full details and evidence in PROGRAM.md.
 - **Leg press is always wide stance.** The 9 older rows logged as "Leg press" (2026-10-31, 11-01, 11-03) are relabelled "Wide-stance leg press", with a note on each row. The separate `leg_press` PR row and `known_records.leg_press` entry were removed. The wide-stance PR stays 75 kg × 23 (2026-11-30), which is higher than the old 63.75 kg × 21.
 - **Side-lying hip abduction is not an exercise the user does.** The `side_lying_hip_abduction` PR row and `known_records` entry were removed. The 5 logged "Side-lying leg raise" rows (2026-11-23 to 2026-11-28) are kept as logged. Whether they were really standing side leg raises is unconfirmed, so they were not merged into the standing raise's PR.
 - **Follow-up, same day:** the user confirmed the 5 "Side-lying leg raise" rows (2026-11-23 to 2026-11-28) were standing side leg raises. They are relabelled "Standing side leg raise", with a note on each row. The standing side leg raise PR becomes 20 kg per leg × 30 (2026-11-24). That set was logged as a warm-up, under the old warm-up rule.
+
+## Confirmed update: 2026-12-05 Saturday
+- Conventional deadlift: reported ramp singles at 60, 62.5, 65 and 70 kg x 1 each. User reported feeling tired. The 70 kg single is the highest load reported in this session, but does not qualify for the >=10-clean-rep load PR. Preserve the technical-failure constraint; load basis and technical-failure status were not separately stated.
+- Incline chest press setting 4: 30 kg x 8, then 33.75 kg x 6. Both below 10 reps; do not increase next exposure.
+- Shoulder press setting 5: 26.25 kg x 10, 30 kg x 8 and 30 kg x 6. The 26.25 kg x 10 set establishes a new qualifying load PR; the heavier sets do not qualify. Updated the existing PR row in place.
+- Lat pulldown: two reported combo sets at 45 kg, with combined totals of 11 and 10 reps. Individual very-wide/wide/close grip reps were not reported and remain blank in the set-level log; adjustment setting remains unknown.
+- Abdominal crunch setting 7: 48.75 kg x 14, then 52.5 kg x 17 and x 12. The 52.5 kg x 17 set establishes a new qualifying load PR; updated the existing PR row in place.
+- User reported feeling tired during the session. No unreported sets or exercises have been inferred.
+
