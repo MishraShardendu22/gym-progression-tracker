@@ -27,14 +27,14 @@ Canonical exercise names to use in `workout-log.csv`, with the older names that 
 | Seated knee raises | – | Bodyweight | – | bodyweight | Mon |
 | Cable lateral raise | Lateral raise | Cable machine | – | per hand | Mon, Fri |
 | Pull-ups | Weighted pull-ups (added weight) | Pull-up station | – | bodyweight / added weight | Daily (to failure Mon, Thu) |
-| Standing side leg raise | Leg side raise, Leg side exercise | Weight plate | – | per leg | Daily |
+| Standing side leg raise | Leg side raise, Leg side exercise; the 5 "Side-lying leg raise" rows (2026-11-23 to 11-28) were relabelled on 2026-12-06 after the user confirmed they were standing raises | Weight plate | – | per leg | Daily |
 | Farmer's carry | – | Dumbbells | – | per hand | Daily |
 | Neck flexion | – (new) | Dumbbell held over a towel, lying on back | – | total | Sun, Wed |
 | Neck extension | – (new) | Dumbbell held over a towel, lying face down | – | total | Mon, Thu, Sat |
 | Neck lateral flexion | – (new) | Dumbbell held over a towel, lying on side, left and right | – | total | Tue, Fri |
 | Wrist curl | – (new) | Dumbbell | – | per dumbbell | Sun, Wed |
 | Reverse wrist curl | – (new) | Dumbbell | – | per dumbbell | Mon, Thu, Sat |
-| Side-lying leg raise (hip abduction) | – | – | – | per leg | **Not done by the user** (confirmed 2026-12-06). PR row removed; the 5 logged rows (2026-11-23 to 11-28) stay as logged, and it is unconfirmed whether they were really standing raises |
+| Side-lying leg raise (hip abduction) | – | – | – | per leg | **Not done by the user** (confirmed 2026-12-06) |
 | Neck isometric (front/back/left/right) | – | None | – | – | **Removed 2026-12-06** (history kept) |
 
 **Unavailable at this gym:** hamstring curl machine, leg extension machine.
