@@ -1,84 +1,71 @@
 {
-  "schema_version": 1,
-  "last_reconstructed_from_chat": "2026-12-01",
+  "schema_version": 2,
   "weekly_schedule": {
-    "sunday": "Upper body A: flat chest press, lat pulldown (2 working sets, each very-wide → wide → close sequence), seated cable row, biceps, triceps",
-    "monday": "Legs + core: wide-stance leg press, calf raises, seated knee raises, standing side leg raises, Farmer's carry",
-    "tuesday": "Pressing + posterior chain: RDL, incline chest press, shoulder press, Pectoral fly, abdominal crunch, four-direction neck isometrics",
-    "wednesday": "Complete rest: no gym training or scheduled exercise",
-    "thursday": "Upper body B: flat chest press, lat pulldown (2 working sets, each very-wide → wide → close sequence), seated cable row, biceps, triceps, calf raises, seated knee raises",
-    "friday": "Legs + accessories: wide-stance leg press, Pectoral fly, standing side leg raises, four-direction neck isometrics, Farmer's carry",
-    "saturday": "Strength day: conventional deadlift, incline chest press, shoulder press, lat pulldown (2 working sets, each very-wide → wide → close sequence), abdominal crunch"
+    "sunday": "Chest A + triceps + calves: flat chest press, pectoral fly, triceps, calf raise",
+    "monday": "Back A + biceps + side delts + abs: pull-ups (to failure), lat pulldown (2 combo sets), seated cable row, biceps curl, cable lateral raise, seated knee raises",
+    "tuesday": "Lower A (strength): deadlift, wide-stance leg press (3 sets)",
+    "wednesday": "Chest B + triceps + calves + abs: incline chest press, pectoral fly, triceps, calf raise, abdominal crunch",
+    "thursday": "Back B + biceps: pull-ups (to failure), lat pulldown (2 combo sets), seated cable row, biceps curl",
+    "friday": "Shoulders + hips: shoulder press, cable lateral raise, rear-delt fly",
+    "saturday": "Lower B: dumbbell Romanian deadlift, wide-stance leg press (3 sets), back extension, abdominal crunch",
+    "every_day": "Daily block: standing side leg raise (to failure), farmer's carry (to failure), pull-ups (to failure Mon/Thu, 1-2 reps short of failure other days); then neck and forearm per daily_rotation"
   },
   "fixed_exercises": {
-    "lat_pulldown": {
+    "default_working_sets": 2,
+    "wide_stance_leg_press": {
+      "working_sets": 3,
       "days": [
-        "Sunday",
-        "Thursday",
+        "Tuesday",
         "Saturday"
-      ],
-      "frequency": "3 times per week",
-      "working_sets": 2,
-      "set_order": [
-        {
-          "set_number": 1,
-          "grip_sequence": [
-            "very-wide",
-            "wide",
-            "close"
-          ]
-        },
-        {
-          "set_number": 2,
-          "grip_sequence": [
-            "very-wide",
-            "wide",
-            "close"
-          ]
-        }
-      ],
-      "note": "Exactly 2 working sets per scheduled session. Each set is one continuous very-wide → wide → close grip sequence. Record grip-specific reps and combined total per set.",
-      "status": "2026-12-03: 2 combo working sets, 45 kg x 5/4/4 (13 total) and 48.75 kg x 3/2/3 (8 total). Adjustment setting unknown."
+      ]
     },
-    "seated_knee_raises": {
-      "target": "75 bodyweight reps",
+    "lat_pulldown": {
       "days": [
         "Monday",
         "Thursday"
       ],
-      "latest_completed": "2026-12-03: bodyweight x 50 reps for two sets; previous best benchmark 75."
-    },
-    "farmers_carry": {
-      "days": [
-        "Monday",
-        "Friday"
+      "working_sets": 2,
+      "grip_sequence_per_set": [
+        "very-wide",
+        "wide",
+        "close"
       ],
-      "frequency": "2 times per week",
-      "latest_reported": "2026-11-28: 22.5 kg x 3 sets; whether load is per hand or total is unconfirmed."
+      "note": "Each of the 2 working sets is one continuous very-wide -> wide -> close sequence; log each grip's reps and the set total.",
+      "status": "2026-12-03: 2 combo working sets, 45 kg x 5/4/4 (13 total) and 48.75 kg x 3/2/3 (8 total). Adjustment setting unknown."
+    },
+    "pull_ups": {
+      "days": "daily",
+      "to_failure_days": [
+        "Monday",
+        "Thursday"
+      ],
+      "other_days": "2 sets stopped 1-2 reps short of failure"
     },
     "standing_side_leg_raise": {
-      "days": [
-        "Monday",
-        "Friday"
-      ],
-      "frequency": "2 times per week",
-      "latest_reported": "2026-11-28: 15 kg reported; reps and load basis not supplied."
+      "days": "daily",
+      "effort": "to failure"
     },
-    "abdominal_crunch": {
-      "days": [
-        "Tuesday",
-        "Saturday"
-      ],
-      "frequency": "2 times per week"
+    "farmers_carry": {
+      "days": "daily",
+      "effort": "to failure"
     },
-    "neck_isometrics": {
-      "days": [
-        "Tuesday",
-        "Friday"
-      ],
-      "frequency": "2 times per week",
-      "directions": "Four directions"
-    }
+    "neck": {
+      "days": "daily",
+      "sets": 2,
+      "reps": "15-30 slow",
+      "effort": "technical failure",
+      "rotation": "see daily_rotation"
+    },
+    "forearm": {
+      "days": "daily",
+      "sets": 2,
+      "reps": "15-25",
+      "effort": "to failure",
+      "rotation": "see daily_rotation"
+    },
+    "removed": [
+      "Four-direction neck isometric holds (removed 2026-12-06)"
+    ]
   },
   "known_records": {
     "chest_press": {
@@ -405,27 +392,15 @@
     "2026-12-04 Friday: pectoral fly 45 kg x 9 and 48.75 kg x 7; wide-stance leg press 75 kg x 18 and x 11; standing side leg raise 15 kg per leg x 30 per side twice; Farmer's carry 22.5 kg each hand for two carries; neck isometrics two 10-second holds in each of four directions."
   ],
   "daily_coaching_protocol": [
-    "Read instruction.md, agent.md, PROGRAM.md, current-state.json, EXERCISES.md, workout-log.csv, and relevant session notes before coaching or logging.",
-    "Use the current day-by-day split in PROGRAM.md and current-state.json. Training week starts Sunday; Wednesday is a complete rest day with no gym training or scheduled exercise.",
-    "The 2026-11-22 to 2026-12-05 temporary no-rest phase was superseded on 2026-11-28. Do not schedule or recommend training on Wednesday.",
-    "Lat pulldown is scheduled Sunday, Thursday, and Saturday. Each session has exactly 2 working sets, each a very-wide → wide → close sequence.",
-    "Flat chest press is scheduled twice weekly; incline chest press and shoulder press are each scheduled twice weekly. Do not add chest fly.",
-    "Follow the listed weekly schedule for leg press, calves, RDL, deadlift, rows, arms, pectoral flys, abs, neck isometrics, side leg raises, and Farmer's carries. Do not restore the previous daily warm-up or daily pull-up rules unless the user explicitly requests them.",
-    "Strength-biased training method: normally 2 working sets per exercise. The user's established working-set approach is failure-based with at least 10 clean reps as the load-selection minimum, continuing beyond 10 until failure. Do not prescribe RIR by default. Stop technically sensitive lifts such as RDL/deadlift before technique deteriorates.",
-    "Keep alternating sets available for non-competing exercises to save time, but do not pair exercises that substantially fatigue the same muscles when strength performance is the priority.",
-    "Use latest confirmed performance records and preserve unknown loads, reps, machine settings, and load basis. Never fabricate completed sessions or shift a missed session.",
-    "After a reported workout, update workout-log.csv, current-state.json, EXERCISES.md, progression.md, and the dated session note as appropriate. Commit only after writes succeed and verify persisted records.",
-    "Missing-load carry-forward: distinguish a missing load in the latest session from an unknown historical load. Search the latest prior confirmed load for that same exercise and equipment. If the user explicitly confirms that an omitted load was unchanged, apply that exact load to every affected set in the log and carry it into current-state and exercise references. Do not mark it unknown or ask again. If there is no prior confirmed load or no confirmation that it was unchanged, preserve the missing value and ask one focused clarification only when needed.",
-    "PR source of truth: read personal-records.csv for the single current PR/best benchmark row per exercise. Update that row in place only when a new qualifying PR is established. Do not duplicate PR tables or PR payloads in current-state.json. Keep current-state.json for latest session state and latest confirmed performance; workout-log.csv remains the complete append-only set history."
+    "Follow agent.md. Rules: instruction.md. Split and rotation: PROGRAM.md. Every day is a training day (program 2026-12-06)."
   ],
   "latest_session_reference": "sessions/2026-12-04.md",
   "week_start_day": "Sunday",
   "active_phase": {
-    "name": "Two-week return-to-training / maintenance phase",
-    "start_date": "2026-11-22",
-    "end_date": "2026-12-05",
-    "status": "Superseded on 2026-11-28 by the user's updated weekly split and fixed Wednesday rest day.",
-    "superseded_by": "Current weekly schedule in PROGRAM.md. The temporary no-rest-day/Wednesday override must not be applied."
+    "name": "7-day split",
+    "start_date": "2026-12-06",
+    "end_date": null,
+    "defined_in": "PROGRAM.md"
   },
   "equipment_availability": {
     "current_location": "Bengaluru",
@@ -472,8 +447,15 @@
         "setting": 5
       },
       {
-        "item": "Pectoral fly machine",
-        "setting": 5
+        "item": "Pec fly / rear-delt machine",
+        "exercises": [
+          "Pectoral fly",
+          "Rear-delt fly (reverse)"
+        ],
+        "settings": {
+          "pectoral_fly": 5,
+          "rear_delt_fly": "not recorded"
+        }
       },
       {
         "item": "Cable machine",
@@ -481,40 +463,71 @@
       },
       {
         "item": "Dumbbells",
-        "use": "Romanian deadlifts"
+        "use": "RDL, farmer's carry, neck work, forearm work"
       },
       {
         "item": "Pull-up station",
-        "use": "Daily bodyweight max-rep pull-ups"
+        "use": "Pull-ups"
+      },
+      {
+        "item": "Weight plates",
+        "use": "Standing side leg raise"
       }
     ],
     "explicitly_unavailable": [
-      "Seated/lying hamstring curl machine"
+      "Seated/lying hamstring curl machine",
+      "Leg extension machine"
     ],
-    "instruction": "Current Bengaluru inventory is confirmed by the user; see instruction.md and PROGRAM.md for the complete list. Do not label the listed machines as Kanpur-only. Seated/lying hamstring curl is unavailable."
+    "instruction": "See PROGRAM.md for the current equipment table."
   },
   "training_method": {
-    "warm_up": [
-      "Seated knee raises",
-      "Farmer's carries",
-      "Side-lying leg raises"
-    ],
-    "no_extra_warm_up_by_default": true,
-    "working_sets": "Normally 2 working sets per exercise, including lat pulldown. Each lat-pulldown working set is one continuous very-wide → wide → close grip sequence. If the user explicitly chooses 3 working sets across the workout, use 3 for the other exercises.",
-    "rep_rule": "Choose the heaviest practical load that permits at least 10 clean reps, then continue beyond 10 until failure. Ten is a minimum, not a cap.",
-    "failure_definition": "Stop when another clean concentric repetition cannot be completed. For RDL and other technically sensitive free-weight movements, stop at technical failure before form degrades.",
-    "next_session_load_rule": "If failure occurs above 10 reps, assess the smallest practical load increase. If failure occurs below 10, hold or reduce. At 10 reps, hold unless broader performance supports an increase.",
-    "logging": "Record actual load and reps per set. Track load PRs and rep PRs separately. Do not assign RIR by default.",
-    "exercise_order": "Strength-biased hypertrophy: main/heaviest compound lifts first while fresh; follow the day-by-day exercise order in PROGRAM.md."
+    "working_sets": "2 per exercise; wide-stance leg press 3; lat pulldown 2 combo sets",
+    "rep_rule": "Heaviest practical load allowing at least 10 clean reps, then continue to failure. 10 is a floor, not a cap.",
+    "failure_definition": "Next clean concentric rep impossible. Deadlift, RDL and neck stop at technical failure.",
+    "next_session_load_rule": "Above 10 at failure: smallest practical increase. Below 10: hold or reduce. Exactly 10: hold unless trend supports increase.",
+    "warm_up": "None; the user arrives warm.",
+    "exercise_order": "Main lifts, accessories, daily block, neck, forearm (grip last)."
   },
   "canonical_documents": {
-    "instruction": "instruction.md",
-    "agent": "agent.md",
-    "note": "instruction.md contains user-specific coaching rules. agent.md contains the tool-agnostic workflow for any AI agent."
+    "rules": "instruction.md",
+    "workflow": "agent.md",
+    "program": "PROGRAM.md",
+    "exercise_names": "EXERCISES.md"
   },
   "scheduled_start_time": {
     "time": "07:00",
     "timezone": "Asia/Kolkata",
     "note": "7:00 AM on every scheduled training day."
+  },
+  "program_version": "2026-12-06",
+  "daily_rotation": {
+    "sunday": {
+      "neck": "Neck flexion",
+      "forearm": "Wrist curl"
+    },
+    "monday": {
+      "neck": "Neck extension",
+      "forearm": "Reverse wrist curl"
+    },
+    "tuesday": {
+      "neck": "Neck lateral flexion",
+      "forearm": "Farmer's carry (counts as forearm work)"
+    },
+    "wednesday": {
+      "neck": "Neck flexion",
+      "forearm": "Wrist curl"
+    },
+    "thursday": {
+      "neck": "Neck extension",
+      "forearm": "Reverse wrist curl"
+    },
+    "friday": {
+      "neck": "Neck lateral flexion",
+      "forearm": "Farmer's carry (counts as forearm work)"
+    },
+    "saturday": {
+      "neck": "Neck extension",
+      "forearm": "Reverse wrist curl"
+    }
   }
 }

@@ -1,45 +1,6 @@
 # Progression Decisions
 
-## Current user-specific progression rules
-
-The canonical rules are in [instruction.md](instruction.md). In brief:
-
-- Strength-biased hypertrophy. Prioritize main/heaviest compound movements while fresh, after the user's established warm-up.
-- Every working set normally goes to failure. Select the heaviest practical load that permits at least 10 clean reps, then continue past 10 until failure. Ten is not a cap.
-- Above 10 reps at failure: assess the smallest practical load increase next session. Below 10: hold or reduce. Do not prescribe RIR by default.
-- RDL and other technically sensitive movements stop at technical failure before form deteriorates. No forced reps.
-- Normally 2 working sets per exercise. If the user opts for 3, use 3 across every exercise in that workout.
-- Warm-up is seated knee raises (75 reps on training days except Wednesday), Farmer's carries (20 kg each hand, 3 rounds on normal training days), and side-lying leg raises (20 kg per leg × 30 per leg daily). Do not add generic warm-up routines.
-- Pull-ups are daily max-rep bodyweight work; latest report: 4 reps.
-- Carry each new confirmed load and rep target forward. Maintain one current PR/best benchmark row per exercise in `personal-records.csv`, updating that row in place. Do not infer estimated 1RM. `workout-log.csv` retains every historical set.
-
-## Confirmed Bengaluru equipment
-
-The current Bengaluru inventory is confirmed in [PROGRAM.md](PROGRAM.md) and [instruction.md](instruction.md): combined chest/incline/shoulder press (settings 3/4/5); combined leg press/calf raise (setting 5); combined lat pulldown/seated row; abdominal machine (setting 7); back extension (setting 1); combined biceps/triceps (setting 5); Pectoral fly (setting 5); cable machine used for lateral raises and pulls; dumbbells for RDL; pull-up station. Seated/lying hamstring curl is unavailable. Do not classify the confirmed machines as Kanpur-only.
-
-## Automatic carry-forward
-
-- Farmer's carries: 20 kg in each hand, 3 rounds on normal training days, walking to and fro.
-- Seated knee raises: 75 bodyweight reps on training days except Wednesday.
-- Side-lying leg raises: 20 kg per leg × 30 reps per leg, daily.
-- Pull-ups: daily max clean bodyweight reps, latest 4.
-- RDL: 15 kg per dumbbell, 30 kg total.
-- Cable lateral raise: 5 kg per hand.
-- Use the latest dated set records for every other exercise.
-
-## Historical ambiguities to resolve
-1. Earlier dumbbell RDL entries do not always distinguish per-dumbbell from combined load. Latest 2026-11-24 entry remains unspecified.
-2. Lateral raise equipment/load convention remains unspecified.
-3. Side-lying leg-raise reps on 2026-11-24 may be per leg or total; not confirmed.
-4. Farmer's carry distance/time per round was not supplied on 2026-11-24.
-5. Historical machine availability from Kanpur/previous gyms is not confirmed for Bengaluru.
-
-## Older reconstructed ambiguities from previous gyms
-1. Chest press: user clarified the same weight/reps as incline press, currently represented as 10 kg × 10, but older entries differ.
-2. Incline press: both 10 kg × 10 and 10 kg × 12 appear in historical notes; set type is unclear.
-3. Dumbbell RDL: 7.5 kg × 10 recorded, but it is unknown whether this is per dumbbell or total.
-4. Several machine records lack clear warm-up/working-set labels.
-5. Lat pulldown and seated row machine adjustment settings are unknown.
+Dated progression decisions and rule changes, oldest first. Current rules: [instruction.md](instruction.md). Current split: [PROGRAM.md](PROGRAM.md). Superseded rule text: [archive/](archive).
 
 ## Confirmed update: 2026-11-01 Sunday
 - Chest press machine setting updated to 3. Latest recorded sets: 11.25 × 10, 15 × 10, 18.75 × 10.
@@ -47,21 +8,6 @@ The current Bengaluru inventory is confirmed in [PROGRAM.md](PROGRAM.md) and [in
 - Dumbbell RDL loads are confirmed as per dumbbell: 7.5 × 10, 10 × 10, 12.5 × 10.
 - Leg press setting remains 5. Latest sets: 48.75 kg with reps not recorded, 52.5 × 10, 52.5 × 9.
 - Calf raise setting remains 5. Latest sets: 30 × 12, 30 × 12, 30 × 16.
-
-## Update policy
-- New confirmed workout data takes precedence over inferred/reconstructed reference values.
-- Do not delete old session records to hide corrections. Amend current-state files and append a clear note in the relevant session or progression log.
-- Use a separate commit for a workout session or a coherent batch of corrections, with a descriptive commit message.
-- If GitHub is unavailable, tell the user and avoid claiming that a commit was made.
-
-## Daily coaching protocol
-
-Read `instruction.md`, `agent.md`, `PROGRAM.md`, `EXERCISES.md`, `current-state.json`, `workout-log.csv`, and relevant session notes before coaching. Follow the tool-agnostic workflow in `agent.md`. Determine local date/day in Asia/Kolkata. Apply only dated active-phase exceptions. Never shift the weekly split after a missed day.
-
-Use the complete confirmed Bengaluru equipment inventory in `instruction.md` and `PROGRAM.md`. The only explicitly unavailable listed machine is seated/lying hamstring curl. Warm-up is exactly seated knee raises, Farmer's carries, and side-lying leg raises. Pull-ups are also performed daily as separate max-rep bodyweight work.
-
-Follow the user's strength-biased hypertrophy style, failure-based minimum-10-rep method, and 2-or-3-sets-for-all rule. Recommend exact starting loads from latest results. Track load PR and rep PR separately and carry every new confirmed load/rep target forward. Log each set individually and preserve ambiguity. After reported sessions, update the CSV, current state, exercise references, progression notes, and dated session file. Verify GitHub writes before reporting a commit.
-
 
 ## Confirmed update: 2026-11-02 Monday
 - Lat pulldown machine setting remains unknown. Grip-by-grip sequence: 30 kg wide 5, less-wide 5, close 10; 33.75 kg wide 5, less-wide 5, close 5; 37.5 kg wide 5, less-wide 5, close 4. These are recorded as separate sets in the CSV; set type and RIR were not supplied.
@@ -274,3 +220,25 @@ The 2026-12-01 repository entry prescribing 3 separate grip-specific working set
 - Standing side leg raise: 15 kg per leg x 30 reps per side for two sets.
 - Farmer's carry: 22.5 kg each hand for two carries/rounds; distance and duration not reported. No new comparable carry benchmark.
 - Neck isometrics: two 10-second holds per direction, four directions.
+
+## Program change: 2026-12-06 (requested by the user)
+New 7-day split; full details and evidence in PROGRAM.md.
+- **Training every day.** The Wednesday rest day is removed.
+- **Muscle groups:**
+  - Chest with triceps on Sun and Wed.
+  - Back with biceps on Mon and Thu.
+  - Lower body on Tue (deadlift) and Sat (RDL).
+  - Shoulders on Fri.
+  - Calves Sun and Wed; abs Mon, Wed and Sat; side delts Mon and Fri.
+- **Added exercises:**
+  - Rear-delt fly on Fri: the pec fly machine also works in reverse.
+  - Daily block: standing side leg raise and farmer's carry to failure every day. Pull-ups to failure on Mon and Thu, and 1–2 reps short of failure on other days to protect lat recovery.
+  - Daily neck work with a dumbbell, rotating flexion, extension and lateral flexion.
+  - Daily forearm work with a dumbbell, rotating wrist curl and reverse wrist curl. On Tue and Fri the carry covers it.
+- **Removed:** four-direction neck isometric holds.
+- **Wide-stance leg press is now 3 working sets.** The gym has no leg extension, so quad work was low.
+- **Lat pulldown stays at 2 combo sets** (very-wide → wide → close), now on Mon and Thu.
+- **Cleanup:**
+  - The superseded 14-day phase file, old EXERCISES.md and stale rule sections of this file moved to `archive/`.
+  - instruction.md, PROGRAM.md, agent.md and README.md were rewritten without duplicated or contradictory rules.
+  - No logged set was changed.
