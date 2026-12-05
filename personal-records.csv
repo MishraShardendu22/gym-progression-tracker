@@ -1,13 +1,13 @@
 exercise,pr_type,load_value,load_unit,reps_or_rounds,date,machine_setting,notes
 chest_press,load_pr,37.5,kg,11,2026-11-29,3,New qualifying load PR: 37.5 kg x 11.
 incline_press,load_pr,26.25,kg,10,2026-11-26,4,New qualifying load PR: 26.25 kg x 10; only one set reported.
-shoulder_press,load_pr,22.5,kg,18,2026-11-28,5,New qualifying load PR: 22.5 kg x 18.
+shoulder_press,load_pr,26.25,kg,10,2026-12-05,5,New qualifying load PR: 26.25 kg x 10.
 lat_pulldown,load_pr,45,kg,13,2026-12-03,,New qualifying load PR: 45 kg x 13 combined reps (5/4/4 very-wide/wide/close). Adjustment setting unknown.
 seated_row,load_pr,48.75,kg,13,2026-12-03,,New qualifying load PR: 48.75 kg x 13; machine adjustment setting unknown.
 pectoral_fly,load_pr,37.5,kg,10,2026-11-03,5,Best confirmed set at or above the 10-rep minimum: 37.5 kg x 10. Historical pectoral-fly loads below 10 reps do not qualify for the load benchmark.
 biceps_curl,load_pr,41.25,kg,10,2026-12-03,5,New qualifying load PR: 41.25 kg x 10.
 triceps,load_pr,41.25,kg,10,2026-12-03,5,New qualifying load PR: 41.25 kg x 10.
-abdominal_machine,load_pr,52.5,kg,16,2026-12-01,7,New qualifying load PR: 52.5 kg x 16.
+abdominal_machine,load_pr,52.5,kg,17,2026-12-05,7,New qualifying load PR: 52.5 kg x 17.
 back_extension,load_pr,45,kg,10,,1,
 calf_raise,load_pr,52.5,kg,29,2026-11-30,5,New qualifying load PR: 52.5 kg x 29.
 cable_lateral_raise,rep_pr,5,kg_per_hand,10,2026-11-28,,Best rep count at the exact load of 5 kg per hand.
