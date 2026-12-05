@@ -88,34 +88,38 @@
       "machine_setting": 4,
       "latest_sets": [
         {
-          "load_kg": 26.25,
-          "reps": 7,
-          "date": "2026-12-01"
+          "load_kg": 30,
+          "reps": 8,
+          "date": "2026-12-05"
         },
         {
-          "load_kg": 30,
-          "reps": 5,
-          "date": "2026-12-01"
+          "load_kg": 33.75,
+          "reps": 6,
+          "date": "2026-12-05"
         }
       ],
-      "status": "2026-12-01: 26.25 kg x 7, then 30 kg x 5."
+      "status": "2026-12-05: 30 kg x 8, then 33.75 kg x 6."
     },
     "shoulder_press": {
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 26.5,
-          "reps": 4,
-          "date": "2026-12-01",
-          "load_note": "Recorded exactly as reported; confirm whether 26.5 or 26.25 kg."
+          "load_kg": 26.25,
+          "reps": 10,
+          "date": "2026-12-05"
         },
         {
-          "load_kg": 26.25,
+          "load_kg": 30,
+          "reps": 8,
+          "date": "2026-12-05"
+        },
+        {
+          "load_kg": 30,
           "reps": 6,
-          "date": "2026-12-01"
+          "date": "2026-12-05"
         }
       ],
-      "status": "2026-12-01: 26.5 kg x 4 (as reported, load needs confirmation), then 26.25 kg (22.5 + 3.75) x 6."
+      "status": "2026-12-05: 26.25 kg x 10, 30 kg x 8 and 30 kg x 6."
     },
     "lat_pulldown": {
       "machine_setting": null,
@@ -123,34 +127,28 @@
       "working_sets": [
         {
           "load_kg": 45,
-          "sequence_reps": [
-            5,
-            4,
-            4
-          ],
-          "total_reps": 13,
+          "sequence_reps": null,
+          "total_reps": 11,
           "grip_order": [
             "very-wide",
             "wide",
             "close"
-          ]
+          ],
+          "grip_reps_status": "not reported"
         },
         {
-          "load_kg": 48.75,
-          "sequence_reps": [
-            3,
-            2,
-            3
-          ],
-          "total_reps": 8,
+          "load_kg": 45,
+          "sequence_reps": null,
+          "total_reps": 10,
           "grip_order": [
             "very-wide",
             "wide",
             "close"
-          ]
+          ],
+          "grip_reps_status": "not reported"
         }
       ],
-      "status": "2026-12-03: two combo working sets, 45 kg x 5/4/4 (13 total) and 48.75 kg x 3/2/3 (8 total). Adjustment setting unknown."
+      "status": "2026-12-05: two combo sets at 45 kg, user-reported totals 11 and 10 reps. Individual grip reps not reported; adjustment setting unknown."
     },
     "seated_row": {
       "machine_setting": null,
@@ -218,12 +216,24 @@
     },
     "abdominal_machine": {
       "machine_setting": 7,
-      "load_kg": 52.5,
-      "reps": [
-        16,
-        6
+      "latest_sets": [
+        {
+          "load_kg": 48.75,
+          "reps": 14,
+          "date": "2026-12-05"
+        },
+        {
+          "load_kg": 52.5,
+          "reps": 17,
+          "date": "2026-12-05"
+        },
+        {
+          "load_kg": 52.5,
+          "reps": 12,
+          "date": "2026-12-05"
+        }
       ],
-      "status": "2026-12-01: 52.5 kg x 16 and x 6."
+      "status": "2026-12-05: 48.75 kg x 14, 52.5 kg x 17 and 52.5 kg x 12."
     },
     "back_extension": {
       "machine_setting": 1,
@@ -310,9 +320,29 @@
       "status": "2026-11-27: 6 bodyweight reps; set/attempt structure not specified. 2026-11-28 report was weighted (+7.5 kg) and is tracked separately."
     },
     "deadlift": {
-      "load_kg": 60,
-      "reps": null,
-      "status": "2026-11-28: 60 kg reported; repetitions, set count, and load basis not supplied."
+      "latest_sets": [
+        {
+          "load_kg": 60,
+          "reps": 1,
+          "date": "2026-12-05"
+        },
+        {
+          "load_kg": 62.5,
+          "reps": 1,
+          "date": "2026-12-05"
+        },
+        {
+          "load_kg": 65,
+          "reps": 1,
+          "date": "2026-12-05"
+        },
+        {
+          "load_kg": 70,
+          "reps": 1,
+          "date": "2026-12-05"
+        }
+      ],
+      "status": "2026-12-05: conventional deadlift ramp singles 60, 62.5, 65 and 70 kg x 1 each. User reported feeling tired. Load basis and technical-failure status not separately stated."
     },
     "weighted_pull_ups": {
       "added_load_kg": 7.5,
@@ -368,12 +398,13 @@
     "2026-12-02 user correction: lat pulldown is exactly 2 working sets per scheduled session, each one continuous very-wide → wide → close grip sequence. The 2026-12-01 3-separate-set instruction was erroneous and is superseded. Historical sessions are unchanged.",
     "2026-12-03 Thursday Upper Body B: 2 lat-pulldown combo working sets, very-wide/wide/close. Loads: 45 kg (5/4/4, 13 total) and 48.75 kg (3/2/3, 8 total); adjustment setting unknown. All reported sets recorded as working sets under standing failure rule; no separate RIR supplied.",
     "2026-12-04: pectoral fly is the correct exercise identity for historical entries previously labeled rear-delt fly. Historical loads, reps, settings, and dates are unchanged.",
-    "2026-12-04 Friday: pectoral fly 45 kg x 9 and 48.75 kg x 7; wide-stance leg press 75 kg x 18 and x 11; standing side leg raise 15 kg per leg x 30 per side twice; Farmer's carry 22.5 kg each hand for two carries; neck isometrics two 10-second holds in each of four directions."
+    "2026-12-04 Friday: pectoral fly 45 kg x 9 and 48.75 kg x 7; wide-stance leg press 75 kg x 18 and x 11; standing side leg raise 15 kg per leg x 30 per side twice; Farmer's carry 22.5 kg each hand for two carries; neck isometrics two 10-second holds in each of four directions.",
+    "2026-12-05: lat pulldown reported as 45 kg x 11 and x 10 combined reps. Individual very-wide/wide/close grip repetitions were not supplied; CSV preserves each grip row with reps blank and the reported combo total in notes."
   ],
   "daily_coaching_protocol": [
     "Follow agent.md. Rules: instruction.md. Split and rotation: PROGRAM.md. Every day is a training day (program 2026-12-06)."
   ],
-  "latest_session_reference": "sessions/2026-12-04.md",
+  "latest_session_reference": "sessions/2026-12-05.md",
   "week_start_day": "Sunday",
   "active_phase": {
     "name": "7-day split",
