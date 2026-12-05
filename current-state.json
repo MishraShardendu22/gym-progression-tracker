@@ -234,22 +234,6 @@
       ],
       "status": "2026-11-25: 45 kg x 15, then 45 kg x 8."
     },
-    "leg_press": {
-      "machine_setting": 5,
-      "latest_sets": [
-        {
-          "load_kg": 75,
-          "reps": 23,
-          "date": "2026-11-30"
-        },
-        {
-          "load_kg": 75,
-          "reps": 18,
-          "date": "2026-11-30"
-        }
-      ],
-      "status": "2026-11-30: 75 kg x 23 and x 18."
-    },
     "calf_raise": {
       "machine_setting": 5,
       "latest_sets": [
@@ -274,11 +258,6 @@
       ],
       "equipment": "Cable machine",
       "status": "2026-11-28: 5 kg per hand x 10 and x 8."
-    },
-    "side_lying_hip_abduction": {
-      "load_kg_per_leg": 15,
-      "reps_per_leg": null,
-      "status": "2026-11-28: 15 kg reported; repetitions not supplied."
     },
     "dumbbell_romanian_deadlift": {
       "load_kg_per_dumbbell": 15,

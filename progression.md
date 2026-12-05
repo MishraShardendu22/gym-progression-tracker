@@ -242,3 +242,7 @@ New 7-day split; full details and evidence in PROGRAM.md.
   - The superseded 14-day phase file, old EXERCISES.md and stale rule sections of this file moved to `archive/`.
   - instruction.md, PROGRAM.md, agent.md and README.md were rewritten without duplicated or contradictory rules.
   - No logged set was changed.
+
+## User corrections: 2026-12-06
+- **Leg press is always wide stance.** The 9 older rows logged as "Leg press" (2026-10-31, 11-01, 11-03) are relabelled "Wide-stance leg press", with a note on each row. The separate `leg_press` PR row and `known_records.leg_press` entry were removed. The wide-stance PR stays 75 kg × 23 (2026-11-30), which is higher than the old 63.75 kg × 21.
+- **Side-lying hip abduction is not an exercise the user does.** The `side_lying_hip_abduction` PR row and `known_records` entry were removed. The 5 logged "Side-lying leg raise" rows (2026-11-23 to 2026-11-28) are kept as logged. Whether they were really standing side leg raises is unconfirmed, so they were not merged into the standing raise's PR.
