@@ -277,3 +277,13 @@ The user clarified the current split and daily-work prescription. This replaces 
 - Daily block is one pass on training days only: one max-clean-rep pull-up set, one standing side-leg-raise set at 15 kg per leg × 30 reps per side, and one farmer's-carry round at 22.5 kg each hand. Side raises and carries are not taken to failure. Wednesday has no daily block.
 - Neck isometric holds are scheduled Tuesday and Friday only: 2 rounds of 10 seconds in each of four directions.
 - No chest fly. Normal exercises remain 2 working sets; wide-stance leg press remains 2 sets.
+
+## Confirmed update: 2026-12-07 Monday
+- Session volume was limited to one set per reported exercise because of discomfort in the right posterior upper-leg/under-hip area. User suspected a muscle cramp; this is recorded as a symptom report, not a diagnosis.
+- Wide-stance leg press setting 5: 75 kg × 11 for one set. Existing best remains 75 kg × 23; no load increase.
+- Calf raise setting 5: 52.5 kg × 10 for one set. Existing best remains 52.5 kg × 29; no load increase.
+- Seated knee raises: bodyweight × 100 for one set, new rep benchmark; PR index updated.
+- Standing side leg raise: 17.5 kg per leg × 30 reps per side, one set. Existing load PR remains 20 kg per leg × 30.
+- Farmer's carry: 22.5 kg each hand for one round; distance and duration not reported.
+- Wrist curl: 7.5 kg for one set; reps and load basis not reported. Added to the daily training-day block. Wednesday remains the complete rest day.
+- Pull-ups were not reported and are not logged as completed.
