@@ -32,7 +32,7 @@ Canonical exercise names to use in `workout-log.csv`, with the older names that 
 
 
 
-| Wrist curl | – | Dumbbell | – | unspecified until confirmed | Not scheduled; log when reported |
+| Wrist curl | – | Dumbbell | – | unspecified until confirmed | Daily on training days except Wednesday; 7.5 kg, reps not yet specified |
 
 | Side-lying leg raise (hip abduction) | – | – | – | per leg | **Not done by the user** (confirmed 2026-12-06) |
 | Neck isometric (front/back/left/right) | – | None | – | – | Tue, Fri: 2 × 10-second holds per direction |
