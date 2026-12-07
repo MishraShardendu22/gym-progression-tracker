@@ -17,6 +17,8 @@ On every training day except Wednesday:
 - Pull-ups: one set of as many clean bodyweight reps as possible.
 - Standing side leg raise: one set, 15 kg per leg × 30 reps per side.
 - Farmer's carry: one round, 22.5 kg in each hand.
+- Wrist curl: one set at 7.5 kg on training days, reps/load basis to be recorded when supplied.
+- Wrist curls are also part of the one-pass daily block at 7.5 kg on training days; do not infer reps when unreported.
 - This is one pass only. Do not turn the side raises or carry into failure sets. Pull-ups are a max-clean-rep set.
 - Wednesday is a complete rest day: no gym and no daily block.
 
