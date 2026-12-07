@@ -256,3 +256,24 @@ New 7-day split; full details and evidence in PROGRAM.md.
 - Abdominal crunch setting 7: 48.75 kg x 14, then 52.5 kg x 17 and x 12. The 52.5 kg x 17 set establishes a new qualifying load PR; updated the existing PR row in place.
 - User reported feeling tired during the session. No unreported sets or exercises have been inferred.
 
+
+
+## Confirmed update: 2026-12-06 Sunday
+- Flat chest press setting 3: 45 kg × 10 and × 9. New qualifying load PR: 45 kg × 10; existing chest-press PR row updated.
+- Lat pulldown: very-wide grip 45 kg × 9, wide grip 45 kg × 8. Close-grip set not reported. Machine setting unknown.
+- Seated cable row: 52.5 kg × 9 and × 7. Machine setting unknown.
+- Biceps curl setting 5: 41.25 kg × 6 (37.5 + 3.75), then 45 kg × 4.
+- Triceps setting 5: 37.5 kg × 6; only one set reported.
+- Wrist curl: 7.5 kg × 20; load basis not specified.
+- Pull-ups: bodyweight × 7, new max-rep benchmark; existing pull-up PR row updated.
+- Farmer's carry: 22.5 kg each hand for one round; distance and duration not reported.
+- Standing side leg raise: 15 kg per leg × 30 reps per side, one set.
+- No unreported sets, RIR or failure status inferred.
+
+## Program correction: 2026-12-07
+The user clarified the current split and daily-work prescription. This replaces the conflicting 2026-12-06 seven-day split:
+- Sunday Upper Body A; Monday Legs + core; Tuesday Pressing + posterior chain; Wednesday complete rest; Thursday Upper Body B; Friday Legs + accessories; Saturday Strength day.
+- Lat pulldown is exactly 3 separate sets, one grip per set in order very-wide, wide, close.
+- Daily block is one pass on training days only: one max-clean-rep pull-up set, one standing side-leg-raise set at 15 kg per leg × 30 reps per side, and one farmer's-carry round at 22.5 kg each hand. Side raises and carries are not taken to failure. Wednesday has no daily block.
+- Neck isometric holds are scheduled Tuesday and Friday only: 2 rounds of 10 seconds in each of four directions.
+- No chest fly. Normal exercises remain 2 working sets; wide-stance leg press remains 2 sets.

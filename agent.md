@@ -5,7 +5,7 @@ How any AI agent (ChatGPT, Claude, or another tool) coaches the user and maintai
 ## 1. Read first, every run
 
 1. `instruction.md`: rules.
-2. `PROGRAM.md`: the day-by-day split, daily block, neck and forearm rotation, and equipment.
+2. `PROGRAM.md`: the day-by-day split, one-pass daily block, neck isometrics, and equipment.
 3. `current-state.json`: latest performance for each exercise and the latest session.
 4. `personal-records.csv`: current PRs, one row per exercise.
 5. `workout-log.csv`: every set ever logged. Use it to recover missing loads.
@@ -19,8 +19,8 @@ If the repository can't be read, say so. Never claim to have read a file you did
 
 ## 2. Build today's workout
 
-1. Get today's date and weekday in Asia/Kolkata. Every day is a training day.
-2. Take that day's exercise list from `PROGRAM.md`, in order. Add the daily block, then that day's neck and forearm movements.
+1. Get today's date and weekday in Asia/Kolkata. Wednesday is a complete rest day.
+2. Take that day's exercise list from `PROGRAM.md`, in order. Add the one-pass daily block on training days, then neck isometrics only on Tuesday and Friday.
 3. For each exercise, give:
    - name and machine setting;
    - **last session**: the exact load × reps per set from `current-state.json` or `workout-log.csv`;
@@ -36,8 +36,8 @@ If the repository can't be read, say so. Never claim to have read a file you did
 2. Append one row per set to `workout-log.csv`. Use the existing columns: `date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,rir,notes`.
    - Use the canonical exercise names from `EXERCISES.md`.
    - `set_type` is `working` for sets to failure and `near_failure` for pull-up sets stopped 1–2 reps short of failure.
-   - Lat pulldown: one row per grip, with set numbers `1.1/1.2/1.3`, `2.1/2.2/2.3`, and the set total in `notes`.
-   - Carries: `reps` = rounds. Put distance or time in `notes` if the user gives it.
+   - Lat pulldown: one row per separate grip set, in order very-wide, wide, close.
+   - Carries: `reps` = rounds. Put distance or time in `notes` if the user gives it. Daily block is one pass only.
 3. Write `sessions/YYYY-MM-DD.md` (day, split name, a set table, and short progression notes).
 4. In `current-state.json`, update `latest_session_reference` and the `known_records` entry for each exercise trained.
 5. Update the exercise's row in `personal-records.csv` **only** for a new qualifying PR (instruction.md §6).

@@ -285,3 +285,16 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-05,Saturday,"Lat pulldown, very-wide grip",,working,2.1,45,machine stack,,,Grip-specific reps not reported; combined set total = 10.
 2026-12-05,Saturday,"Lat pulldown, wide grip",,working,2.2,45,machine stack,,,Grip-specific reps not reported; combined set total = 10.
 2026-12-05,Saturday,"Lat pulldown, close grip",,working,2.3,45,machine stack,,,Grip-specific reps not reported; combined set total = 10.
+2026-12-06,Sunday,Flat chest press,3,working,1,45,machine stack,10,,
+2026-12-06,Sunday,Flat chest press,3,working,2,45,machine stack,9,,
+2026-12-06,Sunday,"Lat pulldown, very-wide grip",,working,1,45,machine stack,9,,Machine setting unknown.
+2026-12-06,Sunday,"Lat pulldown, wide grip",,working,2,45,machine stack,8,,Machine setting unknown; close-grip set not reported.
+2026-12-06,Sunday,Seated cable row,,working,1,52.5,machine stack,9,,Machine setting unknown.
+2026-12-06,Sunday,Seated cable row,,working,2,52.5,machine stack,7,,Machine setting unknown.
+2026-12-06,Sunday,Biceps curl,5,working,1,41.25,machine stack,6,,Reported as 37.5 + 3.75 kg.
+2026-12-06,Sunday,Biceps curl,5,working,2,45,machine stack,4,,
+2026-12-06,Sunday,Triceps,5,working,1,37.5,machine stack,6,,Only one set reported.
+2026-12-06,Sunday,Wrist curl,,working,1,7.5,unspecified,20,,Load basis not specified.
+2026-12-06,Sunday,Pull-ups,,working,1,bodyweight,bodyweight,7,,One max-clean-rep set.
+2026-12-06,Sunday,Farmer's carry,,working,1,22.5,per hand,1,,One round; distance and duration not reported.
+2026-12-06,Sunday,Standing side leg raise,,working,1,15,per leg,30,,30 reps per side; one set.

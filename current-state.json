@@ -1,70 +1,81 @@
 {
   "schema_version": 2,
   "weekly_schedule": {
-    "sunday": "Chest A + triceps + calves: flat chest press, pectoral fly, triceps, calf raise",
-    "monday": "Back A + biceps + side delts + abs: pull-ups (to failure), lat pulldown (2 combo sets), seated cable row, biceps curl, cable lateral raise, seated knee raises",
-    "tuesday": "Lower A (strength): deadlift, wide-stance leg press (3 sets)",
-    "wednesday": "Chest B + triceps + calves + abs: incline chest press, pectoral fly, triceps, calf raise, abdominal crunch",
-    "thursday": "Back B + biceps: pull-ups (to failure), lat pulldown (2 combo sets), seated cable row, biceps curl",
-    "friday": "Shoulders + hips: shoulder press, cable lateral raise, rear-delt fly",
-    "saturday": "Lower B: dumbbell Romanian deadlift, wide-stance leg press (3 sets), back extension, abdominal crunch",
-    "every_day": "Daily block: standing side leg raise (to failure), farmer's carry (to failure), pull-ups (to failure Mon/Thu, 1-2 reps short of failure other days); then neck and forearm per daily_rotation"
+    "sunday": "Upper Body A: flat chest press, lat pulldown (3 separate grip sets), seated cable row, biceps curl, triceps",
+    "monday": "Legs + core: wide-stance leg press, calf raise, seated knee raises, daily exercise block",
+    "tuesday": "Pressing + posterior chain: dumbbell RDL, incline chest press, shoulder press, rear-delt fly, abdominal crunch, four-direction neck isometrics",
+    "wednesday": "Complete rest: no gym or scheduled exercise",
+    "thursday": "Upper Body B: flat chest press, lat pulldown (3 separate grip sets), seated cable row, biceps curl, triceps, calf raise, seated knee raises, daily exercise block",
+    "friday": "Legs + accessories: wide-stance leg press, rear-delt fly, daily exercise block, four-direction neck isometrics",
+    "saturday": "Strength day: conventional deadlift, incline chest press, shoulder press, lat pulldown (3 separate grip sets), abdominal crunch, daily exercise block",
+    "every_day": "One-pass daily block on training days except Wednesday: one max-clean-rep pull-up set, standing side leg raise 15 kg per leg x 30 per side once, one farmer's-carry round at 22.5 kg each hand."
   },
   "fixed_exercises": {
     "default_working_sets": 2,
     "wide_stance_leg_press": {
-      "working_sets": 3,
+      "working_sets": 2,
       "days": [
-        "Tuesday",
-        "Saturday"
+        "Monday",
+        "Friday"
       ]
     },
     "lat_pulldown": {
       "days": [
-        "Monday",
-        "Thursday"
+        "Sunday",
+        "Thursday",
+        "Saturday"
       ],
-      "working_sets": 2,
+      "working_sets": 3,
       "grip_sequence_per_set": [
         "very-wide",
         "wide",
         "close"
       ],
-      "note": "Each of the 2 working sets is one continuous very-wide -> wide -> close sequence; log each grip's reps and the set total.",
-      "status": "2026-12-03: 2 combo working sets, 45 kg x 5/4/4 (13 total) and 48.75 kg x 3/2/3 (8 total). Adjustment setting unknown."
+      "note": "Three separate working sets, one grip per set, in order very-wide, wide, close.",
+      "status": "2026-12-06: 45 kg x 9 very-wide and 45 kg x 8 wide reported; close-grip set not reported. Adjustment setting unknown."
     },
     "pull_ups": {
-      "days": "daily",
-      "to_failure_days": [
-        "Monday",
-        "Thursday"
-      ],
-      "other_days": "2 sets stopped 1-2 reps short of failure"
+      "days": "daily except Wednesday",
+      "working_sets": 1,
+      "effort": "maximum clean bodyweight reps"
     },
     "standing_side_leg_raise": {
-      "days": "daily",
-      "effort": "to failure"
+      "days": "daily except Wednesday",
+      "working_sets": 1,
+      "load_kg_per_leg": 15,
+      "reps_per_side": 30,
+      "effort": "fixed 30 reps, not to failure"
     },
     "farmers_carry": {
-      "days": "daily",
-      "effort": "to failure"
+      "days": "daily except Wednesday",
+      "working_sets": 1,
+      "load_kg_each_hand": 22.5,
+      "rounds": 1,
+      "effort": "one round, not to failure"
     },
     "neck": {
-      "days": "daily",
+      "days": [
+        "Tuesday",
+        "Friday"
+      ],
       "sets": 2,
-      "reps": "15-30 slow",
-      "effort": "technical failure",
-      "rotation": "see daily_rotation"
+      "hold_seconds": 10,
+      "directions": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ],
+      "effort": "isometric holds"
     },
     "forearm": {
-      "days": "daily",
-      "sets": 2,
-      "reps": "15-25",
-      "effort": "to failure",
-      "rotation": "see daily_rotation"
+      "days": [],
+      "note": "No standing forearm rotation. Log only when explicitly reported."
     },
     "removed": [
-      "Four-direction neck isometric holds (removed 2026-12-06)"
+      "Daily loaded neck flexion/extension/lateral flexion",
+      "Daily wrist curl/reverse wrist curl rotation",
+      "Wednesday training and daily exercise block"
     ]
   },
   "known_records": {
@@ -72,17 +83,17 @@
       "machine_setting": 3,
       "latest_sets": [
         {
-          "load_kg": 41.25,
-          "reps": 8,
-          "date": "2026-12-03"
+          "load_kg": 45,
+          "reps": 10,
+          "date": "2026-12-06"
         },
         {
-          "load_kg": 41.25,
+          "load_kg": 45,
           "reps": 9,
-          "date": "2026-12-03"
+          "date": "2026-12-06"
         }
       ],
-      "status": "2026-12-03: 41.25 kg x 8 and x 9; both below 10 reps."
+      "status": "2026-12-06: 45 kg x 10 and x 9."
     },
     "incline_press": {
       "machine_setting": 4,
@@ -124,47 +135,37 @@
     "lat_pulldown": {
       "machine_setting": null,
       "load_basis": "machine stack",
-      "working_sets": [
+      "latest_sets": [
         {
           "load_kg": 45,
-          "sequence_reps": null,
-          "total_reps": 11,
-          "grip_order": [
-            "very-wide",
-            "wide",
-            "close"
-          ],
-          "grip_reps_status": "not reported"
+          "reps": 9,
+          "grip": "very-wide",
+          "date": "2026-12-06"
         },
         {
           "load_kg": 45,
-          "sequence_reps": null,
-          "total_reps": 10,
-          "grip_order": [
-            "very-wide",
-            "wide",
-            "close"
-          ],
-          "grip_reps_status": "not reported"
+          "reps": 8,
+          "grip": "wide",
+          "date": "2026-12-06"
         }
       ],
-      "status": "2026-12-05: two combo sets at 45 kg, user-reported totals 11 and 10 reps. Individual grip reps not reported; adjustment setting unknown."
+      "status": "2026-12-06: very-wide 45 kg x 9; wide 45 kg x 8. Close-grip set was not reported. Machine setting unknown."
     },
     "seated_row": {
       "machine_setting": null,
       "latest_sets": [
         {
-          "load_kg": 48.75,
-          "reps": 13,
-          "date": "2026-12-03"
+          "load_kg": 52.5,
+          "reps": 9,
+          "date": "2026-12-06"
         },
         {
           "load_kg": 52.5,
-          "reps": 5,
-          "date": "2026-12-03"
+          "reps": 7,
+          "date": "2026-12-06"
         }
       ],
-      "status": "2026-12-03: 48.75 kg x 13, then 52.5 kg x 5. Adjustment setting unknown."
+      "status": "2026-12-06: 52.5 kg x 9 and x 7. Machine setting unknown."
     },
     "pectoral_fly": {
       "machine_setting": 5,
@@ -186,33 +187,28 @@
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 37.5,
-          "reps": 9,
-          "date": "2026-12-03"
+          "load_kg": 41.25,
+          "reps": 6,
+          "date": "2026-12-06"
         },
         {
-          "load_kg": 41.25,
-          "reps": 10,
-          "date": "2026-12-03"
+          "load_kg": 45,
+          "reps": 4,
+          "date": "2026-12-06"
         }
       ],
-      "status": "2026-12-03: 37.5 kg x 9, then 41.25 kg x 10."
+      "status": "2026-12-06: 41.25 kg x 6, 45 kg x 4."
     },
     "triceps": {
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 41.25,
-          "reps": 10,
-          "date": "2026-12-03"
-        },
-        {
           "load_kg": 37.5,
-          "reps": 7,
-          "date": "2026-12-03"
+          "reps": 6,
+          "date": "2026-12-06"
         }
       ],
-      "status": "2026-12-03: 41.25 kg x 10, then 37.5 kg x 7."
+      "status": "2026-12-06: 37.5 kg x 6; only one set reported."
     },
     "abdominal_machine": {
       "machine_setting": 7,
@@ -289,13 +285,12 @@
     "farmers_carry": {
       "load_kg_each_hand": 22.5,
       "latest_sets": [
-        1,
         1
       ],
       "unit": "carry/round",
       "distance": "not reported",
       "duration": "not reported",
-      "status": "2026-12-04: 22.5 kg each hand for two carries/rounds; distance and duration not reported."
+      "status": "2026-12-06: 22.5 kg each hand for one round."
     },
     "wide_stance_leg_press": {
       "machine_setting": 5,
@@ -315,9 +310,10 @@
     },
     "pull_ups": {
       "load": "bodyweight",
-      "reps": 6,
-      "frequency": "Daily max clean reps",
-      "status": "2026-11-27: 6 bodyweight reps; set/attempt structure not specified. 2026-11-28 report was weighted (+7.5 kg) and is tracked separately."
+      "reps": 7,
+      "date": "2026-12-06",
+      "frequency": "One max-clean-rep set on training days",
+      "status": "2026-12-06: bodyweight x 7, new max-rep benchmark."
     },
     "deadlift": {
       "latest_sets": [
@@ -352,11 +348,11 @@
     "standing_side_leg_raise": {
       "load_kg_per_leg": 15,
       "latest_sets": [
-        30,
         30
       ],
       "reps_basis": "per side",
-      "status": "2026-12-04: 15 kg per leg x 30 reps per side for two sets."
+      "date": "2026-12-06",
+      "status": "2026-12-06: 15 kg per leg x 30 reps per side, one set."
     },
     "neck_isometrics": {
       "directions": [
@@ -368,6 +364,17 @@
       "sets": 2,
       "hold_seconds": 10,
       "status": "2026-12-04: two 10-second holds per direction; four directions."
+    },
+    "wrist_curl": {
+      "latest_sets": [
+        {
+          "load_kg": 7.5,
+          "reps": 20,
+          "date": "2026-12-06",
+          "load_basis": "unspecified"
+        }
+      ],
+      "status": "2026-12-06: 7.5 kg x 20; load basis not specified."
     }
   },
   "data_quality_notes": [
@@ -402,13 +409,13 @@
     "2026-12-05: lat pulldown reported as 45 kg x 11 and x 10 combined reps. Individual very-wide/wide/close grip repetitions were not supplied; CSV preserves each grip row with reps blank and the reported combo total in notes."
   ],
   "daily_coaching_protocol": [
-    "Follow agent.md. Rules: instruction.md. Split and rotation: PROGRAM.md. Every day is a training day (program 2026-12-06)."
+    "Follow agent.md. Wednesday is a complete rest day. Daily exercise block is one pass on training days only. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-05.md",
+  "latest_session_reference": "sessions/2026-12-06.md",
   "week_start_day": "Sunday",
   "active_phase": {
-    "name": "7-day split",
-    "start_date": "2026-12-06",
+    "name": "Six-day split with Wednesday rest",
+    "start_date": "2026-12-07",
     "end_date": null,
     "defined_in": "PROGRAM.md"
   },
@@ -491,12 +498,12 @@
     "instruction": "See PROGRAM.md for the current equipment table."
   },
   "training_method": {
-    "working_sets": "2 per exercise; wide-stance leg press 3; lat pulldown 2 combo sets",
+    "working_sets": "2 per exercise; lat pulldown 3 separate grip sets; daily block one pass",
     "rep_rule": "Heaviest practical load allowing at least 10 clean reps, then continue to failure. 10 is a floor, not a cap.",
     "failure_definition": "Next clean concentric rep impossible. Deadlift, RDL and neck stop at technical failure.",
     "next_session_load_rule": "Above 10 at failure: smallest practical increase. Below 10: hold or reduce. Exactly 10: hold unless trend supports increase.",
     "warm_up": "None; the user arrives warm.",
-    "exercise_order": "Main lifts, accessories, daily block, neck, forearm (grip last)."
+    "exercise_order": "Main lifts, accessories, one-pass daily block; neck isometrics Tuesday and Friday only."
   },
   "canonical_documents": {
     "rules": "instruction.md",
@@ -509,7 +516,7 @@
     "timezone": "Asia/Kolkata",
     "note": "7:00 AM on every scheduled training day."
   },
-  "program_version": "2026-12-06",
+  "program_version": "2026-12-07",
   "daily_rotation": {
     "sunday": {
       "neck": "Neck flexion",

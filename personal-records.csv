@@ -1,5 +1,5 @@
 exercise,pr_type,load_value,load_unit,reps_or_rounds,date,machine_setting,notes
-chest_press,load_pr,37.5,kg,11,2026-11-29,3,New qualifying load PR: 37.5 kg x 11.
+chest_press,load_pr,45,kg,10,2026-12-06,3,New qualifying load PR: 45 kg x 10.
 incline_press,load_pr,26.25,kg,10,2026-11-26,4,New qualifying load PR: 26.25 kg x 10; only one set reported.
 shoulder_press,load_pr,26.25,kg,10,2026-12-05,5,New qualifying load PR: 26.25 kg x 10.
 lat_pulldown,load_pr,45,kg,13,2026-12-03,,New qualifying load PR: 45 kg x 13 combined reps (5/4/4 very-wide/wide/close). Adjustment setting unknown.
@@ -15,5 +15,5 @@ dumbbell_romanian_deadlift,load_pr,15,kg_per_dumbbell,10,,,2026-11-24
 seated_knee_raises,rep_benchmark,bodyweight,bodyweight,75,,,2026-11-24
 farmers_carry,carry_benchmark,20,kg_per_hand,3,2026-11-24,,20 kg each hand for 3 rounds.
 wide_stance_leg_press,load_pr,75,kg,23,2026-11-30,5,New qualifying load PR: 75 kg x 23.
-pull_ups,rep_benchmark,bodyweight,bodyweight,6,2026-11-26,,Best recorded bodyweight max-rep performance: 6; weighted results are tracked separately.
+pull_ups,rep_benchmark,bodyweight,bodyweight,7,2026-12-06,,New max-clean-rep benchmark: 7 bodyweight pull-ups.
 standing_side_leg_raise,load_pr,20,kg_per_leg,30,2026-11-24,,20 kg per leg x 30 reps per leg on 2026-11-24 (logged then as side-lying leg raise and as a warm-up; user confirmed on 2026-12-06 it was a standing raise). Latest: 15 kg per leg x 30 on 2026-12-04.
