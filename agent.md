@@ -38,11 +38,12 @@ If the repository can't be read, say so. Never claim to have read a file you did
    - `set_type` is `working` for sets to failure and `near_failure` for pull-up sets stopped 1–2 reps short of failure.
    - Lat pulldown: one row per separate grip set, in order very-wide, wide, close.
    - Carries: `reps` = rounds. Put distance or time in `notes` if the user gives it. Daily block is one pass only.
-3. Write `sessions/YYYY-MM-DD.md` (day, split name, a set table, and short progression notes).
-4. In `current-state.json`, update `latest_session_reference` and the `known_records` entry for each exercise trained.
-5. Update the exercise's row in `personal-records.csv` **only** for a new qualifying PR (instruction.md §6).
-6. Add a dated `## Confirmed update: YYYY-MM-DD Day` entry to `progression.md` with the next-session decision for each exercise.
-7. Change `PROGRAM.md` or `instruction.md` only when the user changes a standing rule.
+3. Include the daily wrist-curl set at 7.5 kg on training days except Wednesday; leave reps blank unless reported.
+4. Write `sessions/YYYY-MM-DD.md` (day, split name, a set table, and short progression notes).
+5. In `current-state.json`, update `latest_session_reference` and the `known_records` entry for each exercise trained.
+6. Update the exercise's row in `personal-records.csv` **only** for a new qualifying PR (instruction.md §6).
+7. Add a dated `## Confirmed update: YYYY-MM-DD Day` entry to `progression.md` with the next-session decision for each exercise.
+8. Change `PROGRAM.md` or `instruction.md` only when the user changes a standing rule.
 
 ## 4. Validate, commit, verify
 
