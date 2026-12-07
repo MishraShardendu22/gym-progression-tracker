@@ -6,7 +6,7 @@ Program version 2026-12-07. Week starts Sunday. Time zone Asia/Kolkata.
 - Normal exercises: 2 working sets, to failure, with clean technique.
 - Wide-stance leg press: 2 working sets.
 - Lat pulldown: exactly 3 separate working sets, one grip per set in this order: very-wide, wide, close.
-- Daily exercise block: one pass on every training day except Wednesday. Pull-ups: one max-clean-rep set. Standing side leg raise: 15 kg per leg × 30 reps per side, once. Farmer's carry: one round at 22.5 kg each hand. Side raises and carries are not taken to failure.
+- Daily exercise block: one pass on every training day except Wednesday. Pull-ups: one max-clean-rep set. Standing side leg raise: 15 kg per leg × 30 reps per side, once. Farmer's carry: one round at 22.5 kg each hand. Wrist curl: one set at 7.5 kg (reps not yet specified). Side raises and carries are not taken to failure.
 - Neck isometrics: Tuesday and Friday only, 2 rounds of 10-second holds in each of four directions.
 - No warm-up sets. Never move a missed workout to another day. No chest fly.
 
@@ -66,6 +66,7 @@ No gym, no daily block, and no scheduled exercise.
 | Pull-ups | 1 set, maximum clean bodyweight reps |
 | Standing side leg raise | 15 kg per leg × 30 reps per side, 1 set |
 | Farmer's carry | 22.5 kg each hand, 1 round |
+| Wrist curl | 7.5 kg, 1 set; reps not yet specified |
 
 One pass only. Do not add rounds or take side raises/carries to failure. Wednesday is excluded completely.
 
