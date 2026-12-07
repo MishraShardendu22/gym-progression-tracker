@@ -2,13 +2,13 @@
   "schema_version": 2,
   "weekly_schedule": {
     "sunday": "Upper Body A: flat chest press, lat pulldown (3 separate grip sets), seated cable row, biceps curl, triceps",
-    "monday": "Legs + core: wide-stance leg press, calf raise, seated knee raises, daily exercise block",
+    "monday": "Legs + core: wide-stance leg press, calf raise, seated knee raises, daily exercise block including wrist curl",
     "tuesday": "Pressing + posterior chain: dumbbell RDL, incline chest press, shoulder press, rear-delt fly, abdominal crunch, four-direction neck isometrics",
     "wednesday": "Complete rest: no gym or scheduled exercise",
     "thursday": "Upper Body B: flat chest press, lat pulldown (3 separate grip sets), seated cable row, biceps curl, triceps, calf raise, seated knee raises, daily exercise block",
     "friday": "Legs + accessories: wide-stance leg press, rear-delt fly, daily exercise block, four-direction neck isometrics",
     "saturday": "Strength day: conventional deadlift, incline chest press, shoulder press, lat pulldown (3 separate grip sets), abdominal crunch, daily exercise block",
-    "every_day": "One-pass daily block on training days except Wednesday: one max-clean-rep pull-up set, standing side leg raise 15 kg per leg x 30 per side once, one farmer's-carry round at 22.5 kg each hand."
+    "every_day": "One-pass daily block on training days except Wednesday: one max-clean-rep pull-up set, standing side leg raise, one farmer's-carry round at 22.5 kg each hand, and wrist curl at 7.5 kg (reps not yet reported)."
   },
   "fixed_exercises": {
     "default_working_sets": 2,
@@ -69,12 +69,16 @@
       "effort": "isometric holds"
     },
     "forearm": {
-      "days": [],
-      "note": "No standing forearm rotation. Log only when explicitly reported."
+      "days": "daily on training days except Wednesday",
+      "working_sets": 1,
+      "exercise": "Wrist curl",
+      "load_kg": 7.5,
+      "load_basis": "unspecified",
+      "reps": null,
+      "note": "User requested wrist curls as a daily exercise; one pass per training day. Reps and load basis remain unspecified."
     },
     "removed": [
       "Daily loaded neck flexion/extension/lateral flexion",
-      "Daily wrist curl/reverse wrist curl rotation",
       "Wednesday training and daily exercise block"
     ]
   },
@@ -244,17 +248,12 @@
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 56.25,
-          "reps": 6,
-          "date": "2026-12-03"
-        },
-        {
           "load_kg": 52.5,
           "reps": 10,
-          "date": "2026-12-03"
+          "date": "2026-12-07"
         }
       ],
-      "status": "2026-12-03: 56.25 kg x 6, then 52.5 kg x 10."
+      "status": "2026-12-07: 52.5 kg x 10, one set."
     },
     "cable_lateral_raise": {
       "load_kg_per_hand": 5,
@@ -276,11 +275,10 @@
     "seated_knee_raises": {
       "load": "bodyweight",
       "latest_sets": [
-        50,
-        50
+        100
       ],
-      "previous_benchmark": 75,
-      "status": "2026-12-03: bodyweight x 50 for two sets; previous best benchmark remains 75 reps."
+      "previous_benchmark": 100,
+      "status": "2026-12-07: bodyweight x 100, one set; new rep benchmark."
     },
     "farmers_carry": {
       "load_kg_each_hand": 22.5,
@@ -290,23 +288,18 @@
       "unit": "carry/round",
       "distance": "not reported",
       "duration": "not reported",
-      "status": "2026-12-06: 22.5 kg each hand for one round."
+      "status": "2026-12-07: 22.5 kg each hand for one round."
     },
     "wide_stance_leg_press": {
       "machine_setting": 5,
       "latest_sets": [
         {
           "load_kg": 75,
-          "reps": 18,
-          "date": "2026-12-04"
-        },
-        {
-          "load_kg": 75,
           "reps": 11,
-          "date": "2026-12-04"
+          "date": "2026-12-07"
         }
       ],
-      "status": "2026-12-04: 75 kg x 18 and x 11."
+      "status": "2026-12-07: 75 kg x 11, one set. Volume reduced due to right posterior upper-leg/under-hip discomfort; existing PR remains 75 kg x 23."
     },
     "pull_ups": {
       "load": "bodyweight",
@@ -346,13 +339,13 @@
       "status": "2026-11-28: +7.5 kg x 4 reps; set/attempt structure not specified."
     },
     "standing_side_leg_raise": {
-      "load_kg_per_leg": 15,
+      "load_kg_per_leg": 17.5,
       "latest_sets": [
         30
       ],
       "reps_basis": "per side",
-      "date": "2026-12-06",
-      "status": "2026-12-06: 15 kg per leg x 30 reps per side, one set."
+      "date": "2026-12-07",
+      "status": "2026-12-07: 17.5 kg per leg x 30 reps per side, one set. Historical PR remains 20 kg per leg x 30."
     },
     "neck_isometrics": {
       "directions": [
@@ -369,12 +362,12 @@
       "latest_sets": [
         {
           "load_kg": 7.5,
-          "reps": 20,
-          "date": "2026-12-06",
+          "reps": null,
+          "date": "2026-12-07",
           "load_basis": "unspecified"
         }
       ],
-      "status": "2026-12-06: 7.5 kg x 20; load basis not specified."
+      "status": "2026-12-07: 7.5 kg, one set; reps and load basis not reported."
     }
   },
   "data_quality_notes": [
@@ -406,12 +399,13 @@
     "2026-12-03 Thursday Upper Body B: 2 lat-pulldown combo working sets, very-wide/wide/close. Loads: 45 kg (5/4/4, 13 total) and 48.75 kg (3/2/3, 8 total); adjustment setting unknown. All reported sets recorded as working sets under standing failure rule; no separate RIR supplied.",
     "2026-12-04: pectoral fly is the correct exercise identity for historical entries previously labeled rear-delt fly. Historical loads, reps, settings, and dates are unchanged.",
     "2026-12-04 Friday: pectoral fly 45 kg x 9 and 48.75 kg x 7; wide-stance leg press 75 kg x 18 and x 11; standing side leg raise 15 kg per leg x 30 per side twice; Farmer's carry 22.5 kg each hand for two carries; neck isometrics two 10-second holds in each of four directions.",
-    "2026-12-05: lat pulldown reported as 45 kg x 11 and x 10 combined reps. Individual very-wide/wide/close grip repetitions were not supplied; CSV preserves each grip row with reps blank and the reported combo total in notes."
+    "2026-12-05: lat pulldown reported as 45 kg x 11 and x 10 combined reps. Individual very-wide/wide/close grip repetitions were not supplied; CSV preserves each grip row with reps blank and the reported combo total in notes.",
+    "2026-12-07: Monday session volume was limited to one set per reported exercise due to right posterior upper-leg/under-hip discomfort. User suspected a cramp; no diagnosis inferred. Wrist curl added to the daily training-day block at 7.5 kg; reps and load basis not yet reported."
   ],
   "daily_coaching_protocol": [
     "Follow agent.md. Wednesday is a complete rest day. Daily exercise block is one pass on training days only. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-06.md",
+  "latest_session_reference": "sessions/2026-12-07.md",
   "week_start_day": "Sunday",
   "active_phase": {
     "name": "Six-day split with Wednesday rest",
