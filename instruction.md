@@ -1,6 +1,6 @@
 # Training Instructions
 
-Standing rules last changed 2026-12-07. Time zone Asia/Kolkata. Week starts Sunday. Gym: Bengaluru.
+Standing rules last changed 2026-12-08. Time zone Asia/Kolkata. Week starts Sunday. Gym: Bengaluru.
 Follow the exact split in PROGRAM.md. No substitutions, additions or frequency changes unless the user explicitly asks. When the user changes a standing rule, update this file, PROGRAM.md and current-state.json in one commit, and add a dated entry to progression.md. Newest explicit user instruction wins.
 
 ## Goal and method
@@ -28,8 +28,7 @@ On every training day except Wednesday:
 
 ## Fixed constraints
 - Never move a missed workout to another day.
-- No chest fly.
-- Rear-delt fly is scheduled Tuesday and Friday only, as listed in PROGRAM.md.
+- Pectoral fly is the canonical name for the existing pec-fly machine movement previously mislabeled as rear-delt fly. It is scheduled Tuesday and Friday only, as listed in PROGRAM.md. Do not add a second fly exercise or a separate rear-delt exercise.
 - Seated/lying hamstring curl and leg extension are unavailable. Never prescribe them.
 - If the user changes gyms, ask for that gym's equipment before prescribing.
 - Wednesday is complete rest.
