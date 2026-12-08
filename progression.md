@@ -287,3 +287,7 @@ The user clarified the current split and daily-work prescription. This replaces 
 - Farmer's carry: 22.5 kg each hand for one round; distance and duration not reported.
 - Wrist curl: 7.5 kg for one set; reps and load basis not reported. Added to the daily training-day block. Wednesday remains the complete rest day.
 - Pull-ups were not reported and are not logged as completed.
+
+
+## Exercise-name correction: 2026-12-08
+The user reconfirmed that the movement previously called rear-delt fly is the same pec-fly machine movement and must be named **Pectoral fly** everywhere. Pectoral fly is scheduled Tuesday and Friday. The separate rear-delt fly catalogue entry and prescription are removed; no second fly exercise is added. Historical workout-log rows are normalized to the canonical Pectoral fly name. The existing pectoral-fly load history, setting 5, and PR remain attached to this same exercise.
