@@ -103,38 +103,23 @@
       "machine_setting": 4,
       "latest_sets": [
         {
-          "load_kg": 30,
-          "reps": 8,
-          "date": "2026-12-05"
-        },
-        {
           "load_kg": 33.75,
-          "reps": 6,
-          "date": "2026-12-05"
+          "reps": 5,
+          "date": "2026-12-08"
         }
       ],
-      "status": "2026-12-05: 30 kg x 8, then 33.75 kg x 6."
+      "status": "2026-12-08: 33.75 kg x 5."
     },
     "shoulder_press": {
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 26.25,
-          "reps": 10,
-          "date": "2026-12-05"
-        },
-        {
-          "load_kg": 30,
-          "reps": 8,
-          "date": "2026-12-05"
-        },
-        {
           "load_kg": 30,
           "reps": 6,
-          "date": "2026-12-05"
+          "date": "2026-12-08"
         }
       ],
-      "status": "2026-12-05: 26.25 kg x 10, 30 kg x 8 and 30 kg x 6."
+      "status": "2026-12-08: 30 kg x 6."
     },
     "lat_pulldown": {
       "machine_setting": null,
@@ -175,17 +160,17 @@
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 45,
-          "reps": 9,
-          "date": "2026-12-04"
+          "load_kg": 33.75,
+          "reps": 5,
+          "date": "2026-12-08"
         },
         {
-          "load_kg": 48.75,
-          "reps": 7,
-          "date": "2026-12-04"
+          "load_kg": 45,
+          "reps": 9,
+          "date": "2026-12-08"
         }
       ],
-      "status": "2026-12-04: 45 kg x 9, then 48.75 kg x 7. Corrected exercise identity from rear-delt fly; setting 5 retained from the existing machine record. Canonical exercise name confirmed as Pectoral fly on 2026-12-08; do not track a separate rear-delt fly."
+      "status": "2026-12-08: 33.75 kg x 5 (reported as rear-delt fly, normalized to Pectoral fly) and 45 kg x 9. Same pec-fly machine movement; no separate rear-delt exercise."
     },
     "biceps_curl": {
       "machine_setting": 5,
@@ -218,22 +203,12 @@
       "machine_setting": 7,
       "latest_sets": [
         {
-          "load_kg": 48.75,
-          "reps": 14,
-          "date": "2026-12-05"
-        },
-        {
           "load_kg": 52.5,
-          "reps": 17,
-          "date": "2026-12-05"
-        },
-        {
-          "load_kg": 52.5,
-          "reps": 12,
-          "date": "2026-12-05"
+          "reps": 9,
+          "date": "2026-12-08"
         }
       ],
-      "status": "2026-12-05: 48.75 kg x 14, 52.5 kg x 17 and 52.5 kg x 12."
+      "status": "2026-12-08: 52.5 kg x 9."
     },
     "back_extension": {
       "machine_setting": 1,
@@ -265,20 +240,22 @@
       "status": "2026-11-28: 5 kg per hand x 10 and x 8."
     },
     "dumbbell_romanian_deadlift": {
-      "load_kg_per_dumbbell": 15,
-      "total_load_kg": 30,
+      "load_kg_per_dumbbell": 17.5,
+      "total_load_kg": 35,
       "reps": [
         10
       ],
-      "status": "2026-12-01: one reported working set, 15 kg per dumbbell x 10; second set not reported."
+      "date": "2026-12-08",
+      "status": "2026-12-08: one working set, 17.5 kg per dumbbell x 10 (35 kg total); stop at technical failure."
     },
     "seated_knee_raises": {
       "load": "bodyweight",
       "latest_sets": [
         100
       ],
+      "date": "2026-12-08",
       "previous_benchmark": 100,
-      "status": "2026-12-07: bodyweight x 100, one set; new rep benchmark."
+      "status": "2026-12-08: bodyweight x 100, one set; matches current rep benchmark."
     },
     "farmers_carry": {
       "load_kg_each_hand": 22.5,
@@ -306,7 +283,12 @@
       "reps": 7,
       "date": "2026-12-06",
       "frequency": "One max-clean-rep set on training days",
-      "status": "2026-12-06: bodyweight x 7, new max-rep benchmark."
+      "status": "Bodyweight benchmark remains 7 clean reps on 2026-12-06. Latest weighted set: +10 kg x 2 on 2026-12-08.",
+      "latest_weighted_set": {
+        "added_load_kg": 10,
+        "reps": 2,
+        "date": "2026-12-08"
+      }
     },
     "deadlift": {
       "latest_sets": [
@@ -334,9 +316,10 @@
       "status": "2026-12-05: conventional deadlift ramp singles 60, 62.5, 65 and 70 kg x 1 each. User reported feeling tired. Load basis and technical-failure status not separately stated."
     },
     "weighted_pull_ups": {
-      "added_load_kg": 7.5,
-      "reps": 4,
-      "status": "2026-11-28: +7.5 kg x 4 reps; set/attempt structure not specified."
+      "added_load_kg": 10,
+      "reps": 2,
+      "date": "2026-12-08",
+      "status": "2026-12-08: +10 kg x 2, one reported set. Previous +7.5 kg x 4 remains the prior comparable benchmark."
     },
     "standing_side_leg_raise": {
       "load_kg_per_leg": 17.5,
@@ -344,8 +327,8 @@
         30
       ],
       "reps_basis": "per side",
-      "date": "2026-12-07",
-      "status": "2026-12-07: 17.5 kg per leg x 30 reps per side, one set. Historical PR remains 20 kg per leg x 30."
+      "date": "2026-12-08",
+      "status": "2026-12-08: 17.5 kg per leg x 30 reps per side, one set. Historical PR remains 20 kg per leg x 30."
     },
     "neck_isometrics": {
       "directions": [
@@ -361,13 +344,13 @@
     "wrist_curl": {
       "latest_sets": [
         {
-          "load_kg": 7.5,
-          "reps": null,
-          "date": "2026-12-07",
+          "load_kg": 10,
+          "reps": 30,
+          "date": "2026-12-08",
           "load_basis": "unspecified"
         }
       ],
-      "status": "2026-12-07: 7.5 kg, one set; reps and load basis not reported."
+      "status": "2026-12-08: 10 kg x 30, one set; load basis unspecified. Standing daily prescription remains 7.5 kg."
     }
   },
   "data_quality_notes": [
@@ -405,7 +388,7 @@
   "daily_coaching_protocol": [
     "Follow agent.md. Wednesday is a complete rest day. Daily exercise block is one pass on training days only. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-07.md",
+  "latest_session_reference": "sessions/2026-12-08.md",
   "week_start_day": "Sunday",
   "active_phase": {
     "name": "Six-day split with Wednesday rest",

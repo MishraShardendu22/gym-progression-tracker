@@ -291,3 +291,16 @@ The user clarified the current split and daily-work prescription. This replaces 
 
 ## Exercise-name correction: 2026-12-08
 The user reconfirmed that the movement previously called rear-delt fly is the same pec-fly machine movement and must be named **Pectoral fly** everywhere. Pectoral fly is scheduled Tuesday and Friday. The separate rear-delt fly catalogue entry and prescription are removed; no second fly exercise is added. Historical workout-log rows are normalized to the canonical Pectoral fly name. The existing pectoral-fly load history, setting 5, and PR remain attached to this same exercise.
+
+
+## Confirmed update: 2026-12-08 Tuesday
+- Dumbbell Romanian deadlift: 17.5 kg per dumbbell x 10 (35 kg total), one reported working set. New qualifying load PR; existing RDL PR row updated in place. Stop at technical failure.
+- Pectoral fly setting 5: 33.75 kg x 5 (first reported as rear-delt) and 45 kg x 9. Both sets are the same pec-fly machine movement. Both are below 10 reps; no load PR.
+- Shoulder press setting 5: 30 kg x 6, below 10 reps.
+- Incline chest press setting 4: 33.75 kg x 5, below 10 reps.
+- Abdominal crunch setting 7: 52.5 kg x 9, below 10 reps.
+- Wrist curl: 10 kg x 30, load basis unspecified. The standing daily prescription remains 7.5 kg.
+- Standing side leg raise: 17.5 kg per leg x 30 reps per side.
+- Seated knee raises: bodyweight x 100, matching the current rep benchmark.
+- Weighted pull-ups: +10 kg x 2. Bodyweight pull-up benchmark remains 7; these are not directly comparable.
+- Farmer's carry and neck isometrics were not reported. No sets were inferred.
