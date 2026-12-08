@@ -3,10 +3,10 @@
   "weekly_schedule": {
     "sunday": "Upper Body A: flat chest press, lat pulldown (3 separate grip sets), seated cable row, biceps curl, triceps",
     "monday": "Legs + core: wide-stance leg press, calf raise, seated knee raises, daily exercise block including wrist curl",
-    "tuesday": "Pressing + posterior chain: dumbbell RDL, incline chest press, shoulder press, rear-delt fly, abdominal crunch, four-direction neck isometrics",
+    "tuesday": "Pressing + posterior chain: dumbbell RDL, incline chest press, shoulder press, pectoral fly, abdominal crunch, four-direction neck isometrics",
     "wednesday": "Complete rest: no gym or scheduled exercise",
     "thursday": "Upper Body B: flat chest press, lat pulldown (3 separate grip sets), seated cable row, biceps curl, triceps, calf raise, seated knee raises, daily exercise block",
-    "friday": "Legs + accessories: wide-stance leg press, rear-delt fly, daily exercise block, four-direction neck isometrics",
+    "friday": "Legs + accessories: wide-stance leg press, pectoral fly, daily exercise block, four-direction neck isometrics",
     "saturday": "Strength day: conventional deadlift, incline chest press, shoulder press, lat pulldown (3 separate grip sets), abdominal crunch, daily exercise block",
     "every_day": "One-pass daily block on training days except Wednesday: one max-clean-rep pull-up set, standing side leg raise, one farmer's-carry round at 22.5 kg each hand, and wrist curl at 7.5 kg (reps not yet reported)."
   },
@@ -185,7 +185,7 @@
           "date": "2026-12-04"
         }
       ],
-      "status": "2026-12-04: 45 kg x 9, then 48.75 kg x 7. Corrected exercise identity from rear-delt fly; setting 5 retained from the existing machine record."
+      "status": "2026-12-04: 45 kg x 9, then 48.75 kg x 7. Corrected exercise identity from rear-delt fly; setting 5 retained from the existing machine record. Canonical exercise name confirmed as Pectoral fly on 2026-12-08; do not track a separate rear-delt fly."
     },
     "biceps_curl": {
       "machine_setting": 5,
