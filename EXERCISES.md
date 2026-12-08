@@ -1,6 +1,6 @@
 # Exercise Catalogue
 
-Canonical exercise names to use in `workout-log.csv`, with the older names that appear in earlier rows. Old rows are kept exactly as logged; the portfolio and any analysis map the old names onto the canonical ones.
+Canonical exercise names to use in `workout-log.csv`. Historical rows previously labeled rear-delt fly refer to the same movement and are normalized to Pectoral fly.
 
 - Latest performance: [`current-state.json`](current-state.json).
 - PRs: [`personal-records.csv`](personal-records.csv).
@@ -12,8 +12,8 @@ Canonical exercise names to use in `workout-log.csv`, with the older names that 
 | Flat chest press | Chest press | Combined press machine | 3 | machine stack | Sun, Thu |
 | Incline chest press | Incline press | Combined press machine | 4 | machine stack | Wed |
 | Shoulder press | – | Combined press machine | 5 | machine stack | Fri |
-| Pectoral fly | (some rows before 2026-12-04 said rear-delt fly; same exercise) | Pec fly / rear-delt machine | 5 | machine stack | Sun, Wed |
-| Rear-delt fly | – (new 2026-12-06) | Same machine, reverse | not recorded | machine stack | Fri |
+| Pectoral fly | Rear-delt fly (incorrect historical label; same movement) | Pec fly machine | 5 | machine stack | Tue, Fri |
+
 | Lat pulldown | One row per separate grip set | Lat pulldown / row machine | not recorded | machine stack | Sun, Thu, Sat (very-wide, wide, close) |
 | Seated cable row | Seated row | Lat pulldown / row machine | not recorded | machine stack | Sun, Thu |
 | Biceps curl | – | Biceps / triceps machine | 5 | machine stack | Sun, Thu |
