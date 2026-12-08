@@ -1,6 +1,6 @@
 # Training Program
 
-Program version 2026-12-07. Week starts Sunday. Time zone Asia/Kolkata.
+Program version 2026-12-08. Week starts Sunday. Time zone Asia/Kolkata.
 
 - Wednesday is a complete rest day. No gym and no scheduled exercise.
 - Normal exercises: 2 working sets, to failure, with clean technique.
@@ -8,7 +8,7 @@ Program version 2026-12-07. Week starts Sunday. Time zone Asia/Kolkata.
 - Lat pulldown: exactly 3 separate working sets, one grip per set in this order: very-wide, wide, close.
 - Daily exercise block: one pass on every training day except Wednesday. Pull-ups: one max-clean-rep set. Standing side leg raise: 15 kg per leg × 30 reps per side, once. Farmer's carry: one round at 22.5 kg each hand. Wrist curl: one set at 7.5 kg (reps not yet specified). Side raises and carries are not taken to failure.
 - Neck isometrics: Tuesday and Friday only, 2 rounds of 10-second holds in each of four directions.
-- No warm-up sets. Never move a missed workout to another day. No chest fly.
+- No warm-up sets. Never move a missed workout to another day. The scheduled pectoral fly is the renamed existing machine movement, not an additional exercise.
 
 ## Weekly split
 
@@ -29,7 +29,7 @@ Program version 2026-12-07. Week starts Sunday. Time zone Asia/Kolkata.
 1. Dumbbell Romanian deadlift
 2. Incline chest press
 3. Shoulder press
-4. Rear-delt fly
+4. Pectoral fly
 5. Abdominal crunch
 6. Four-direction neck isometric holds
 
@@ -48,7 +48,7 @@ No gym, no daily block, and no scheduled exercise.
 
 ### Friday: Legs + accessories
 1. Wide-stance leg press
-2. Rear-delt fly
+2. Pectoral fly
 3. Daily exercise block: pull-ups, standing side leg raise, farmer's carry
 4. Four-direction neck isometric holds
 
@@ -79,7 +79,7 @@ Tuesday and Friday: front, back, left and right directions, 2 rounds of 10 secon
 | Combined press machine | Flat chest press / incline press / shoulder press | 3 / 4 / 5 |
 | Leg press / calf machine | Wide-stance leg press, calf raise | 5 |
 | Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
-| Pec fly / rear-delt machine | Rear-delt fly (reverse) | rear-delt setting not recorded |
+| Pec fly machine | Pectoral fly | 5 |
 | Biceps / triceps machine | Biceps curl, triceps | 5 |
 | Abdominal machine | Abdominal crunch | 7 |
 | Dumbbells | RDL, farmer's carry | – |
