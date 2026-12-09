@@ -1,6 +1,6 @@
 # Training Instructions
 
-Standing rules last changed 2026-12-08. Time zone Asia/Kolkata. Week starts Sunday. Gym: Bengaluru.
+Standing rules last changed 2026-12-09. Time zone Asia/Kolkata. Week starts Sunday. Gym: Bengaluru.
 Follow the exact split in PROGRAM.md. No substitutions, additions or frequency changes unless the user explicitly asks. When the user changes a standing rule, update this file, PROGRAM.md and current-state.json in one commit, and add a dated entry to progression.md. Newest explicit user instruction wins.
 
 ## Goal and method
@@ -13,14 +13,13 @@ Follow the exact split in PROGRAM.md. No substitutions, additions or frequency c
 - Alternating non-competing exercises is allowed, but never compromise the main lift.
 
 ## Daily exercise block
-On every training day except Wednesday:
+Every day, Wednesday included (there are no rest days):
 - Pull-ups: one set of as many clean bodyweight reps as possible.
 - Standing side leg raise: one set, 15 kg per leg × 30 reps per side.
 - Farmer's carry: one round, 22.5 kg in each hand.
-- Wrist curl: one set at 7.5 kg on training days, reps/load basis to be recorded when supplied.
-- Wrist curls are also part of the one-pass daily block at 7.5 kg on training days; do not infer reps when unreported.
+- Wrist curl: one set at 7.5 kg every day; record reps and load basis when supplied, never infer them.
 - This is one pass only. Do not turn the side raises or carry into failure sets. Pull-ups are a max-clean-rep set.
-- Wednesday is a complete rest day: no gym and no daily block.
+- There are no rest days. Wednesday is a training day (PROGRAM.md).
 
 ## Neck work
 - Tuesday and Friday only: four-direction neck isometric holds (front, back, left, right), 2 rounds of 10 seconds per direction.
@@ -31,7 +30,7 @@ On every training day except Wednesday:
 - Pectoral fly is the canonical name for the existing pec-fly machine movement previously mislabeled as rear-delt fly. It is scheduled Tuesday and Friday only, as listed in PROGRAM.md. Do not add a second fly exercise or a separate rear-delt exercise.
 - Seated/lying hamstring curl and leg extension are unavailable. Never prescribe them.
 - If the user changes gyms, ask for that gym's equipment before prescribing.
-- Wednesday is complete rest.
+- No rest days. Never prescribe rest because an older note says Wednesday is a rest day; that rule was removed on 2026-12-09.
 
 ## Load basis and logging
 - Record load basis: machine stack, per dumbbell, per hand, per leg, bodyweight, added weight, or explicitly unspecified.

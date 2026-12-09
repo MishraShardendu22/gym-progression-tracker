@@ -22,17 +22,17 @@ Canonical exercise names to use in `workout-log.csv`. Historical rows previously
 | Wide-stance leg press | – | Leg press / calf machine | 5 | machine stack | Mon, Fri (2 sets) |
 | Deadlift | – | not recorded | – | total | Sat |
 | Dumbbell Romanian deadlift | Romanian deadlift | Dumbbells | – | per dumbbell | Tue |
-| Back extension | – | Back extension machine | 1 | machine stack | Not scheduled |
+| Back extension | – | Back extension machine | 1 | machine stack | Wednesday, 2 sets |
 | Abdominal crunch | Abdominal machine | Abdominal machine | 7 | machine stack | Tue, Sat |
 | Seated knee raises | – | Bodyweight | – | bodyweight | Mon, Thu |
-| Cable lateral raise | Lateral raise | Cable machine | – | per hand | Not scheduled |
-| Pull-ups | Weighted pull-ups (added weight) | Pull-up station | – | bodyweight / added weight | Daily except Wednesday, 1 max-clean-rep set |
-| Standing side leg raise | Leg side raise, Leg side exercise | Weight plate | – | per leg | Daily except Wednesday: 15 kg × 30 per side, once |
-| Farmer's carry | – | Dumbbells | – | per hand | Daily except Wednesday: one round |
+| Cable lateral raise | Lateral raise | Cable machine | – | per hand | Wednesday, 2 sets |
+| Pull-ups | Weighted pull-ups (added weight) | Pull-up station | – | bodyweight / added weight | Every day, 1 max-clean-rep set |
+| Standing side leg raise | Leg side raise, Leg side exercise | Weight plate | – | per leg | Every day: 15 kg × 30 per side, once |
+| Farmer's carry | – | Dumbbells | – | per hand | Every day: one round |
 
 
 
-| Wrist curl | – | Dumbbell | – | unspecified until confirmed | Daily on training days except Wednesday; 7.5 kg, reps not yet specified |
+| Wrist curl | – | Dumbbell | – | unspecified until confirmed | Every day; 7.5 kg, reps not yet specified |
 
 | Side-lying leg raise (hip abduction) | – | – | – | per leg | **Not done by the user** (confirmed 2026-12-06) |
 | Neck isometric (front/back/left/right) | – | None | – | – | Tue, Fri: 2 × 10-second holds per direction |

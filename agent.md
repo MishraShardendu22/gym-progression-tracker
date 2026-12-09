@@ -19,8 +19,8 @@ If the repository can't be read, say so. Never claim to have read a file you did
 
 ## 2. Build today's workout
 
-1. Get today's date and weekday in Asia/Kolkata. Wednesday is a complete rest day.
-2. Take that day's exercise list from `PROGRAM.md`, in order. Add the one-pass daily block on training days, then neck isometrics only on Tuesday and Friday.
+1. Get today's date and weekday in Asia/Kolkata. There are no rest days: every day, Wednesday included, has a workout.
+2. Take that day's exercise list from `PROGRAM.md`, in order. Add the one-pass daily block every day, then neck isometrics only on Tuesday and Friday.
 3. For each exercise, give:
    - name and machine setting;
    - **last session**: the exact load × reps per set from `current-state.json` or `workout-log.csv`;
@@ -38,7 +38,7 @@ If the repository can't be read, say so. Never claim to have read a file you did
    - `set_type` is `working` for sets to failure and `near_failure` for pull-up sets stopped 1–2 reps short of failure.
    - Lat pulldown: one row per separate grip set, in order very-wide, wide, close.
    - Carries: `reps` = rounds. Put distance or time in `notes` if the user gives it. Daily block is one pass only.
-3. Include the daily wrist-curl set at 7.5 kg on training days except Wednesday; leave reps blank unless reported.
+3. Include the daily wrist-curl set at 7.5 kg every day; leave reps blank unless reported.
 4. Write `sessions/YYYY-MM-DD.md` (day, split name, a set table, and short progression notes).
 5. In `current-state.json`, update `latest_session_reference` and the `known_records` entry for each exercise trained.
 6. Update the exercise's row in `personal-records.csv` **only** for a new qualifying PR (instruction.md §6).

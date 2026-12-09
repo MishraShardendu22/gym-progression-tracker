@@ -4,11 +4,11 @@
     "sunday": "Upper Body A: flat chest press, lat pulldown (3 separate grip sets), seated cable row, biceps curl, triceps",
     "monday": "Legs + core: wide-stance leg press, calf raise, seated knee raises, daily exercise block including wrist curl",
     "tuesday": "Pressing + posterior chain: dumbbell RDL, incline chest press, shoulder press, pectoral fly, abdominal crunch, four-direction neck isometrics",
-    "wednesday": "Complete rest: no gym or scheduled exercise",
+    "wednesday": "Delts + lower back: cable lateral raise, back extension, daily exercise block",
     "thursday": "Upper Body B: flat chest press, lat pulldown (3 separate grip sets), seated cable row, biceps curl, triceps, calf raise, seated knee raises, daily exercise block",
     "friday": "Legs + accessories: wide-stance leg press, pectoral fly, daily exercise block, four-direction neck isometrics",
     "saturday": "Strength day: conventional deadlift, incline chest press, shoulder press, lat pulldown (3 separate grip sets), abdominal crunch, daily exercise block",
-    "every_day": "One-pass daily block on training days except Wednesday: one max-clean-rep pull-up set, standing side leg raise, one farmer's-carry round at 22.5 kg each hand, and wrist curl at 7.5 kg (reps not yet reported)."
+    "every_day": "One-pass daily block every day, Wednesday included: one max-clean-rep pull-up set, standing side leg raise, one farmer's-carry round at 22.5 kg each hand, and wrist curl at 7.5 kg (reps not yet reported). No rest days."
   },
   "fixed_exercises": {
     "default_working_sets": 2,
@@ -35,19 +35,19 @@
       "status": "2026-12-06: 45 kg x 9 very-wide and 45 kg x 8 wide reported; close-grip set not reported. Adjustment setting unknown."
     },
     "pull_ups": {
-      "days": "daily except Wednesday",
+      "days": "every day",
       "working_sets": 1,
       "effort": "maximum clean bodyweight reps"
     },
     "standing_side_leg_raise": {
-      "days": "daily except Wednesday",
+      "days": "every day",
       "working_sets": 1,
       "load_kg_per_leg": 15,
       "reps_per_side": 30,
       "effort": "fixed 30 reps, not to failure"
     },
     "farmers_carry": {
-      "days": "daily except Wednesday",
+      "days": "every day",
       "working_sets": 1,
       "load_kg_each_hand": 22.5,
       "rounds": 1,
@@ -69,18 +69,31 @@
       "effort": "isometric holds"
     },
     "forearm": {
-      "days": "daily on training days except Wednesday",
+      "days": "every day",
       "working_sets": 1,
       "exercise": "Wrist curl",
       "load_kg": 7.5,
       "load_basis": "unspecified",
       "reps": null,
-      "note": "User requested wrist curls as a daily exercise; one pass per training day. Reps and load basis remain unspecified."
+      "note": "User requested wrist curls as a daily exercise; one pass every day. Reps and load basis remain unspecified."
     },
     "removed": [
       "Daily loaded neck flexion/extension/lateral flexion",
-      "Wednesday training and daily exercise block"
-    ]
+      "Wednesday rest day (removed 2026-12-09: user trains every day)"
+    ],
+    "cable_lateral_raise": {
+      "days": [
+        "Wednesday"
+      ],
+      "working_sets": 2
+    },
+    "back_extension": {
+      "days": [
+        "Wednesday"
+      ],
+      "working_sets": 2,
+      "machine_setting": 1
+    }
   },
   "known_records": {
     "chest_press": {
@@ -386,13 +399,13 @@
     "2026-12-07: Monday session volume was limited to one set per reported exercise due to right posterior upper-leg/under-hip discomfort. User suspected a cramp; no diagnosis inferred. Wrist curl added to the daily training-day block at 7.5 kg; reps and load basis not yet reported."
   ],
   "daily_coaching_protocol": [
-    "Follow agent.md. Wednesday is a complete rest day. Daily exercise block is one pass on training days only. Follow PROGRAM.md for the exact split."
+    "Follow agent.md. There are no rest days: every day, Wednesday included, is a training day with the one-pass daily block. Follow PROGRAM.md for the exact split."
   ],
   "latest_session_reference": "sessions/2026-12-08.md",
   "week_start_day": "Sunday",
   "active_phase": {
-    "name": "Six-day split with Wednesday rest",
-    "start_date": "2026-12-07",
+    "name": "Seven-day split, no rest days",
+    "start_date": "2026-12-09",
     "end_date": null,
     "defined_in": "PROGRAM.md"
   },
@@ -489,11 +502,11 @@
     "exercise_names": "EXERCISES.md"
   },
   "scheduled_start_time": {
-    "time": "07:00",
+    "time": "06:00",
     "timezone": "Asia/Kolkata",
-    "note": "7:00 AM on every scheduled training day."
+    "note": "Daily workout message at 6:00 AM, every day."
   },
-  "program_version": "2026-12-07",
+  "program_version": "2026-12-09",
   "daily_rotation": {
     "sunday": {
       "neck": "Neck flexion",

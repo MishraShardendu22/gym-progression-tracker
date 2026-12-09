@@ -1,12 +1,12 @@
 # Training Program
 
-Program version 2026-12-08. Week starts Sunday. Time zone Asia/Kolkata.
+Program version 2026-12-09. Week starts Sunday. Time zone Asia/Kolkata.
 
-- Wednesday is a complete rest day. No gym and no scheduled exercise.
+- No rest days. Every day, Wednesday included, is a training day.
 - Normal exercises: 2 working sets, to failure, with clean technique.
 - Wide-stance leg press: 2 working sets.
 - Lat pulldown: exactly 3 separate working sets, one grip per set in this order: very-wide, wide, close.
-- Daily exercise block: one pass on every training day except Wednesday. Pull-ups: one max-clean-rep set. Standing side leg raise: 15 kg per leg × 30 reps per side, once. Farmer's carry: one round at 22.5 kg each hand. Wrist curl: one set at 7.5 kg (reps not yet specified). Side raises and carries are not taken to failure.
+- Daily exercise block: one pass every day, Wednesday included. Pull-ups: one max-clean-rep set. Standing side leg raise: 15 kg per leg × 30 reps per side, once. Farmer's carry: one round at 22.5 kg each hand. Wrist curl: one set at 7.5 kg (reps not yet specified). Side raises and carries are not taken to failure.
 - Neck isometrics: Tuesday and Friday only, 2 rounds of 10-second holds in each of four directions.
 - No warm-up sets. Never move a missed workout to another day. The scheduled pectoral fly is the renamed existing machine movement, not an additional exercise.
 
@@ -18,6 +18,7 @@ Program version 2026-12-08. Week starts Sunday. Time zone Asia/Kolkata.
 3. Seated cable row
 4. Biceps curl
 5. Triceps
+6. Daily exercise block: pull-ups, standing side leg raise, farmer's carry
 
 ### Monday: Legs + core
 1. Wide-stance leg press
@@ -31,10 +32,15 @@ Program version 2026-12-08. Week starts Sunday. Time zone Asia/Kolkata.
 3. Shoulder press
 4. Pectoral fly
 5. Abdominal crunch
-6. Four-direction neck isometric holds
+6. Daily exercise block: pull-ups, standing side leg raise, farmer's carry
+7. Four-direction neck isometric holds
 
-### Wednesday: Complete rest
-No gym, no daily block, and no scheduled exercise.
+### Wednesday: Delts + lower back
+1. Cable lateral raise
+2. Back extension
+3. Daily exercise block: pull-ups, standing side leg raise, farmer's carry, wrist curl
+
+Wednesday avoids chest, lats and arms because Thursday trains them, and avoids the legs trained Monday and Friday. Side delts and lower back get no other direct work in the week.
 
 ### Thursday: Upper Body B
 1. Flat chest press
@@ -68,7 +74,7 @@ No gym, no daily block, and no scheduled exercise.
 | Farmer's carry | 22.5 kg each hand, 1 round |
 | Wrist curl | 7.5 kg, 1 set; reps not yet specified |
 
-One pass only. Do not add rounds or take side raises/carries to failure. Wednesday is excluded completely.
+One pass only. Do not add rounds or take side raises/carries to failure. It runs every day, Wednesday included.
 
 ## Neck isometrics
 Tuesday and Friday: front, back, left and right directions, 2 rounds of 10 seconds per direction. Keep the head neutral and stop if pain or loss of position occurs.
@@ -82,7 +88,9 @@ Tuesday and Friday: front, back, left and right directions, 2 rounds of 10 secon
 | Pec fly machine | Pectoral fly | 5 |
 | Biceps / triceps machine | Biceps curl, triceps | 5 |
 | Abdominal machine | Abdominal crunch | 7 |
-| Dumbbells | RDL, farmer's carry | – |
+| Cable machine | Cable lateral raise | – |
+| Back extension machine | Back extension | 1 |
+| Dumbbells | RDL, farmer's carry, wrist curl | – |
 | Weight plates | Standing side leg raise | – |
 | Pull-up station | Pull-ups | – |
 | Conventional deadlift setup | Conventional deadlift | equipment not recorded |

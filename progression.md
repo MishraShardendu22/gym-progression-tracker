@@ -304,3 +304,10 @@ The user reconfirmed that the movement previously called rear-delt fly is the sa
 - Seated knee raises: bodyweight x 100, matching the current rep benchmark.
 - Weighted pull-ups: +10 kg x 2. Bodyweight pull-up benchmark remains 7; these are not directly comparable.
 - Farmer's carry and neck isometrics were not reported. No sets were inferred.
+
+## Program correction: 2026-12-09
+The user confirmed there are no rest days: they train every day. This removes the Wednesday complete-rest rule that the 2026-12-07 correction brought back. Everything else in that correction stays.
+- Wednesday becomes a training day: **Delts + lower back**, with cable lateral raise (2 sets) and back extension (2 sets, setting 1), then the one-pass daily block.
+- Reasons for this choice: Thursday trains chest, lats and arms, so Wednesday avoids them. Legs are trained on Monday and Friday, so Wednesday avoids those too. Side delts and lower back got no other direct work in the week. Last logged cable lateral raise: 5 kg per hand × 10 and × 8 (2026-11-28).
+- The one-pass daily block (pull-ups, standing side leg raise, farmer's carry, wrist curl) now runs every day, Wednesday included. Sunday and Tuesday now list it explicitly.
+- The scheduled daily workout message is set to 6:00 AM Asia/Kolkata, every day.
