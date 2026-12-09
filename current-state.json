@@ -228,12 +228,19 @@
     },
     "back_extension": {
       "machine_setting": 1,
-      "load_kg": 45,
-      "reps": [
-        15,
-        8
+      "latest_sets": [
+        {
+          "load_kg": 45,
+          "reps": 10,
+          "date": "2026-12-09"
+        },
+        {
+          "load_kg": 45,
+          "reps": 10,
+          "date": "2026-12-09"
+        }
       ],
-      "status": "2026-11-25: 45 kg x 15, then 45 kg x 8."
+      "status": "2026-12-09: 45 kg x 10 and x 10. Machine setting 1; existing 45 kg load PR retained."
     },
     "calf_raise": {
       "machine_setting": 5,
@@ -249,11 +256,11 @@
     "cable_lateral_raise": {
       "load_kg_per_hand": 5,
       "reps": [
-        10,
-        8
+        10
       ],
+      "date": "2026-12-09",
       "equipment": "Cable machine",
-      "status": "2026-11-28: 5 kg per hand x 10 and x 8."
+      "status": "2026-12-09: 5 kg per hand x 10, one set. Matches the existing 10-rep benchmark."
     },
     "dumbbell_romanian_deadlift": {
       "load_kg_per_dumbbell": 17.5,
@@ -279,9 +286,10 @@
         1
       ],
       "unit": "carry/round",
+      "date": "2026-12-09",
       "distance": "not reported",
       "duration": "not reported",
-      "status": "2026-12-07: 22.5 kg each hand for one round."
+      "status": "2026-12-09: 22.5 kg each hand for one round."
     },
     "wide_stance_leg_press": {
       "machine_setting": 5,
@@ -299,11 +307,11 @@
       "reps": 7,
       "date": "2026-12-06",
       "frequency": "One max-clean-rep set on training days",
-      "status": "Bodyweight benchmark remains 7 clean reps on 2026-12-06. Latest weighted set: +10 kg x 2 on 2026-12-08.",
+      "status": "Bodyweight benchmark remains 7 clean reps on 2026-12-06. Latest weighted set: +10 kg x 4 on 2026-12-09.",
       "latest_weighted_set": {
         "added_load_kg": 10,
-        "reps": 2,
-        "date": "2026-12-08"
+        "reps": 4,
+        "date": "2026-12-09"
       }
     },
     "deadlift": {
@@ -333,9 +341,9 @@
     },
     "weighted_pull_ups": {
       "added_load_kg": 10,
-      "reps": 2,
-      "date": "2026-12-08",
-      "status": "2026-12-08: +10 kg x 2, one reported set. Previous +7.5 kg x 4 remains the prior comparable benchmark."
+      "reps": 4,
+      "date": "2026-12-09",
+      "status": "2026-12-09: +10 kg x 4, one reported set. Bodyweight pull-up benchmark remains separate."
     },
     "standing_side_leg_raise": {
       "load_kg_per_leg": 17.5,
@@ -343,8 +351,8 @@
         30
       ],
       "reps_basis": "per side",
-      "date": "2026-12-08",
-      "status": "2026-12-08: 17.5 kg per leg x 30 reps per side, one set. Historical PR remains 20 kg per leg x 30."
+      "date": "2026-12-09",
+      "status": "2026-12-09: 17.5 kg per leg x 30 reps per side, one set. Historical PR remains 20 kg per leg x 30."
     },
     "neck_isometrics": {
       "directions": [
@@ -362,22 +370,27 @@
         {
           "load_kg": 10,
           "reps": 30,
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "load_basis": "unspecified"
         }
       ],
-      "status": "2026-12-08: 10 kg x 30, one set; load basis unspecified. Standing daily prescription remains 7.5 kg."
+      "status": "2026-12-09: 10 kg x 30, one set; load basis unspecified. Standing daily prescription remains 7.5 kg."
     },
     "rear_delt_fly": {
       "machine_setting": null,
       "latest_sets": [
         {
+          "load_kg": 30,
+          "reps": 12,
+          "date": "2026-12-09"
+        },
+        {
           "load_kg": 33.75,
-          "reps": 5,
-          "date": "2026-12-08"
+          "reps": 10,
+          "date": "2026-12-09"
         }
       ],
-      "status": "2026-12-08: 33.75 kg x 5, one set (first logged session). Below 10: hold or reduce next time."
+      "status": "2026-12-09: 30 kg x 12, then 33.75 kg x 10. New qualifying load PR at 33.75 kg x 10; machine setting not reported."
     }
   },
   "data_quality_notes": [
@@ -410,12 +423,13 @@
     "2026-12-04: pectoral fly is the correct exercise identity for historical entries previously labeled rear-delt fly. Historical loads, reps, settings, and dates are unchanged.",
     "2026-12-04 Friday: pectoral fly 45 kg x 9 and 48.75 kg x 7; wide-stance leg press 75 kg x 18 and x 11; standing side leg raise 15 kg per leg x 30 per side twice; Farmer's carry 22.5 kg each hand for two carries; neck isometrics two 10-second holds in each of four directions.",
     "2026-12-05: lat pulldown reported as 45 kg x 11 and x 10 combined reps. Individual very-wide/wide/close grip repetitions were not supplied; CSV preserves each grip row with reps blank and the reported combo total in notes.",
-    "2026-12-07: Monday session volume was limited to one set per reported exercise due to right posterior upper-leg/under-hip discomfort. User suspected a cramp; no diagnosis inferred. Wrist curl added to the daily training-day block at 7.5 kg; reps and load basis not yet reported."
+    "2026-12-07: Monday session volume was limited to one set per reported exercise due to right posterior upper-leg/under-hip discomfort. User suspected a cramp; no diagnosis inferred. Wrist curl added to the daily training-day block at 7.5 kg; reps and load basis not yet reported.",
+    "2026-12-09 Wednesday session: user reported working sets for cable lateral raise, rear-delt fly, back extension and the one-pass daily block. Wrist curl load basis remains unspecified; weighted pull-ups are recorded as +10 kg added load."
   ],
   "daily_coaching_protocol": [
     "Follow agent.md. There are no rest days: every day, Wednesday included, is a training day with the one-pass daily block. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-08.md",
+  "latest_session_reference": "sessions/2026-12-09.md",
   "week_start_day": "Sunday",
   "active_phase": {
     "name": "Seven-day split, no rest days",

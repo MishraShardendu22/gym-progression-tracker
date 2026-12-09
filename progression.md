@@ -317,3 +317,10 @@ The user confirmed rear-delt fly is a separate exercise that they added on 2026-
 - Rear-delt fly is scheduled Wednesday and Friday, 2 working sets each, 48 hours apart. On Friday it follows the pectoral fly on the same machine.
 - The 2026-12-08 set of 33.75 kg x 5 is relabeled Rear-delt fly in workout-log.csv, the session file and current-state.json. Pectoral fly for that day is 45 kg x 9, now set 1.
 - Rows before 2026-12-08 labeled rear-delt fly stay normalized as pectoral fly, as the user confirmed on 2026-12-04.
+
+## Confirmed update: 2026-12-09 Wednesday
+- Cable lateral raise: 5 kg per hand x 10. Matches the existing 10-rep benchmark; no PR change.
+- Rear-delt fly: 30 kg x 12, then 33.75 kg x 10. New qualifying load PR: 33.75 kg x 10; machine setting not reported. Keep separate from pectoral fly.
+- Back extension setting 1: 45 kg x 10 and x 10. Existing 45 kg load PR retained.
+- Daily block: weighted pull-ups +10 kg x 4; standing side leg raise 17.5 kg per leg x 30 per side; Farmer's carry 22.5 kg each hand for one round; wrist curl 10 kg x 30 (load basis unspecified). The standing prescriptions remain unchanged.
+- Weighted pull-ups remain distinct from the bodyweight pull-up rep benchmark.
