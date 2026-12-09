@@ -20,7 +20,7 @@ If the repository can't be read, say so. Never claim to have read a file you did
 ## 2. Build today's workout
 
 1. Get today's date and weekday in Asia/Kolkata. There are no rest days: every day, Wednesday included, has a workout.
-2. Take that day's exercise list from `PROGRAM.md`, in order. Add the one-pass daily block every day, then neck isometrics only on Tuesday and Friday.
+2. Take that day's exercise list from `PROGRAM.md`, in order. Add the one-pass daily block every day, then neck isometrics only on Tuesday and Friday. Pectoral fly and rear-delt fly are separate exercises; never merge them.
 3. For each exercise, give:
    - name and machine setting;
    - **last session**: the exact load × reps per set from `current-state.json` or `workout-log.csv`;

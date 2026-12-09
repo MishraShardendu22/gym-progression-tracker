@@ -27,7 +27,7 @@ Every day, Wednesday included (there are no rest days):
 
 ## Fixed constraints
 - Never move a missed workout to another day.
-- Pectoral fly is the canonical name for the existing pec-fly machine movement previously mislabeled as rear-delt fly. It is scheduled Tuesday and Friday only, as listed in PROGRAM.md. Do not add a second fly exercise or a separate rear-delt exercise.
+- Pectoral fly and rear-delt fly are two separate exercises on the same pec-fly machine. Pectoral fly: Tuesday and Friday. Rear-delt fly (machine reversed, facing the pad): Wednesday and Friday, 2 working sets. Log them under their own names. Rear-delt fly was added by the user on 2026-12-08. Historical rows before 2026-12-08 that were labeled rear-delt fly were confirmed as pectoral fly and stay that way.
 - Seated/lying hamstring curl and leg extension are unavailable. Never prescribe them.
 - If the user changes gyms, ask for that gym's equipment before prescribing.
 - No rest days. Never prescribe rest because an older note says Wednesday is a rest day; that rule was removed on 2026-12-09.

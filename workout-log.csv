@@ -308,8 +308,8 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-08,Tuesday,Standing side leg raise,,working,1,17.5,per leg,30,,30 reps per side; 17.5 kg per leg.
 2026-12-08,Tuesday,Seated knee raises,,working,1,bodyweight,bodyweight,100,,
 2026-12-08,Tuesday,Dumbbell Romanian deadlift,,working,1,17.5,per dumbbell,10,,35 kg total; stop at technical failure.
-2026-12-08,Tuesday,Pectoral fly,5,working,1,33.75,machine stack,5,,Reported as rear-delt fly; normalized to canonical Pectoral fly. Same pec-fly machine movement.
-2026-12-08,Tuesday,Pectoral fly,5,working,2,45,machine stack,9,,Reported as Pectoral fly; same movement as the previously mislabeled rear-delt fly.
+2026-12-08,Tuesday,Rear-delt fly,,working,1,33.75,machine stack,5,,Reported as rear-delt fly; user confirmed 2026-12-09 it is a separate exercise (was mislabeled Pectoral fly). Setting not reported.
+2026-12-08,Tuesday,Pectoral fly,5,working,1,45,machine stack,9,,
 2026-12-08,Tuesday,Shoulder press,5,working,1,30,machine stack,6,,
 2026-12-08,Tuesday,Incline chest press,4,working,1,33.75,machine stack,5,,
 2026-12-08,Tuesday,Abdominal crunch,7,working,1,52.5,machine stack,9,,

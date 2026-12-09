@@ -311,3 +311,9 @@ The user confirmed there are no rest days: they train every day. This removes th
 - Reasons for this choice: Thursday trains chest, lats and arms, so Wednesday avoids them. Legs are trained on Monday and Friday, so Wednesday avoids those too. Side delts and lower back got no other direct work in the week. Last logged cable lateral raise: 5 kg per hand × 10 and × 8 (2026-11-28).
 - The one-pass daily block (pull-ups, standing side leg raise, farmer's carry, wrist curl) now runs every day, Wednesday included. Sunday and Tuesday now list it explicitly.
 - The scheduled daily workout message is set to 6:00 AM Asia/Kolkata, every day.
+
+## Program correction: 2026-12-09 (rear-delt fly)
+The user confirmed rear-delt fly is a separate exercise that they added on 2026-12-08 (pec-fly machine, reversed). The 2026-12-08 rename of it to Pectoral fly was wrong for that session.
+- Rear-delt fly is scheduled Wednesday and Friday, 2 working sets each, 48 hours apart. On Friday it follows the pectoral fly on the same machine.
+- The 2026-12-08 set of 33.75 kg x 5 is relabeled Rear-delt fly in workout-log.csv, the session file and current-state.json. Pectoral fly for that day is 45 kg x 9, now set 1.
+- Rows before 2026-12-08 labeled rear-delt fly stay normalized as pectoral fly, as the user confirmed on 2026-12-04.

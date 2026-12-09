@@ -8,7 +8,7 @@ Program version 2026-12-09. Week starts Sunday. Time zone Asia/Kolkata.
 - Lat pulldown: exactly 3 separate working sets, one grip per set in this order: very-wide, wide, close.
 - Daily exercise block: one pass every day, Wednesday included. Pull-ups: one max-clean-rep set. Standing side leg raise: 15 kg per leg × 30 reps per side, once. Farmer's carry: one round at 22.5 kg each hand. Wrist curl: one set at 7.5 kg (reps not yet specified). Side raises and carries are not taken to failure.
 - Neck isometrics: Tuesday and Friday only, 2 rounds of 10-second holds in each of four directions.
-- No warm-up sets. Never move a missed workout to another day. The scheduled pectoral fly is the renamed existing machine movement, not an additional exercise.
+- No warm-up sets. Never move a missed workout to another day. Pectoral fly and rear-delt fly are two separate exercises on the same machine.
 
 ## Weekly split
 
@@ -37,10 +37,11 @@ Program version 2026-12-09. Week starts Sunday. Time zone Asia/Kolkata.
 
 ### Wednesday: Delts + lower back
 1. Cable lateral raise
-2. Back extension
-3. Daily exercise block: pull-ups, standing side leg raise, farmer's carry, wrist curl
+2. Rear-delt fly
+3. Back extension
+4. Daily exercise block: pull-ups, standing side leg raise, farmer's carry, wrist curl
 
-Wednesday avoids chest, lats and arms because Thursday trains them, and avoids the legs trained Monday and Friday. Side delts and lower back get no other direct work in the week.
+Wednesday avoids chest, lats and arms because Thursday trains them, and avoids the legs trained Monday and Friday. Side delts, rear delts and lower back get no other direct work in the week. Rear-delt fly is on Wednesday and Friday, 48 hours apart.
 
 ### Thursday: Upper Body B
 1. Flat chest press
@@ -55,8 +56,9 @@ Wednesday avoids chest, lats and arms because Thursday trains them, and avoids t
 ### Friday: Legs + accessories
 1. Wide-stance leg press
 2. Pectoral fly
-3. Daily exercise block: pull-ups, standing side leg raise, farmer's carry
-4. Four-direction neck isometric holds
+3. Rear-delt fly (same machine, reversed: do it right after the pectoral fly)
+4. Daily exercise block: pull-ups, standing side leg raise, farmer's carry
+5. Four-direction neck isometric holds
 
 ### Saturday: Strength day
 1. Conventional deadlift
@@ -85,7 +87,7 @@ Tuesday and Friday: front, back, left and right directions, 2 rounds of 10 secon
 | Combined press machine | Flat chest press / incline press / shoulder press | 3 / 4 / 5 |
 | Leg press / calf machine | Wide-stance leg press, calf raise | 5 |
 | Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
-| Pec fly machine | Pectoral fly | 5 |
+| Pec fly machine | Pectoral fly; rear-delt fly (reversed) | 5 / not recorded |
 | Biceps / triceps machine | Biceps curl, triceps | 5 |
 | Abdominal machine | Abdominal crunch | 7 |
 | Cable machine | Cable lateral raise | – |

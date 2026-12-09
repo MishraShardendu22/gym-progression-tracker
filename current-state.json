@@ -4,9 +4,9 @@
     "sunday": "Upper Body A: flat chest press, lat pulldown (3 separate grip sets), seated cable row, biceps curl, triceps",
     "monday": "Legs + core: wide-stance leg press, calf raise, seated knee raises, daily exercise block including wrist curl",
     "tuesday": "Pressing + posterior chain: dumbbell RDL, incline chest press, shoulder press, pectoral fly, abdominal crunch, four-direction neck isometrics",
-    "wednesday": "Delts + lower back: cable lateral raise, back extension, daily exercise block",
+    "wednesday": "Delts + lower back: cable lateral raise, rear-delt fly, back extension, daily exercise block",
     "thursday": "Upper Body B: flat chest press, lat pulldown (3 separate grip sets), seated cable row, biceps curl, triceps, calf raise, seated knee raises, daily exercise block",
-    "friday": "Legs + accessories: wide-stance leg press, pectoral fly, daily exercise block, four-direction neck isometrics",
+    "friday": "Legs + accessories: wide-stance leg press, pectoral fly, rear-delt fly, daily exercise block, four-direction neck isometrics",
     "saturday": "Strength day: conventional deadlift, incline chest press, shoulder press, lat pulldown (3 separate grip sets), abdominal crunch, daily exercise block",
     "every_day": "One-pass daily block every day, Wednesday included: one max-clean-rep pull-up set, standing side leg raise, one farmer's-carry round at 22.5 kg each hand, and wrist curl at 7.5 kg (reps not yet reported). No rest days."
   },
@@ -93,6 +93,14 @@
       ],
       "working_sets": 2,
       "machine_setting": 1
+    },
+    "rear_delt_fly": {
+      "days": [
+        "Wednesday",
+        "Friday"
+      ],
+      "working_sets": 2,
+      "equipment": "Pec fly machine, reversed"
     }
   },
   "known_records": {
@@ -173,17 +181,12 @@
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 33.75,
-          "reps": 5,
-          "date": "2026-12-08"
-        },
-        {
           "load_kg": 45,
           "reps": 9,
           "date": "2026-12-08"
         }
       ],
-      "status": "2026-12-08: 33.75 kg x 5 (reported as rear-delt fly, normalized to Pectoral fly) and 45 kg x 9. Same pec-fly machine movement; no separate rear-delt exercise."
+      "status": "2026-12-08: 45 kg x 9, one set."
     },
     "biceps_curl": {
       "machine_setting": 5,
@@ -364,6 +367,17 @@
         }
       ],
       "status": "2026-12-08: 10 kg x 30, one set; load basis unspecified. Standing daily prescription remains 7.5 kg."
+    },
+    "rear_delt_fly": {
+      "machine_setting": null,
+      "latest_sets": [
+        {
+          "load_kg": 33.75,
+          "reps": 5,
+          "date": "2026-12-08"
+        }
+      ],
+      "status": "2026-12-08: 33.75 kg x 5, one set (first logged session). Below 10: hold or reduce next time."
     }
   },
   "data_quality_notes": [
