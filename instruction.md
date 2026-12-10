@@ -7,7 +7,7 @@ Follow the exact split in PROGRAM.md. No substitutions, additions or frequency c
 - Goal: strength-biased hypertrophy.
 - Normal exercises: 2 working sets, each to failure with clean technique. Deadlift, RDL and neck work stop at technical failure.
 - Load selection: heaviest practical load permitting at least 10 clean reps, then continue to failure. Above 10: smallest practical increase next time. Below 10: hold or reduce. Exactly 10: hold unless the other set and trend support an increase.
-- Lat pulldown: exactly 3 separate working sets, one grip per set, in order very-wide, wide, close. Never combine the grips.
+- Lat pulldown: exactly 2 working sets per session. Each working set is one continuous very-wide → wide → close sequence. Record reps for each grip and the combined total. The three grips are not separate working sets.
 - Wide-stance leg press: 2 working sets.
 - No RIR prescriptions or 1RM estimates unless asked. No warm-up sets.
 - Alternating non-competing exercises is allowed, but never compromise the main lift.
