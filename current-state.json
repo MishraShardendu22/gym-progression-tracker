@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "weekly_schedule": {
-    "sunday": "Upper Body A: flat chest press, lat pulldown (3 separate grip sets), seated cable row, biceps curl, triceps",
+    "sunday": "Upper Body A: flat chest press, lat pulldown (2 combo sets, each very-wide → wide → close), seated cable row, biceps curl, triceps",
     "monday": "Legs + core: wide-stance leg press, calf raise, seated knee raises, daily exercise block including wrist curl",
     "tuesday": "Pressing + posterior chain: dumbbell RDL, incline chest press, shoulder press, pectoral fly, abdominal crunch, four-direction neck isometrics",
     "wednesday": "Delts + lower back: cable lateral raise, rear-delt fly, back extension, daily exercise block",
-    "thursday": "Upper Body B: flat chest press, lat pulldown (3 separate grip sets), seated cable row, biceps curl, triceps, calf raise, seated knee raises, daily exercise block",
+    "thursday": "Upper Body B: flat chest press, lat pulldown (2 combo sets, each very-wide → wide → close), seated cable row, biceps curl, triceps, calf raise, seated knee raises, daily exercise block",
     "friday": "Legs + accessories: wide-stance leg press, pectoral fly, rear-delt fly, daily exercise block, four-direction neck isometrics",
-    "saturday": "Strength day: conventional deadlift, incline chest press, shoulder press, lat pulldown (3 separate grip sets), abdominal crunch, daily exercise block",
+    "saturday": "Strength day: conventional deadlift, incline chest press, shoulder press, lat pulldown (2 combo sets, each very-wide → wide → close), abdominal crunch, daily exercise block",
     "every_day": "One-pass daily block every day, Wednesday included: one max-clean-rep pull-up set, standing side leg raise, one farmer's-carry round at 22.5 kg each hand, and wrist curl at 7.5 kg (reps not yet reported). No rest days."
   },
   "fixed_exercises": {
@@ -25,14 +25,14 @@
         "Thursday",
         "Saturday"
       ],
-      "working_sets": 3,
+      "working_sets": 2,
       "grip_sequence_per_set": [
         "very-wide",
         "wide",
         "close"
       ],
-      "note": "Three separate working sets, one grip per set, in order very-wide, wide, close.",
-      "status": "2026-12-06: 45 kg x 9 very-wide and 45 kg x 8 wide reported; close-grip set not reported. Adjustment setting unknown."
+      "note": "Exactly 2 working sets. Each is one continuous very-wide → wide → close sequence; the three grips are not separate working sets.",
+      "status": "2026-12-10: 52.5 kg, one reported combo sequence: very-wide 3, wide 2, close 1 (6 combined). Only one of the two prescribed combo sets was reported."
     },
     "pull_ups": {
       "days": "every day",
@@ -109,16 +109,11 @@
       "latest_sets": [
         {
           "load_kg": 45,
-          "reps": 10,
-          "date": "2026-12-06"
-        },
-        {
-          "load_kg": 45,
-          "reps": 9,
-          "date": "2026-12-06"
+          "reps": 6,
+          "date": "2026-12-10"
         }
       ],
-      "status": "2026-12-06: 45 kg x 10 and x 9."
+      "status": "2026-12-10: 45 kg x 6, one reported set."
     },
     "incline_press": {
       "machine_setting": 4,
@@ -147,35 +142,39 @@
       "load_basis": "machine stack",
       "latest_sets": [
         {
-          "load_kg": 45,
-          "reps": 9,
+          "load_kg": 52.5,
+          "reps": 3,
           "grip": "very-wide",
-          "date": "2026-12-06"
+          "combo_set": 1,
+          "date": "2026-12-10"
         },
         {
-          "load_kg": 45,
-          "reps": 8,
+          "load_kg": 52.5,
+          "reps": 2,
           "grip": "wide",
-          "date": "2026-12-06"
+          "combo_set": 1,
+          "date": "2026-12-10"
+        },
+        {
+          "load_kg": 52.5,
+          "reps": 1,
+          "grip": "close",
+          "combo_set": 1,
+          "date": "2026-12-10"
         }
       ],
-      "status": "2026-12-06: very-wide 45 kg x 9; wide 45 kg x 8. Close-grip set was not reported. Machine setting unknown."
+      "status": "2026-12-10: one reported combo set at 52.5 kg, very-wide 3 + wide 2 + close 1 = 6 total. Second combo set not reported. Machine setting unknown."
     },
     "seated_row": {
       "machine_setting": null,
       "latest_sets": [
         {
-          "load_kg": 52.5,
-          "reps": 9,
-          "date": "2026-12-06"
-        },
-        {
-          "load_kg": 52.5,
-          "reps": 7,
-          "date": "2026-12-06"
+          "load_kg": 60,
+          "reps": 5,
+          "date": "2026-12-10"
         }
       ],
-      "status": "2026-12-06: 52.5 kg x 9 and x 7. Machine setting unknown."
+      "status": "2026-12-10: 60 kg x 5, one reported set. Machine setting unknown."
     },
     "pectoral_fly": {
       "machine_setting": 5,
@@ -192,28 +191,23 @@
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 41.25,
-          "reps": 6,
-          "date": "2026-12-06"
-        },
-        {
           "load_kg": 45,
-          "reps": 4,
-          "date": "2026-12-06"
+          "reps": 5,
+          "date": "2026-12-10"
         }
       ],
-      "status": "2026-12-06: 41.25 kg x 6, 45 kg x 4."
+      "status": "2026-12-10: 45 kg x 5, one reported set."
     },
     "triceps": {
       "machine_setting": 5,
       "latest_sets": [
         {
           "load_kg": 37.5,
-          "reps": 6,
-          "date": "2026-12-06"
+          "reps": 8,
+          "date": "2026-12-10"
         }
       ],
-      "status": "2026-12-06: 37.5 kg x 6; only one set reported."
+      "status": "2026-12-10: 37.5 kg x 8, one reported set."
     },
     "abdominal_machine": {
       "machine_setting": 7,
@@ -247,11 +241,11 @@
       "latest_sets": [
         {
           "load_kg": 52.5,
-          "reps": 10,
-          "date": "2026-12-07"
+          "reps": 21,
+          "date": "2026-12-10"
         }
       ],
-      "status": "2026-12-07: 52.5 kg x 10, one set."
+      "status": "2026-12-10: 52.5 kg x 21, one reported set. Existing rep PR 52.5 kg x 29 retained."
     },
     "cable_lateral_raise": {
       "load_kg_per_hand": 5,
@@ -276,9 +270,9 @@
       "latest_sets": [
         100
       ],
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "previous_benchmark": 100,
-      "status": "2026-12-08: bodyweight x 100, one set; matches current rep benchmark."
+      "status": "2026-12-10: bodyweight x 100, one reported set; matches existing benchmark."
     },
     "farmers_carry": {
       "load_kg_each_hand": 22.5,
@@ -286,10 +280,10 @@
         1
       ],
       "unit": "carry/round",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "distance": "not reported",
       "duration": "not reported",
-      "status": "2026-12-09: 22.5 kg each hand for one round."
+      "status": "2026-12-10: 22.5 kg each hand for one round."
     },
     "wide_stance_leg_press": {
       "machine_setting": 5,
@@ -351,8 +345,8 @@
         30
       ],
       "reps_basis": "per side",
-      "date": "2026-12-09",
-      "status": "2026-12-09: 17.5 kg per leg x 30 reps per side, one set. Historical PR remains 20 kg per leg x 30."
+      "date": "2026-12-10",
+      "status": "2026-12-10: 17.5 kg per leg x 30 reps per side, one set."
     },
     "neck_isometrics": {
       "directions": [
@@ -370,11 +364,11 @@
         {
           "load_kg": 10,
           "reps": 30,
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "load_basis": "unspecified"
         }
       ],
-      "status": "2026-12-09: 10 kg x 30, one set; load basis unspecified. Standing daily prescription remains 7.5 kg."
+      "status": "2026-12-10: 10 kg x 30, one set; load basis unspecified."
     },
     "rear_delt_fly": {
       "machine_setting": null,
@@ -424,12 +418,13 @@
     "2026-12-04 Friday: pectoral fly 45 kg x 9 and 48.75 kg x 7; wide-stance leg press 75 kg x 18 and x 11; standing side leg raise 15 kg per leg x 30 per side twice; Farmer's carry 22.5 kg each hand for two carries; neck isometrics two 10-second holds in each of four directions.",
     "2026-12-05: lat pulldown reported as 45 kg x 11 and x 10 combined reps. Individual very-wide/wide/close grip repetitions were not supplied; CSV preserves each grip row with reps blank and the reported combo total in notes.",
     "2026-12-07: Monday session volume was limited to one set per reported exercise due to right posterior upper-leg/under-hip discomfort. User suspected a cramp; no diagnosis inferred. Wrist curl added to the daily training-day block at 7.5 kg; reps and load basis not yet reported.",
-    "2026-12-09 Wednesday session: user reported working sets for cable lateral raise, rear-delt fly, back extension and the one-pass daily block. Wrist curl load basis remains unspecified; weighted pull-ups are recorded as +10 kg added load."
+    "2026-12-09 Wednesday session: user reported working sets for cable lateral raise, rear-delt fly, back extension and the one-pass daily block. Wrist curl load basis remains unspecified; weighted pull-ups are recorded as +10 kg added load.",
+    "2026-12-10: user-reported Upper Body B session. Lat pulldown was one reported 52.5 kg combo sequence (3/2/1, total 6); only one of the two prescribed combo sets was reported. Do not infer a second set. Pull-ups were not reported."
   ],
   "daily_coaching_protocol": [
     "Follow agent.md. There are no rest days: every day, Wednesday included, is a training day with the one-pass daily block. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-09.md",
+  "latest_session_reference": "sessions/2026-12-10.md",
   "week_start_day": "Sunday",
   "active_phase": {
     "name": "Seven-day split, no rest days",
@@ -516,12 +511,13 @@
     "instruction": "See PROGRAM.md for the current equipment table."
   },
   "training_method": {
-    "working_sets": "2 per exercise; lat pulldown 3 separate grip sets; daily block one pass",
+    "working_sets": "2 per normal exercise; lat pulldown exactly 2 combo working sets, each one continuous very-wide → wide → close sequence; daily block one pass",
     "rep_rule": "Heaviest practical load allowing at least 10 clean reps, then continue to failure. 10 is a floor, not a cap.",
     "failure_definition": "Next clean concentric rep impossible. Deadlift, RDL and neck stop at technical failure.",
     "next_session_load_rule": "Above 10 at failure: smallest practical increase. Below 10: hold or reduce. Exactly 10: hold unless trend supports increase.",
     "warm_up": "None; the user arrives warm.",
-    "exercise_order": "Main lifts, accessories, one-pass daily block; neck isometrics Tuesday and Friday only."
+    "exercise_order": "Main lifts, accessories, one-pass daily block; neck isometrics Tuesday and Friday only.",
+    "lat_pulldown": "Exactly 2 combo working sets per session. Each sequence is very-wide → wide → close; record individual grip reps and combined total. Do not count grips as separate working sets."
   },
   "canonical_documents": {
     "rules": "instruction.md",
