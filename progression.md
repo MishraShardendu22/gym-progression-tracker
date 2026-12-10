@@ -324,3 +324,15 @@ The user confirmed rear-delt fly is a separate exercise that they added on 2026-
 - Back extension setting 1: 45 kg x 10 and x 10. Existing 45 kg load PR retained.
 - Daily block: weighted pull-ups +10 kg x 4; standing side leg raise 17.5 kg per leg x 30 per side; Farmer's carry 22.5 kg each hand for one round; wrist curl 10 kg x 30 (load basis unspecified). The standing prescriptions remain unchanged.
 - Weighted pull-ups remain distinct from the bodyweight pull-up rep benchmark.
+
+
+## Confirmed update: 2026-12-10 Thursday
+- Flat chest press setting 3: 45 kg x 6.
+- Lat pulldown: one reported combo working set at 52.5 kg, very-wide 3 / wide 2 / close 1 = 6 combined reps. Only one of the two prescribed combo sets was reported; no second set inferred.
+- Seated cable row: 60 kg x 5.
+- Biceps curl setting 5: 45 kg x 5.
+- Triceps setting 5: 37.5 kg x 8.
+- Calf raise setting 5: 52.5 kg x 21; existing 52.5 kg x 29 rep benchmark retained.
+- Seated knee raises: bodyweight x 100, matching the existing benchmark.
+- Daily block: wrist curl 10 kg x 30 (load basis unspecified); standing side leg raise 17.5 kg per leg x 30 per side; Farmer's carry 22.5 kg each hand for one round.
+- Pull-ups were not reported. No unreported sets or reps inferred.
