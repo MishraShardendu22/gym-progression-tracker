@@ -5,7 +5,7 @@ Program version 2026-12-09. Week starts Sunday. Time zone Asia/Kolkata.
 - No rest days. Every day, Wednesday included, is a training day.
 - Normal exercises: 2 working sets, to failure, with clean technique.
 - Wide-stance leg press: 2 working sets.
-- Lat pulldown: exactly 3 separate working sets, one grip per set in this order: very-wide, wide, close.
+- Lat pulldown: exactly 2 working sets, each one continuous very-wide → wide → close sequence. Record each grip's reps and the combined total; grips are not separate working sets.
 - Daily exercise block: one pass every day, Wednesday included. Pull-ups: one max-clean-rep set. Standing side leg raise: 15 kg per leg × 30 reps per side, once. Farmer's carry: one round at 22.5 kg each hand. Wrist curl: one set at 7.5 kg (reps not yet specified). Side raises and carries are not taken to failure.
 - Neck isometrics: Tuesday and Friday only, 2 rounds of 10-second holds in each of four directions.
 - No warm-up sets. Never move a missed workout to another day. Pectoral fly and rear-delt fly are two separate exercises on the same machine.
