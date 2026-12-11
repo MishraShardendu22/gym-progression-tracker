@@ -14,17 +14,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-ALIASES = {
-    "chest press": "Flat chest press",
-    "incline press": "Incline chest press",
-    "seated row": "Seated cable row",
-    "romanian deadlift": "Dumbbell Romanian deadlift",
-    "abdominal machine": "Abdominal crunch",
-    "lateral raise": "Cable lateral raise",
-    "deadlift": "Conventional deadlift",
-    "leg side raise": "Standing side leg raise",
-    "leg side exercise": "Standing side leg raise",
-}
+PROGRAM = json.loads((ROOT / "program.json").read_text())
+ALIASES = {k.lower(): v for k, v in PROGRAM.get("aliases", {}).items()}
+ALIAS_PREFIXES = PROGRAM.get("alias_prefixes", {})
 
 # Smallest practical load step per load basis (kg).
 STEP = {"machine stack": 3.75, "per dumbbell": 2.5, "per hand": 2.5, "per leg": 2.5}
@@ -40,8 +32,9 @@ BODYWEIGHT = {"Pull-ups", "Seated knee raises"}
 def canonical(name: str) -> str:
     name = name.strip()
     low = name.lower()
-    if low.startswith("lat pulldown"):
-        return "Lat pulldown"
+    for prefix, target in ALIAS_PREFIXES.items():
+        if low.startswith(prefix):
+            return target
     return ALIASES.get(low, name)
 
 

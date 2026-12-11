@@ -1,0 +1,29 @@
+name: Refresh portfolio /gym page
+
+# The portfolio caches this repository's files for 5 minutes. This asks it to
+# reload them right after a push. Needs the REVALIDATION_SECRET repository
+# secret (same value as the portfolio's REVALIDATION_SECRET env var); without
+# it the job skips and the page catches up within 5 minutes on its own.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    env:
+      SECRET: ${{ secrets.REVALIDATION_SECRET }}
+    steps:
+      - name: Ask the site to reload gym data
+        if: env.SECRET != ''
+        run: |
+          curl -fsS --retry 3 -X POST https://mishrashardendu22.dev/api/gym/revalidate \
+            -H "Authorization: Bearer $SECRET"
+      - name: Secret not set
+        if: env.SECRET == ''
+        run: echo "REVALIDATION_SECRET is not set; the page refreshes within 5 minutes anyway."
