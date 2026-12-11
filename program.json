@@ -1,0 +1,18 @@
+{
+  "_comment": "Machine-readable copy of the split in PROGRAM.md. scripts/build_plans.py turns it into plans/<weekday>.md. Change both files together.",
+  "days": {
+    "sunday": {"name": "Push A", "exercises": ["Flat chest press", "Shoulder press", "Pectoral fly", "Triceps", "Cable lateral raise", "Seated knee raises"], "daily_block": true, "neck": false},
+    "monday": {"name": "Pull A", "exercises": ["Pull-ups", "Lat pulldown", "Seated cable row", "Rear-delt fly", "Biceps curl"], "daily_block": true, "neck": false},
+    "tuesday": {"name": "Legs A", "exercises": ["Conventional deadlift", "Wide-stance leg press", "Calf raise", "Back extension", "Abdominal crunch"], "daily_block": true, "neck": true},
+    "wednesday": {"name": "Rest day", "exercises": [], "daily_block": false, "neck": false},
+    "thursday": {"name": "Push B", "exercises": ["Incline chest press", "Shoulder press", "Pectoral fly", "Triceps", "Cable lateral raise", "Seated knee raises"], "daily_block": true, "neck": false},
+    "friday": {"name": "Pull B", "exercises": ["Pull-ups", "Seated cable row", "Lat pulldown", "Rear-delt fly", "Biceps curl"], "daily_block": true, "neck": true},
+    "saturday": {"name": "Legs B", "exercises": ["Dumbbell Romanian deadlift", "Wide-stance leg press", "Calf raise", "Abdominal crunch"], "daily_block": true, "neck": false}
+  },
+  "daily_block": ["Pull-ups", "Standing side leg raise", "Farmer's carry", "Wrist curl"],
+  "machine_settings": {
+    "Flat chest press": "3", "Incline chest press": "4", "Shoulder press": "5", "Pectoral fly": "5",
+    "Biceps curl": "5", "Triceps": "5", "Wide-stance leg press": "5", "Calf raise": "5",
+    "Abdominal crunch": "7", "Back extension": "1"
+  }
+}

@@ -1,0 +1,40 @@
+name: Build daily plans
+
+# Rebuilds plans/<weekday>.md whenever the log or the program changes,
+# so the daily coach only has to copy a finished file.
+on:
+  push:
+    branches: [main]
+    paths:
+      - workout-log.csv
+      - program.json
+      - scripts/build_plans.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-plans
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build plans
+        run: python3 -I scripts/build_plans.py
+      - name: Commit if changed
+        run: |
+          git add plans
+          if git diff --cached --quiet; then
+            echo "Plans unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rebuild daily plans from workout-log.csv"
+          git pull --rebase origin main
+          git push origin HEAD:main

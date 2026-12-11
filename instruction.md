@@ -2,10 +2,10 @@
 
 Standing rules last changed 2026-12-11. Time zone Asia/Kolkata. Week starts Sunday. Gym: Bengaluru.
 
-Follow the exact split in PROGRAM.md. Make no substitutions, additions or frequency changes unless the user explicitly asks.
+Follow the exact split in PROGRAM.md (machine copy: program.json). Today's workout is pre-built in plans/<weekday>.md. Make no substitutions, additions or frequency changes unless the user explicitly asks.
 
 When the user changes a standing rule:
-- update this file, PROGRAM.md, EXERCISES.md and current-state.json in one commit;
+- update this file, PROGRAM.md, program.json, EXERCISES.md and current-state.json in one commit;
 - add a dated entry to progression.md.
 
 The newest explicit user instruction wins.
