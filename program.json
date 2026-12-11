@@ -2,7 +2,9 @@
   "_comment": "Machine-readable copy of the split in PROGRAM.md. scripts/build_plans.py turns it into plans/<weekday>.md. Change both files together. The portfolio /gym page also reads this file: site text, the split and exercise names all come from here.",
   "site": {
     "tagline": "Strength-biased hypertrophy, every working set to failure.",
+    "start_date": "2026-11-22",
     "sets_per_exercise": 2,
+    "pr_min_reps": 10,
     "pr_rule": "Load PRs need at least 10 clean reps to failure."
   },
   "days": {
