@@ -336,3 +336,27 @@ The user confirmed rear-delt fly is a separate exercise that they added on 2026-
 - Seated knee raises: bodyweight x 100, matching the existing benchmark.
 - Daily block: wrist curl 10 kg x 30 (load basis unspecified); standing side leg raise 17.5 kg per leg x 30 per side; Farmer's carry 22.5 kg each hand for one round.
 - Pull-ups were not reported. No unreported sets or reps inferred.
+
+## Program change: 2026-12-11 (requested by the user)
+Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in PROGRAM.md. Effective from Saturday 2026-12-12.
+- **Wednesday is a complete rest day again:** no gym, no daily block, no neck work. The 2026-12-09 "no rest days" rule is removed.
+- **New split, push / pull / legs twice a week:**
+  - Sun Push A, Thu Push B;
+  - Mon Pull A, Fri Pull B;
+  - Tue Legs A (deadlift), Sat Legs B (RDL).
+- **Recovery:** each muscle gets 72–96 hours between sessions. Days have similar effort: push 12 sets, pull 8 sets plus max pull-ups first, legs 10 heavier sets.
+- **Exercise days:**
+  - Pectoral fly: Sun/Thu.
+  - Rear-delt fly: Mon/Fri.
+  - Cable lateral raise: Sun/Thu.
+  - Back extension: Tue only, so the lower back is never loaded on consecutive days.
+  - Knee raises: Sun/Thu. Abdominal crunch: Tue/Sat.
+  - Neck isometrics: Tue/Fri.
+- **Lat pulldown:** the user confirmed that each set is ONE continuous combo (about a third very-wide, a third wide, a third close). It is logged as one row per combo set, with combined reps and the grip split in notes. Agents kept treating the grips as separate sets or exercises.
+- **Log cleanup:** 15 grip-level row groups (2026-11-02 to 2026-12-10) were merged into one row per combo set. Reps were summed, the original split is in notes, and no load changed.
+  - The 2026-12-06 pair (very-wide 9, wide 8; close not reported) became one combo set of 17.
+  - The 2026-12-05 sets had only combined totals; those totals are now the reps.
+  - The lat pulldown PR stays at 45 kg (load PR).
+- **Daily block:** unchanged, but no longer on Wednesday. Side leg raise and wrist curl use the current load (latest 17.5 kg per leg and 10 kg × 30) instead of fixed 15 kg and 7.5 kg.
+- **Rest day taken Friday 2026-12-11:** nothing to log.
+- **Bodyweight (user-reported):** 49.7 kg on Monday 2026-12-07, 50.0 kg on Friday 2026-12-11.

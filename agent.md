@@ -5,7 +5,7 @@ How any AI agent (ChatGPT, Claude, or another tool) coaches the user and maintai
 ## 1. Read first, every run
 
 1. `instruction.md`: rules.
-2. `PROGRAM.md`: the day-by-day split, one-pass daily block, neck isometrics, and equipment.
+2. `PROGRAM.md`: the day-by-day split (Wednesday rest), one-pass daily block, neck isometrics, and equipment.
 3. `current-state.json`: latest performance for each exercise and the latest session.
 4. `personal-records.csv`: current PRs, one row per exercise.
 5. `workout-log.csv`: every set ever logged. Use it to recover missing loads.
@@ -19,26 +19,27 @@ If the repository can't be read, say so. Never claim to have read a file you did
 
 ## 2. Build today's workout
 
-1. Get today's date and weekday in Asia/Kolkata. There are no rest days: every day, Wednesday included, has a workout.
-2. Take that day's exercise list from `PROGRAM.md`, in order. Add the one-pass daily block every day, then neck isometrics only on Tuesday and Friday. Pectoral fly and rear-delt fly are separate exercises; never merge them.
-3. For each exercise, give:
+1. Get today's date and weekday in Asia/Kolkata. **Wednesday is a complete rest day:** reply "Rest day" and preview Thursday's workout.
+2. Take that day's exercise list from `PROGRAM.md`, in order. Add the one-pass daily block on every training day, then neck isometrics only on Tuesday and Friday. Pectoral fly and rear-delt fly are separate exercises; never merge them.
+3. **Lat pulldown is one table row per session: "Lat pulldown, 2 combo sets (very-wide → wide → close in one set)".** Never split it into grip rows. Its last session is shown as combined reps per combo set, for example `52.5 kg × 6 (3/2/1)`.
+4. For each exercise, give:
    - name and machine setting;
    - **last session**: the exact load × reps per set from `current-state.json` or `workout-log.csv`;
    - **today's starting load**, derived from the load rule in instruction.md §1, with the load basis;
-   - number of working sets, and "≥10 reps, then to failure", or "stop 1–2 reps short of failure" for pull-ups on non-back days.
-4. Mark a value as unknown only after the missing-load check in instruction.md §5. Never invent a load.
-5. For an exercise with no logged history (neck, forearm, rear-delt fly), say "no logged load yet: start light and report what you used".
-6. Keep the message short: a table plus 1–2 cues.
+   - number of working sets, and "≥10 reps, then to failure" (daily block: "one pass").
+5. Mark a value as unknown only after the missing-load check in instruction.md §5. Never invent a load.
+6. For an exercise with no logged history, say "no logged load yet: start light and report what you used".
+7. Keep the message short: a table plus 1–2 cues.
 
 ## 3. Log a reported session
 
 1. Confirm the session date in Asia/Kolkata. The user may report a past day.
 2. Append one row per set to `workout-log.csv`. Use the existing columns: `date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,rir,notes`.
    - Use the canonical exercise names from `EXERCISES.md`.
-   - `set_type` is `working` for sets to failure and `near_failure` for pull-up sets stopped 1–2 reps short of failure.
-   - Lat pulldown: one row per separate grip set, in order very-wide, wide, close.
+   - `set_type` is `working`.
+   - **Lat pulldown: ONE row per combo set.** `exercise` = `Lat pulldown`, `set_number` = 1 or 2, `reps` = combined reps of the combo, `notes` = `combo very-wide/wide/close = a/b/c` (write `grip split not reported` if the user gave only a total). Never write grip-named rows or set numbers like 1.1.
    - Carries: `reps` = rounds. Put distance or time in `notes` if the user gives it. Daily block is one pass only.
-3. Include the daily wrist-curl set at 7.5 kg every day; leave reps blank unless reported.
+3. Log daily-block sets only when reported. Never log anything for a Wednesday rest day.
 4. Write `sessions/YYYY-MM-DD.md` (day, split name, a set table, and short progression notes).
 5. In `current-state.json`, update `latest_session_reference` and the `known_records` entry for each exercise trained.
 6. Update the exercise's row in `personal-records.csv` **only** for a new qualifying PR (instruction.md §6).

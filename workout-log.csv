@@ -57,16 +57,10 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-11-01,Sunday,Calf raise,5,unspecified,3,30,machine stack,16,,
 2026-11-02,Monday,Farmer's carry,,unspecified,1,15,each hand,,,Walking to and fro inside gym; distance not specified.
 2026-11-02,Monday,Seated knee raises,,unspecified,1,bodyweight,bodyweight,50,,Completed; set count not specified.
-2026-11-02,Monday,Lat pulldown,,unspecified,1,30,machine stack,5,,Wide grip; grip sequence as reported.
-2026-11-02,Monday,Lat pulldown,,unspecified,2,30,machine stack,5,,Less-wide grip; grip sequence as reported.
-2026-11-02,Monday,Lat pulldown,,unspecified,3,30,machine stack,10,,Close grip; grip sequence as reported.
-2026-11-02,Monday,Lat pulldown,,unspecified,4,33.75,machine stack,5,,Wide grip; reported as 30 + 3.75.
-2026-11-02,Monday,Lat pulldown,,unspecified,5,33.75,machine stack,5,,Less-wide grip; reported as 30 + 3.75.
-2026-11-02,Monday,Lat pulldown,,unspecified,6,33.75,machine stack,5,,Close grip; reported as 30 + 3.75.
+2026-11-02,Monday,Lat pulldown,,unspecified,1,30,machine stack,20,,combo wide/less-wide/close = 5/5/10; total 20; merged from 3 grip rows on 2026-12-11
+2026-11-02,Monday,Lat pulldown,,unspecified,2,33.75,machine stack,15,,combo wide/less-wide/close = 5/5/5; total 15; reported as 30 + 3.75; merged from 3 grip rows on 2026-12-11
 2026-11-02,Monday,Farmer's carry,,unspecified,2,17.5,each hand,,,Additional carry load reported; walking route not separately specified.
-2026-11-02,Monday,Lat pulldown,,unspecified,7,37.5,machine stack,5,,Wide grip.
-2026-11-02,Monday,Lat pulldown,,unspecified,8,37.5,machine stack,5,,Less-wide grip.
-2026-11-02,Monday,Lat pulldown,,unspecified,9,37.5,machine stack,4,,Close grip.
+2026-11-02,Monday,Lat pulldown,,unspecified,3,37.5,machine stack,14,,combo wide/less-wide/close = 5/5/4; total 14; merged from 3 grip rows on 2026-12-11
 2026-11-02,Monday,Seated row,,unspecified,1,37.5,machine stack,10,,Machine adjustment setting unknown.
 2026-11-02,Monday,Abdominal machine,7,unspecified,1,45,machine stack,10,,
 2026-11-02,Monday,Seated row,,unspecified,2,41.25,machine stack,13,,Reported as 37.5 + 3.75; machine adjustment setting unknown.
@@ -135,12 +129,8 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-11-24,Tuesday,Farmer's carry,,warm-up,2,20,each hand,,,3 rounds; walking to and fro inside gym; distance/time not reported.
 2026-11-24,Tuesday,Farmer's carry,,warm-up,3,20,each hand,,,3 rounds; walking to and fro inside gym; distance/time not reported.
 2026-11-24,Tuesday,Pull-ups,,working,1,bodyweight,bodyweight,4,,Daily max-rep performance; user reported 4 reps; attempt count not separately confirmed.
-2026-11-25,Wednesday,Lat pulldown,,working,1,41.25,machine stack,5,0,Wide grip; first reported grip sequence; 37.5 + 3.75 kg.
-2026-11-25,Wednesday,Lat pulldown,,working,2,41.25,machine stack,5,0,Less-wide grip; first reported grip sequence; 37.5 + 3.75 kg.
-2026-11-25,Wednesday,Lat pulldown,,working,3,41.25,machine stack,4,0,Close grip; first reported grip sequence; 37.5 + 3.75 kg.
-2026-11-25,Wednesday,Lat pulldown,,working,4,41.25,machine stack,5,0,Wide grip; second reported grip sequence; 37.5 + 3.75 kg.
-2026-11-25,Wednesday,Lat pulldown,,working,5,41.25,machine stack,5,0,Less-wide grip; second reported grip sequence; 37.5 + 3.75 kg.
-2026-11-25,Wednesday,Lat pulldown,,working,6,41.25,machine stack,3,0,Close grip; second reported grip sequence; 37.5 + 3.75 kg.
+2026-11-25,Wednesday,Lat pulldown,,working,1,41.25,machine stack,14,0,combo wide/less-wide/close = 5/5/4; total 14; merged from 3 grip rows on 2026-12-11
+2026-11-25,Wednesday,Lat pulldown,,working,2,41.25,machine stack,13,0,combo wide/less-wide/close = 5/5/3; total 13; merged from 3 grip rows on 2026-12-11
 2026-11-25,Wednesday,Seated row,,working,1,45,machine stack,9,0,Machine setting unknown.
 2026-11-25,Wednesday,Seated row,,working,2,45,machine stack,9,0,Machine setting unknown.
 2026-11-25,Wednesday,Abdominal machine,7,working,1,48.75,machine stack,18,0,Reported as 45 + 3.75 kg.
@@ -163,12 +153,8 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-11-26,Thursday,Seated knee raises,,warm-up,1,bodyweight,bodyweight,75,,75 reps; no added load reported.
 2026-11-26,Thursday,Farmer's carry,,warm-up,1,20,each hand,,,20 kg each hand; number of rounds not reported.
 2026-11-26,Thursday,Pull-ups,,working,1,bodyweight,bodyweight,6,,Daily max-rep result; set/attempt structure not specified.
-2026-11-27,Friday,Lat pulldown,,working,1,41.25,machine stack,5,0,Very-wide grip; first reported grip sequence; 41.25 kg; same as the 2026-11-25 confirmed machine-stack load; user confirmed this on 2026-11-28.
-2026-11-27,Friday,Lat pulldown,,working,2,41.25,machine stack,2,0,Wide grip; first reported grip sequence; 41.25 kg; same as the 2026-11-25 confirmed machine-stack load; user confirmed this on 2026-11-28.
-2026-11-27,Friday,Lat pulldown,,working,3,41.25,machine stack,2,0,Close grip; first reported grip sequence; 41.25 kg; same as the 2026-11-25 confirmed machine-stack load; user confirmed this on 2026-11-28.
-2026-11-27,Friday,Lat pulldown,,working,4,41.25,machine stack,5,0,Very-wide grip; second reported grip sequence; 41.25 kg; same as the 2026-11-25 confirmed machine-stack load; user confirmed this on 2026-11-28.
-2026-11-27,Friday,Lat pulldown,,working,5,41.25,machine stack,3,0,Wide grip; second reported grip sequence; 41.25 kg; same as the 2026-11-25 confirmed machine-stack load; user confirmed this on 2026-11-28.
-2026-11-27,Friday,Lat pulldown,,working,6,41.25,machine stack,3,0,Close grip; second reported grip sequence; 41.25 kg; same as the 2026-11-25 confirmed machine-stack load; user confirmed this on 2026-11-28.
+2026-11-27,Friday,Lat pulldown,,working,1,41.25,machine stack,9,0,combo very-wide/wide/close = 5/2/2; total 9; merged from 3 grip rows on 2026-12-11
+2026-11-27,Friday,Lat pulldown,,working,2,41.25,machine stack,11,0,combo very-wide/wide/close = 5/3/3; total 11; merged from 3 grip rows on 2026-12-11
 2026-11-27,Friday,Pectoral fly,5,working,1,41.25,machine stack,8,0,Reported as 37.5 + 3.75 kg.
 2026-11-27,Friday,Pectoral fly,5,working,2,41.25,machine stack,8,0,Reported as 37.5 + 3.75 kg.
 2026-11-27,Friday,Biceps curl,5,working,1,37.5,machine stack,6,0,One set reported.
@@ -194,16 +180,12 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-11-28,Saturday,Seated knee raises,,warm-up,1,bodyweight,bodyweight,75,,
 2026-11-29,Sunday,Flat chest press,3,working,1,33.75,machine stack,14,0,Reported as 30 + 3.75 kg; message contains conflicting rep values. See session note.
 2026-11-29,Sunday,Biceps curl,5,working,1,33.75,machine stack,13,0,Reported as 30 + 3.75 kg.
-2026-11-29,Sunday,"Lat pulldown, very-wide grip",,working,1.1,41.25,machine stack,5,0,Combo working set 1 of 2; 5/3/3 across very-wide/wide/close; adjustment setting unknown.
-2026-11-29,Sunday,"Lat pulldown, wide grip",,working,1.2,41.25,machine stack,3,0,Combo working set 1 of 2.
-2026-11-29,Sunday,"Lat pulldown, close grip",,working,1.3,41.25,machine stack,3,0,Combo working set 1 of 2; total reps = 11.
+2026-11-29,Sunday,Lat pulldown,,working,1,41.25,machine stack,11,0,combo very-wide/wide/close = 5/3/3; total 11; merged from 3 grip rows on 2026-12-11
 2026-11-29,Sunday,Triceps,5,working,1,37.5,machine stack,8,0,
 2026-11-29,Sunday,Seated cable row,,working,1,45,machine stack,12,0,Machine adjustment setting unknown.
 2026-11-29,Sunday,Flat chest press,3,working,2,37.5,machine stack,11,0,
 2026-11-29,Sunday,Triceps,5,working,2,37.5,machine stack,6,0,
-2026-11-29,Sunday,"Lat pulldown, very-wide grip",,working,2.1,41.25,machine stack,5,0,Combo working set 2 of 2; 5/5/8 across very-wide/wide/close; adjustment setting unknown.
-2026-11-29,Sunday,"Lat pulldown, wide grip",,working,2.2,41.25,machine stack,5,0,Combo working set 2 of 2.
-2026-11-29,Sunday,"Lat pulldown, close grip",,working,2.3,41.25,machine stack,8,0,Combo working set 2 of 2; total reps = 18.
+2026-11-29,Sunday,Lat pulldown,,working,2,41.25,machine stack,18,0,combo very-wide/wide/close = 5/5/8; total 18; merged from 3 grip rows on 2026-12-11
 2026-11-29,Sunday,Biceps curl,5,working,2,37.5,machine stack,7,0,
 2026-11-29,Sunday,Seated cable row,,working,2,48.75,machine stack,,0,Reported as 45 + 3.75 kg; repetitions not supplied.
 2026-11-30,Monday,Wide-stance leg press,5,working,1,75,machine stack,23,0,
@@ -233,9 +215,7 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-01,Tuesday,Neck isometric - left,,working,2,,,,,10-second hold.
 2026-12-01,Tuesday,Neck isometric - right,,working,1,,,,,10-second hold.
 2026-12-01,Tuesday,Neck isometric - right,,working,2,,,,,10-second hold.
-2026-12-03,Thursday,"Lat pulldown, very-wide grip",,working,1.1,45,machine stack,5,0,Combo set 1 of 2; sequence 5/4/4; total reps = 13; adjustment setting unknown.
-2026-12-03,Thursday,"Lat pulldown, wide grip",,working,1.2,45,machine stack,4,0,Combo set 1 of 2.
-2026-12-03,Thursday,"Lat pulldown, close grip",,working,1.3,45,machine stack,4,0,Combo set 1 of 2; total reps = 13.
+2026-12-03,Thursday,Lat pulldown,,working,1,45,machine stack,13,0,combo very-wide/wide/close = 5/4/4; total 13; merged from 3 grip rows on 2026-12-11
 2026-12-03,Thursday,Seated knee raises,,working,1,bodyweight,bodyweight,50,0,
 2026-12-03,Thursday,Calf raise,5,working,1,56.25,machine stack,6,0,Reported as 52.5 + 3.75 kg.
 2026-12-03,Thursday,Flat chest press,3,working,1,41.25,machine stack,8,0,Reported as 37.5 + 3.75 kg.
@@ -245,9 +225,7 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-03,Thursday,Calf raise,5,working,2,52.5,machine stack,10,0,
 2026-12-03,Thursday,Flat chest press,3,working,2,41.25,machine stack,9,0,Reported as 37.5 + 3.75 kg.
 2026-12-03,Thursday,Biceps curl,5,working,2,41.25,machine stack,10,0,Reported as 37.5 + 3.75 kg.
-2026-12-03,Thursday,"Lat pulldown, very-wide grip",,working,2.1,48.75,machine stack,3,0,Reported as 45 + 3.75 kg; combo set 2 of 2; sequence 3/2/3; total reps = 8; adjustment setting unknown.
-2026-12-03,Thursday,"Lat pulldown, wide grip",,working,2.2,48.75,machine stack,2,0,Combo set 2 of 2.
-2026-12-03,Thursday,"Lat pulldown, close grip",,working,2.3,48.75,machine stack,3,0,Combo set 2 of 2; total reps = 8.
+2026-12-03,Thursday,Lat pulldown,,working,2,48.75,machine stack,8,0,combo very-wide/wide/close = 3/2/3; total 8; merged from 3 grip rows on 2026-12-11; Reported as 45 + 3.75 kg
 2026-12-03,Thursday,Seated knee raises,,working,2,bodyweight,bodyweight,50,0,
 2026-12-03,Thursday,Triceps,5,working,2,37.5,machine stack,7,0,
 2026-12-03,Thursday,Seated cable row,,working,2,52.5,machine stack,5,0,Adjustment setting unknown.
@@ -279,16 +257,11 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-05,Saturday,Shoulder press,5,working,3,30,machine stack,6,,
 2026-12-05,Saturday,Incline chest press,4,working,1,30,machine stack,8,,
 2026-12-05,Saturday,Incline chest press,4,working,2,33.75,machine stack,6,,Reported as 30 + 3.75 kg.
-2026-12-05,Saturday,"Lat pulldown, very-wide grip",,working,1.1,45,machine stack,,,Grip-specific reps not reported; combined set total = 11.
-2026-12-05,Saturday,"Lat pulldown, wide grip",,working,1.2,45,machine stack,,,Grip-specific reps not reported; combined set total = 11.
-2026-12-05,Saturday,"Lat pulldown, close grip",,working,1.3,45,machine stack,,,Grip-specific reps not reported; combined set total = 11.
-2026-12-05,Saturday,"Lat pulldown, very-wide grip",,working,2.1,45,machine stack,,,Grip-specific reps not reported; combined set total = 10.
-2026-12-05,Saturday,"Lat pulldown, wide grip",,working,2.2,45,machine stack,,,Grip-specific reps not reported; combined set total = 10.
-2026-12-05,Saturday,"Lat pulldown, close grip",,working,2.3,45,machine stack,,,Grip-specific reps not reported; combined set total = 10.
+2026-12-05,Saturday,Lat pulldown,,working,1,45,machine stack,11,,combo; grip split not reported; total 11; merged from 3 grip rows on 2026-12-11
+2026-12-05,Saturday,Lat pulldown,,working,2,45,machine stack,10,,combo; grip split not reported; total 10; merged from 3 grip rows on 2026-12-11
 2026-12-06,Sunday,Flat chest press,3,working,1,45,machine stack,10,,
 2026-12-06,Sunday,Flat chest press,3,working,2,45,machine stack,9,,
-2026-12-06,Sunday,"Lat pulldown, very-wide grip",,working,1,45,machine stack,9,,Machine setting unknown.
-2026-12-06,Sunday,"Lat pulldown, wide grip",,working,2,45,machine stack,8,,Machine setting unknown; close-grip set not reported.
+2026-12-06,Sunday,Lat pulldown,,working,1,45,machine stack,17,,combo very-wide/wide = 9/8; total 17; close grip not reported; merged from 2 grip rows on 2026-12-11
 2026-12-06,Sunday,Seated cable row,,working,1,52.5,machine stack,9,,Machine setting unknown.
 2026-12-06,Sunday,Seated cable row,,working,2,52.5,machine stack,7,,Machine setting unknown.
 2026-12-06,Sunday,Biceps curl,5,working,1,41.25,machine stack,6,,Reported as 37.5 + 3.75 kg.
@@ -324,9 +297,7 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-09,Wednesday,Rear-delt fly,,working,2,33.75,machine stack,10,,Pec-fly machine reversed; setting not reported.
 2026-12-09,Wednesday,Back extension,1,working,2,45,machine stack,10,,
 2026-12-10,Thursday,Flat chest press,3,working,1,45,machine stack,6,,
-2026-12-10,Thursday,"Lat pulldown, very-wide grip",,working,1.1,52.5,machine stack,3,,Combo working set 1 of 2; continuous sequence very-wide/wide/close = 3/2/1; total reps = 6; adjustment setting unknown.
-2026-12-10,Thursday,"Lat pulldown, wide grip",,working,1.2,52.5,machine stack,2,,Combo working set 1 of 2.
-2026-12-10,Thursday,"Lat pulldown, close grip",,working,1.3,52.5,machine stack,1,,Combo working set 1 of 2; total reps = 6.
+2026-12-10,Thursday,Lat pulldown,,working,1,52.5,machine stack,6,,combo very-wide/wide/close = 3/2/1; total 6; merged from 3 grip rows on 2026-12-11
 2026-12-10,Thursday,Seated cable row,,working,1,60,machine stack,5,,Machine setting unknown.
 2026-12-10,Thursday,Biceps curl,5,working,1,45,machine stack,5,,
 2026-12-10,Thursday,Triceps,5,working,1,37.5,machine stack,8,,

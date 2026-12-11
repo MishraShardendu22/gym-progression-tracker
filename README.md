@@ -5,7 +5,7 @@ The source of truth for the user's training: the program, every logged set, curr
 | File | What it holds |
 |---|---|
 | [`instruction.md`](instruction.md) | Standing training rules: failure method, set counts, load rule, PR rule, logging rules |
-| [`PROGRAM.md`](PROGRAM.md) | The 7-day split, daily block, neck and forearm rotation, equipment, and the evidence behind them |
+| [`PROGRAM.md`](PROGRAM.md) | The 6-day push/pull/legs split with Wednesday rest, daily block, neck work, equipment, and the evidence behind them |
 | [`agent.md`](agent.md) | Workflow for any AI agent: read, coach, log, validate, commit |
 | [`EXERCISES.md`](EXERCISES.md) | Canonical exercise names, machine settings, load basis |
 | [`current-state.json`](current-state.json) | Latest session and latest performance per exercise |

@@ -1,29 +1,28 @@
 {
   "schema_version": 2,
   "weekly_schedule": {
-    "sunday": "Upper Body A: flat chest press, lat pulldown (2 combo sets, each very-wide → wide → close), seated cable row, biceps curl, triceps",
-    "monday": "Legs + core: wide-stance leg press, calf raise, seated knee raises, daily exercise block including wrist curl",
-    "tuesday": "Pressing + posterior chain: dumbbell RDL, incline chest press, shoulder press, pectoral fly, abdominal crunch, four-direction neck isometrics",
-    "wednesday": "Delts + lower back: cable lateral raise, rear-delt fly, back extension, daily exercise block",
-    "thursday": "Upper Body B: flat chest press, lat pulldown (2 combo sets, each very-wide → wide → close), seated cable row, biceps curl, triceps, calf raise, seated knee raises, daily exercise block",
-    "friday": "Legs + accessories: wide-stance leg press, pectoral fly, rear-delt fly, daily exercise block, four-direction neck isometrics",
-    "saturday": "Strength day: conventional deadlift, incline chest press, shoulder press, lat pulldown (2 combo sets, each very-wide → wide → close), abdominal crunch, daily exercise block",
-    "every_day": "One-pass daily block every day, Wednesday included: one max-clean-rep pull-up set, standing side leg raise, one farmer's-carry round at 22.5 kg each hand, and wrist curl at 7.5 kg (reps not yet reported). No rest days."
+    "sunday": "Push A: flat chest press, shoulder press, pectoral fly, triceps, cable lateral raise, seated knee raises, daily block",
+    "monday": "Pull A: pull-ups first (max reps), lat pulldown (2 combo sets, each one set of very-wide → wide → close), seated cable row, rear-delt fly, biceps curl, daily block",
+    "tuesday": "Legs A: conventional deadlift, wide-stance leg press, calf raise, back extension, abdominal crunch, daily block, neck isometrics",
+    "wednesday": "Rest day: no gym, no daily block, no neck work",
+    "thursday": "Push B: incline chest press, shoulder press, pectoral fly, triceps, cable lateral raise, seated knee raises, daily block",
+    "friday": "Pull B: pull-ups first (max reps), seated cable row, lat pulldown (2 combo sets), rear-delt fly, biceps curl, daily block, neck isometrics",
+    "saturday": "Legs B: dumbbell RDL, wide-stance leg press, calf raise, abdominal crunch, daily block",
+    "every_day": "Daily block on every training day (not Wednesday), one pass: max-rep pull-ups, standing side leg raise 30 per side, farmer's carry one round at 22.5 kg each hand, wrist curl one set."
   },
   "fixed_exercises": {
     "default_working_sets": 2,
     "wide_stance_leg_press": {
       "working_sets": 2,
       "days": [
-        "Monday",
-        "Friday"
+        "Tuesday",
+        "Saturday"
       ]
     },
     "lat_pulldown": {
       "days": [
-        "Sunday",
-        "Thursday",
-        "Saturday"
+        "Monday",
+        "Friday"
       ],
       "working_sets": 2,
       "grip_sequence_per_set": [
@@ -31,23 +30,24 @@
         "wide",
         "close"
       ],
-      "note": "Exactly 2 working sets. Each is one continuous very-wide → wide → close sequence; the three grips are not separate working sets.",
-      "status": "2026-12-10: 52.5 kg, one reported combo sequence: very-wide 3, wide 2, close 1 (6 combined). Only one of the two prescribed combo sets was reported."
+      "note": "2 working sets. Each set is ONE continuous combo: very-wide → wide → close with no rest. Log one row per combo set with combined reps; never grip rows.",
+      "status": "2026-12-10: 52.5 kg × 6 combined (3/2/1), one combo set reported."
     },
     "pull_ups": {
-      "days": "every day",
+      "days": "every day except Wednesday",
       "working_sets": 1,
-      "effort": "maximum clean bodyweight reps"
+      "effort": "maximum clean bodyweight reps",
+      "note": "First exercise on Monday and Friday (pull days)."
     },
     "standing_side_leg_raise": {
-      "days": "every day",
+      "days": "every day except Wednesday",
       "working_sets": 1,
-      "load_kg_per_leg": 15,
       "reps_per_side": 30,
-      "effort": "fixed 30 reps, not to failure"
+      "effort": "fixed 30 reps, not to failure",
+      "load": "current load; latest 17.5 kg per leg"
     },
     "farmers_carry": {
-      "days": "every day",
+      "days": "every day except Wednesday",
       "working_sets": 1,
       "load_kg_each_hand": 22.5,
       "rounds": 1,
@@ -69,38 +69,47 @@
       "effort": "isometric holds"
     },
     "forearm": {
-      "days": "every day",
+      "days": "every day except Wednesday",
       "working_sets": 1,
       "exercise": "Wrist curl",
-      "load_kg": 7.5,
+      "load_kg": null,
       "load_basis": "unspecified",
       "reps": null,
-      "note": "User requested wrist curls as a daily exercise; one pass every day. Reps and load basis remain unspecified."
+      "note": "One set every training day at the current load; latest 10 kg × 30, load basis unspecified."
     },
     "removed": [
       "Daily loaded neck flexion/extension/lateral flexion",
-      "Wednesday rest day (removed 2026-12-09: user trains every day)"
+      "Training on Wednesday (Wednesday is a rest day again from 2026-12-11)"
     ],
     "cable_lateral_raise": {
       "days": [
-        "Wednesday"
+        "Sunday",
+        "Thursday"
       ],
       "working_sets": 2
     },
     "back_extension": {
       "days": [
-        "Wednesday"
+        "Tuesday"
       ],
       "working_sets": 2,
       "machine_setting": 1
     },
     "rear_delt_fly": {
       "days": [
-        "Wednesday",
+        "Monday",
         "Friday"
       ],
       "working_sets": 2,
       "equipment": "Pec fly machine, reversed"
+    },
+    "pectoral_fly": {
+      "days": [
+        "Sunday",
+        "Thursday"
+      ],
+      "working_sets": 2,
+      "machine_setting": 5
     }
   },
   "known_records": {
@@ -143,27 +152,13 @@
       "latest_sets": [
         {
           "load_kg": 52.5,
-          "reps": 3,
-          "grip": "very-wide",
-          "combo_set": 1,
-          "date": "2026-12-10"
-        },
-        {
-          "load_kg": 52.5,
-          "reps": 2,
-          "grip": "wide",
-          "combo_set": 1,
-          "date": "2026-12-10"
-        },
-        {
-          "load_kg": 52.5,
-          "reps": 1,
-          "grip": "close",
+          "reps": 6,
+          "grip_split": "3/2/1",
           "combo_set": 1,
           "date": "2026-12-10"
         }
       ],
-      "status": "2026-12-10: one reported combo set at 52.5 kg, very-wide 3 + wide 2 + close 1 = 6 total. Second combo set not reported. Machine setting unknown."
+      "status": "2026-12-10: one combo set at 52.5 kg, 6 combined reps (very-wide 3 / wide 2 / close 1). Second combo set not reported. Below 10: drop back toward 45 kg next time."
     },
     "seated_row": {
       "machine_setting": null,
@@ -422,13 +417,13 @@
     "2026-12-10: user-reported Upper Body B session. Lat pulldown was one reported 52.5 kg combo sequence (3/2/1, total 6); only one of the two prescribed combo sets was reported. Do not infer a second set. Pull-ups were not reported."
   ],
   "daily_coaching_protocol": [
-    "Follow agent.md. There are no rest days: every day, Wednesday included, is a training day with the one-pass daily block. Follow PROGRAM.md for the exact split."
+    "Follow agent.md. Wednesday is a complete rest day. The daily block is one pass on every other day. Lat pulldown is one row per combo set. Follow PROGRAM.md for the exact split."
   ],
   "latest_session_reference": "sessions/2026-12-10.md",
   "week_start_day": "Sunday",
   "active_phase": {
-    "name": "Seven-day split, no rest days",
-    "start_date": "2026-12-09",
+    "name": "Push/Pull/Legs x2, Wednesday rest",
+    "start_date": "2026-12-12",
     "end_date": null,
     "defined_in": "PROGRAM.md"
   },
@@ -516,8 +511,8 @@
     "failure_definition": "Next clean concentric rep impossible. Deadlift, RDL and neck stop at technical failure.",
     "next_session_load_rule": "Above 10 at failure: smallest practical increase. Below 10: hold or reduce. Exactly 10: hold unless trend supports increase.",
     "warm_up": "None; the user arrives warm.",
-    "exercise_order": "Main lifts, accessories, one-pass daily block; neck isometrics Tuesday and Friday only.",
-    "lat_pulldown": "Exactly 2 combo working sets per session. Each sequence is very-wide → wide → close; record individual grip reps and combined total. Do not count grips as separate working sets."
+    "exercise_order": "Main lifts, accessories, one-pass daily block (pull-ups first on Mon and Fri); neck isometrics Tuesday and Friday only.",
+    "lat_pulldown": "2 combo working sets. Each set is one continuous very-wide → wide → close sequence. Log one row per combo set: reps = combined total, grip split in notes."
   },
   "canonical_documents": {
     "rules": "instruction.md",
@@ -528,37 +523,7 @@
   "scheduled_start_time": {
     "time": "06:00",
     "timezone": "Asia/Kolkata",
-    "note": "Daily workout message at 6:00 AM, every day."
+    "note": "Daily workout message, every day; on Wednesday it says rest day and previews Thursday."
   },
-  "program_version": "2026-12-09",
-  "daily_rotation": {
-    "sunday": {
-      "neck": "Neck flexion",
-      "forearm": "Wrist curl"
-    },
-    "monday": {
-      "neck": "Neck extension",
-      "forearm": "Reverse wrist curl"
-    },
-    "tuesday": {
-      "neck": "Neck lateral flexion",
-      "forearm": "Farmer's carry (counts as forearm work)"
-    },
-    "wednesday": {
-      "neck": "Neck flexion",
-      "forearm": "Wrist curl"
-    },
-    "thursday": {
-      "neck": "Neck extension",
-      "forearm": "Reverse wrist curl"
-    },
-    "friday": {
-      "neck": "Neck lateral flexion",
-      "forearm": "Farmer's carry (counts as forearm work)"
-    },
-    "saturday": {
-      "neck": "Neck extension",
-      "forearm": "Reverse wrist curl"
-    }
-  }
+  "program_version": "2026-12-11"
 }
