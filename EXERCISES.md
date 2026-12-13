@@ -21,7 +21,8 @@ Canonical exercise names to use in `workout-log.csv`. Rows before 2026-12-08 lab
 | Calf raise | – | Leg press / calf machine | 5 | machine stack | Tue, Sat |
 | Wide-stance leg press | – | Leg press / calf machine | 5 | machine stack | Tue, Sat (2 sets) |
 | Deadlift | – | not recorded | – | total | Tue |
-| Dumbbell Romanian deadlift | Romanian deadlift | Dumbbells | – | per dumbbell | Sat |
+| Dumbbell Romanian deadlift | – | Dumbbells | – | per dumbbell | Sat |
+| Romanian deadlift (barbell) | – | Barbell | – | total | User-reported variant |
 | Back extension | – | Back extension machine | 1 | machine stack | Tue |
 | Abdominal crunch | Abdominal machine | Abdominal machine | 7 | machine stack | Tue, Sat |
 | Seated knee raises | – | Bodyweight | – | bodyweight | Sun, Thu |

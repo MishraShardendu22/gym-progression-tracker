@@ -209,11 +209,11 @@
       "latest_sets": [
         {
           "load_kg": 52.5,
-          "reps": 9,
-          "date": "2026-12-08"
+          "reps": 11,
+          "date": "2026-12-12"
         }
       ],
-      "status": "2026-12-08: 52.5 kg x 9."
+      "status": "2026-12-12: 52.5 kg x 11, one reported set."
     },
     "back_extension": {
       "machine_setting": 1,
@@ -275,32 +275,32 @@
         1
       ],
       "unit": "carry/round",
-      "date": "2026-12-10",
+      "date": "2026-12-12",
       "distance": "not reported",
       "duration": "not reported",
-      "status": "2026-12-10: 22.5 kg each hand for one round."
+      "status": "2026-12-12: 22.5 kg each hand for one round."
     },
     "wide_stance_leg_press": {
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 75,
-          "reps": 11,
-          "date": "2026-12-07"
+          "load_kg": 78.75,
+          "reps": 10,
+          "date": "2026-12-12"
         }
       ],
-      "status": "2026-12-07: 75 kg x 11, one set. Volume reduced due to right posterior upper-leg/under-hip discomfort; existing PR remains 75 kg x 23."
+      "status": "2026-12-12: 78.75 kg x 10, one reported set."
     },
     "pull_ups": {
       "load": "bodyweight",
-      "reps": 7,
-      "date": "2026-12-06",
+      "reps": 3,
+      "date": "2026-12-12",
       "frequency": "One max-clean-rep set on training days",
-      "status": "Bodyweight benchmark remains 7 clean reps on 2026-12-06. Latest weighted set: +10 kg x 4 on 2026-12-09.",
+      "status": "2026-12-12: 3 standard bodyweight pull-ups; separate weighted performance +10 kg x 4 and one one-arm pull-up per arm.",
       "latest_weighted_set": {
         "added_load_kg": 10,
         "reps": 4,
-        "date": "2026-12-09"
+        "date": "2026-12-12"
       }
     },
     "deadlift": {
@@ -359,11 +359,11 @@
         {
           "load_kg": 10,
           "reps": 30,
-          "date": "2026-12-10",
+          "date": "2026-12-12",
           "load_basis": "unspecified"
         }
       ],
-      "status": "2026-12-10: 10 kg x 30, one set; load basis unspecified."
+      "status": "2026-12-12: 10 kg x 30, one set; load basis unspecified."
     },
     "rear_delt_fly": {
       "machine_setting": null,
@@ -380,6 +380,31 @@
         }
       ],
       "status": "2026-12-09: 30 kg x 12, then 33.75 kg x 10. New qualifying load PR at 33.75 kg x 10; machine setting not reported."
+    },
+    "one_arm_pull_ups": {
+      "load": "bodyweight",
+      "reps_per_arm": 1,
+      "date": "2026-12-12",
+      "status": "2026-12-12: one one-arm pull-up per arm."
+    },
+    "barbell_romanian_deadlift": {
+      "total_load_kg": 40,
+      "latest_sets": [
+        {
+          "load_kg": 40,
+          "reps": 13,
+          "date": "2026-12-12"
+        }
+      ],
+      "status": "2026-12-12: barbell Romanian deadlift, 40 kg total x 13."
+    },
+    "bodyweight_knee_raises": {
+      "load": "bodyweight",
+      "latest_sets": [
+        100
+      ],
+      "date": "2026-12-12",
+      "status": "2026-12-12: bodyweight knee raises x 100; exact setup not specified."
     }
   },
   "data_quality_notes": [
@@ -414,12 +439,13 @@
     "2026-12-05: lat pulldown reported as 45 kg x 11 and x 10 combined reps. Individual very-wide/wide/close grip repetitions were not supplied; CSV preserves each grip row with reps blank and the reported combo total in notes.",
     "2026-12-07: Monday session volume was limited to one set per reported exercise due to right posterior upper-leg/under-hip discomfort. User suspected a cramp; no diagnosis inferred. Wrist curl added to the daily training-day block at 7.5 kg; reps and load basis not yet reported.",
     "2026-12-09 Wednesday session: user reported working sets for cable lateral raise, rear-delt fly, back extension and the one-pass daily block. Wrist curl load basis remains unspecified; weighted pull-ups are recorded as +10 kg added load.",
-    "2026-12-10: user-reported Upper Body B session. Lat pulldown was one reported 52.5 kg combo sequence (3/2/1, total 6); only one of the two prescribed combo sets was reported. Do not infer a second set. Pull-ups were not reported."
+    "2026-12-10: user-reported Upper Body B session. Lat pulldown was one reported 52.5 kg combo sequence (3/2/1, total 6); only one of the two prescribed combo sets was reported. Do not infer a second set. Pull-ups were not reported.",
+    "2026-12-12: Saturday Legs B. User reported one set each for barbell Romanian deadlift (40 kg total x 13), wide-stance leg press (78.75 kg x 10), abdominal crunch (52.5 kg x 11), wrist curl (10 kg x 30), bodyweight knee raises (100), and Farmer's carry (22.5 kg each hand, one round). Pull-up report: 3 standard bodyweight reps, +10 kg x 4, and one one-arm pull-up per arm. Calf raise and standing side leg raise were not reported; no completion inferred."
   ],
   "daily_coaching_protocol": [
     "Follow agent.md. Wednesday is a complete rest day. The daily block is one pass on every other day. Lat pulldown is one row per combo set. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-10.md",
+  "latest_session_reference": "sessions/2026-12-12.md",
   "week_start_day": "Sunday",
   "active_phase": {
     "name": "Push/Pull/Legs x2, Wednesday rest",
