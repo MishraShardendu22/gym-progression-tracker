@@ -5,7 +5,11 @@
     "start_date": "2026-11-22",
     "sets_per_exercise": 2,
     "pr_min_reps": 10,
-    "pr_rule": "Load PRs need at least 10 clean reps to failure."
+    "pr_rule": "Load PRs need at least 10 clean reps to failure.",
+    "weight_source": {
+      "repo": "MishraShardendu22/food-progression-nutrition-calculator",
+      "path": "body-weight.csv"
+    }
   },
   "days": {
     "sunday": {
