@@ -117,12 +117,12 @@
       "machine_setting": 3,
       "latest_sets": [
         {
-          "load_kg": 45,
-          "reps": 6,
-          "date": "2026-12-10"
+          "load_kg": 41.25,
+          "reps": 10,
+          "date": "2026-12-13"
         }
       ],
-      "status": "2026-12-10: 45 kg x 6, one reported set."
+      "status": "2026-12-13: 41.25 kg x 10, one reported set."
     },
     "incline_press": {
       "machine_setting": 4,
@@ -140,11 +140,11 @@
       "latest_sets": [
         {
           "load_kg": 30,
-          "reps": 6,
-          "date": "2026-12-08"
+          "reps": 8,
+          "date": "2026-12-13"
         }
       ],
-      "status": "2026-12-08: 30 kg x 6."
+      "status": "2026-12-13: 30 kg x 8, one reported set."
     },
     "lat_pulldown": {
       "machine_setting": null,
@@ -175,12 +175,12 @@
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 45,
-          "reps": 9,
-          "date": "2026-12-08"
+          "load_kg": 48.75,
+          "reps": 6,
+          "date": "2026-12-13"
         }
       ],
-      "status": "2026-12-08: 45 kg x 9, one set."
+      "status": "2026-12-13: 48.75 kg x 6, one reported set."
     },
     "biceps_curl": {
       "machine_setting": 5,
@@ -197,12 +197,12 @@
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 37.5,
+          "load_kg": 41.25,
           "reps": 8,
-          "date": "2026-12-10"
+          "date": "2026-12-13"
         }
       ],
-      "status": "2026-12-10: 37.5 kg x 8, one reported set."
+      "status": "2026-12-13: 41.25 kg x 8, one reported set."
     },
     "abdominal_machine": {
       "machine_setting": 7,
@@ -245,11 +245,11 @@
     "cable_lateral_raise": {
       "load_kg_per_hand": 5,
       "reps": [
-        10
+        15
       ],
-      "date": "2026-12-09",
+      "date": "2026-12-13",
       "equipment": "Cable machine",
-      "status": "2026-12-09: 5 kg per hand x 10, one set. Matches the existing 10-rep benchmark."
+      "status": "2026-12-13: 5 kg per hand x 15, one reported set."
     },
     "dumbbell_romanian_deadlift": {
       "load_kg_per_dumbbell": 17.5,
@@ -275,10 +275,10 @@
         1
       ],
       "unit": "carry/round",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "distance": "not reported",
       "duration": "not reported",
-      "status": "2026-12-12: 22.5 kg each hand for one round."
+      "status": "2026-12-13: 22.5 kg each hand for one round."
     },
     "wide_stance_leg_press": {
       "machine_setting": 5,
@@ -330,9 +330,9 @@
     },
     "weighted_pull_ups": {
       "added_load_kg": 10,
-      "reps": 4,
-      "date": "2026-12-09",
-      "status": "2026-12-09: +10 kg x 4, one reported set. Bodyweight pull-up benchmark remains separate."
+      "reps": 2,
+      "date": "2026-12-13",
+      "status": "2026-12-13: +10 kg x 2, one reported set. User reported tiredness after an intense hand workout."
     },
     "standing_side_leg_raise": {
       "load_kg_per_leg": 17.5,
@@ -340,8 +340,8 @@
         30
       ],
       "reps_basis": "per side",
-      "date": "2026-12-10",
-      "status": "2026-12-10: 17.5 kg per leg x 30 reps per side, one set."
+      "date": "2026-12-13",
+      "status": "2026-12-13: 17.5 kg per leg x 30 reps per side, one set."
     },
     "neck_isometrics": {
       "directions": [
@@ -359,11 +359,11 @@
         {
           "load_kg": 10,
           "reps": 30,
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "load_basis": "unspecified"
         }
       ],
-      "status": "2026-12-12: 10 kg x 30, one set; load basis unspecified."
+      "status": "2026-12-13: 10 kg x 30, one set; load basis unspecified."
     },
     "rear_delt_fly": {
       "machine_setting": null,
@@ -383,9 +383,9 @@
     },
     "one_arm_pull_ups": {
       "load": "bodyweight",
-      "reps_per_arm": 1,
-      "date": "2026-12-12",
-      "status": "2026-12-12: one one-arm pull-up per arm."
+      "reps_per_arm": 2,
+      "date": "2026-12-13",
+      "status": "2026-12-13: two one-arm pull-ups per arm."
     },
     "barbell_romanian_deadlift": {
       "total_load_kg": 40,
@@ -445,7 +445,7 @@
   "daily_coaching_protocol": [
     "Follow agent.md. Wednesday is a complete rest day. The daily block is one pass on every other day. Lat pulldown is one row per combo set. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-12.md",
+  "latest_session_reference": "sessions/2026-12-13.md",
   "week_start_day": "Sunday",
   "active_phase": {
     "name": "Push/Pull/Legs x2, Wednesday rest",
