@@ -5,4 +5,4 @@ Keep the food plan: 1 L milk (shake + oats), whey, 32 g peanut butter, creatine.
 
 Tomorrow: **Push B** (see plans/thursday.md).
 
-<sub>Built from workout-log.csv (last logged session 2026-12-10) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-12) by scripts/build_plans.py. Do not edit by hand.</sub>
