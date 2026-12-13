@@ -315,3 +315,13 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-12,Saturday,Pull-ups,,working,2,10,added weight,4,,10 kg added load.
 2026-12-12,Saturday,One-arm pull-up,,working,1,bodyweight,per arm,1,,One rep per arm.
 2026-12-12,Saturday,Farmer's carry,,working,1,22.5,per hand,1,,One round; distance and duration not reported.
+2026-12-13,Sunday,Wrist curl,,working,1,10,unspecified,30,,Load basis unspecified.
+2026-12-13,Sunday,Standing side leg raise,,working,1,17.5,per leg,30,,30 reps per side.
+2026-12-13,Sunday,One-arm pull-up,,working,1,bodyweight,per arm,2,,Two reps per arm.
+2026-12-13,Sunday,Cable lateral raise,,working,1,5,per hand,15,,
+2026-12-13,Sunday,Farmer's carry,,working,1,22.5,per hand,1,,One round; distance and duration not reported.
+2026-12-13,Sunday,Flat chest press,3,working,1,41.25,machine stack,10,,Reported as 37.5 + 3.75 kg.
+2026-12-13,Sunday,Pectoral fly,5,working,1,48.75,machine stack,6,,Reported as 45 + 3.75 kg.
+2026-12-13,Sunday,Shoulder press,5,working,1,30,machine stack,8,,
+2026-12-13,Sunday,Triceps,5,working,1,41.25,machine stack,8,,Reported as 37.5 + 3.75 kg.
+2026-12-13,Sunday,Weighted pull-ups,,working,1,10,added weight,2,,Bodyweight plus 10 kg; user reported fatigue after intense hand workout.
