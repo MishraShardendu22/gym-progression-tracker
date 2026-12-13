@@ -14,10 +14,10 @@ Every set: heaviest load you can do for 10+ clean reps, then keep going to failu
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
 | Pull-ups | – | BW × 3, 12 Dec | **max clean reps** (best 7) | 1 |
-| Standing side leg raise | – | 17.5 kg × 30, 10 Dec | **17.5 kg per leg × 30 per side** | 1 |
-| Farmer's carry | – | 22.5 kg × 1, 12 Dec | **22.5 kg each hand, 1 round** | 1 |
-| Wrist curl | – | 10 kg × 30, 12 Dec | **10 kg, 1 set** | 1 |
+| Standing side leg raise | – | 17.5 kg × 30, 13 Dec | **17.5 kg per leg × 30 per side** | 1 |
+| Farmer's carry | – | 22.5 kg × 1, 13 Dec | **22.5 kg each hand, 1 round** | 1 |
+| Wrist curl | – | 10 kg × 30, 13 Dec | **10 kg, 1 set** | 1 |
 
 When done, send ChatGPT every set as `exercise: load × reps`.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-12) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-13) by scripts/build_plans.py. Do not edit by hand.</sub>
