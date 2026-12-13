@@ -360,3 +360,14 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - **Daily block:** unchanged, but no longer on Wednesday. Side leg raise and wrist curl use the current load (latest 17.5 kg per leg and 10 kg × 30) instead of fixed 15 kg and 7.5 kg.
 - **Rest day taken Friday 2026-12-11:** nothing to log.
 - **Bodyweight (user-reported):** 49.7 kg on Monday 2026-12-07, 50.0 kg on Friday 2026-12-11.
+
+## Confirmed update: 2026-12-13 Sunday
+- Flat chest press setting 3: 41.25 kg x 10 (37.5 + 3.75), one reported set. Existing 45 kg x 10 load PR retained.
+- Pectoral fly setting 5: 48.75 kg x 6 (45 + 3.75), one reported set; below the 10-rep qualifying threshold.
+- Shoulder press setting 5: 30 kg x 8, one reported set; below the 10-rep qualifying threshold.
+- Triceps setting 5: 41.25 kg x 8 (37.5 + 3.75), one reported set; below the 10-rep qualifying threshold.
+- Cable lateral raise: 5 kg per hand x 15, one reported set.
+- Daily block: wrist curl 10 kg x 30 (load basis unspecified); standing side leg raise 17.5 kg per leg x 30 per side; Farmer's carry 22.5 kg each hand for one round.
+- Pull-up variations: two one-arm pull-ups per arm and weighted pull-ups +10 kg x 2. The user reported being tired after an intense hand workout.
+- Only reported sets are logged; no second sets or unreported exercises inferred.
+
