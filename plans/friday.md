@@ -4,19 +4,19 @@ Every set: heaviest load you can do for 10+ clean reps, then keep going to failu
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Pull-ups (do first) | – | BW × 3, 12 Dec | **max clean reps** (best 7) | 1 |
-| Seated cable row | – | 60 kg × 5, 10 Dec | **56.25 kg** (−3.75: only 5 reps last time) | 2 |
-| Lat pulldown | – | 52.5 kg × 6 (3/2/1), 10 Dec | **48.75 kg** (−3.75: only 6 reps last time) | 2 combo |
-| Rear-delt fly | – | 30 kg × 12, 33.75 kg × 10, 9 Dec | **33.75 kg** (same: aim for 10+) | 2 |
-| Biceps curl | 5 | 45 kg × 5, 10 Dec | **41.25 kg** (−3.75: only 5 reps last time) | 2 |
+| Pull-ups (do first) | – | BW × 3, 14 Dec | **max clean reps** (best 7) | 1 |
+| Seated cable row | – | 60 kg × 6, 14 Dec | **56.25 kg** (−3.75: only 6 reps last time) | 2 |
+| Lat pulldown | – | 56.25 kg × 6 (2/2/2), 14 Dec | **52.5 kg** (−3.75: only 6 reps last time) | 2 combo |
+| Rear-delt fly | – | 33.75 kg × 5, 14 Dec | **30 kg** (−3.75: only 5 reps last time) | 2 |
+| Biceps curl | 5 | 45 kg × 5, 14 Dec | **41.25 kg** (−3.75: only 5 reps last time) | 2 |
 
 **Daily block** (one pass, not to failure except pull-ups)
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Standing side leg raise | – | 17.5 kg × 30, 13 Dec | **17.5 kg per leg × 30 per side** | 1 |
-| Farmer's carry | – | 22.5 kg × 1, 13 Dec | **22.5 kg each hand, 1 round** | 1 |
-| Wrist curl | – | 10 kg × 30, 13 Dec | **10 kg, 1 set** | 1 |
+| Standing side leg raise | – | 17.5 kg × 30, 14 Dec | **17.5 kg per leg × 30 per side** | 1 |
+| Farmer's carry | – | 25 kg × 1, 14 Dec | **25 kg each hand, 1 round** | 1 |
+| Wrist curl | – | 10 kg × 30, 14 Dec | **10 kg, 1 set** | 1 |
 
 **Neck isometrics:** front, back, left, right. 2 rounds of 10-second holds each. Stop if it hurts.
 
@@ -24,4 +24,4 @@ Every set: heaviest load you can do for 10+ clean reps, then keep going to failu
 
 When done, send ChatGPT every set as `exercise: load × reps`.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-13) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-14) by scripts/build_plans.py. Do not edit by hand.</sub>
