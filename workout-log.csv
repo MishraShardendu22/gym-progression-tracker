@@ -325,3 +325,13 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-13,Sunday,Shoulder press,5,working,1,30,machine stack,8,,
 2026-12-13,Sunday,Triceps,5,working,1,41.25,machine stack,8,,Reported as 37.5 + 3.75 kg.
 2026-12-13,Sunday,Weighted pull-ups,,working,1,10,added weight,2,,Bodyweight plus 10 kg; user reported fatigue after intense hand workout.
+2026-12-14,Monday,Wrist curl,,working,1,10,unspecified,30,,Load basis unspecified.
+2026-12-14,Monday,Farmer's carry,,working,1,25,per hand,1,,One round; distance and duration not reported.
+2026-12-14,Monday,Standing side leg raise,,working,1,17.5,per leg,30,,30 reps per leg.
+2026-12-14,Monday,Seated knee raises,,working,1,bodyweight,bodyweight,100,,
+2026-12-14,Monday,Pull-ups,,working,1,bodyweight,bodyweight,3,,Normal bodyweight pull-ups.
+2026-12-14,Monday,Weighted pull-ups,,working,1,12.5,added weight,3,,12.5 kg added load.
+2026-12-14,Monday,Biceps curl,5,working,1,45,machine stack,5,,
+2026-12-14,Monday,Lat pulldown,,working,1,56.25,machine stack,6,,Combo very-wide/wide/close = 2/2/2; total 6; only one of two prescribed combo sets reported. Reported as 52.5 + 3.75 kg.
+2026-12-14,Monday,Rear-delt fly,,working,1,33.75,machine stack,5,,Pec-fly machine reversed.
+2026-12-14,Monday,Seated cable row,,working,1,60,machine stack,6,,Machine setting unknown.
