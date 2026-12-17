@@ -371,3 +371,14 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Pull-up variations: two one-arm pull-ups per arm and weighted pull-ups +10 kg x 2. The user reported being tired after an intense hand workout.
 - Only reported sets are logged; no second sets or unreported exercises inferred.
 
+## Confirmed update: 2026-12-17 Thursday
+- Seated knee raises: bodyweight × 100, one set; matches the existing 100-rep benchmark.
+- Wrist curl: 12.5 kg × 30, one set; load basis unspecified. Current wrist-curl load updated to 12.5 kg.
+- Standing side leg raise: 20 kg per leg × 30 reps per side, one set; matches the existing 20 kg × 30 benchmark. Current load updated to 20 kg per leg.
+- Pull-ups: 2 very slow bodyweight reps, one set. Existing 7-rep max-clean-rep benchmark retained.
+- Pectoral fly setting 5: 48.75 kg × 9, one set; below the 10-rep load-PR threshold. Hold or reduce next exposure.
+- Incline chest press setting 4: 30 kg × 8, one set; below the 10-rep load-PR threshold. Hold or reduce next exposure.
+- Triceps setting 5: 41.25 kg × 5, one set; below the 10-rep load-PR threshold. Hold or reduce next exposure.
+- Cable lateral raise: 10 reps, one set; load not reported. Do not infer a load or update its load-specific PR.
+- No new qualifying PR was established. Existing PR entries remain unchanged.
+- Farmer's carry was not reported for this session. Latest confirmed carry remains 25 kg each hand for one round on 2026-12-14; current daily-block prescription updated from the stale 22.5 kg to 25 kg each hand.
