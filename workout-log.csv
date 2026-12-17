@@ -343,3 +343,11 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-15,Tuesday,Conventional deadlift,,working,2,70,unspecified,1,,Load basis unspecified.
 2026-12-15,Tuesday,Smith machine squat,,working,1,20,unspecified,2,,Load basis unspecified.
 2026-12-15,Tuesday,Smith machine squat,,working,2,30,unspecified,1,,Load basis unspecified.
+2026-12-17,Thursday,Seated knee raises,,working,1,bodyweight,bodyweight,100,,
+2026-12-17,Thursday,Wrist curl,,working,1,12.5,unspecified,30,,Load basis not reported.
+2026-12-17,Thursday,Standing side leg raise,,working,1,20,per leg,30,,30 reps per side.
+2026-12-17,Thursday,Pull-ups,,working,1,bodyweight,bodyweight,2,,Very slow bodyweight reps.
+2026-12-17,Thursday,Pectoral fly,5,working,1,48.75,machine stack,9,,Reported as 45 + 3.75 kg.
+2026-12-17,Thursday,Incline chest press,4,working,1,30,machine stack,8,,
+2026-12-17,Thursday,Triceps,5,working,1,41.25,machine stack,5,,Reported as 37.5 + 3.75 kg.
+2026-12-17,Thursday,Cable lateral raise,,working,1,,unspecified,10,,Load not reported.
