@@ -34,7 +34,7 @@ The newest explicit user instruction wins.
 ## 4. Daily block (every day except Wednesday)
 - **Pull-ups:** one set of maximum clean bodyweight reps. On Monday and Friday (pull days) it is the first exercise.
 - **Standing side leg raise:** one set, 30 reps per side at the current load.
-- **Farmer's carry:** one round, 22.5 kg in each hand.
+- **Farmer's carry:** one round, 25 kg in each hand.
 - **Wrist curl:** one set at the current load.
 - One pass only. Do not turn the side raises, carry or wrist curls into failure sets.
 
