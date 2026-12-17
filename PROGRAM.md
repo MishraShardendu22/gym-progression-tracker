@@ -82,9 +82,9 @@ No gym, no daily block, no neck work. Walking is fine. Eat and drink the normal 
 | Exercise | Prescription |
 |---|---|
 | Pull-ups | 1 set, maximum clean bodyweight reps (first exercise on Mon and Fri) |
-| Standing side leg raise | 1 set, 30 reps per side at the current load (latest 17.5 kg per leg) |
-| Farmer's carry | 1 round, 22.5 kg each hand |
-| Wrist curl | 1 set at the current load (latest 10 kg × 30) |
+| Standing side leg raise | 1 set, 30 reps per side at the current load (latest 20 kg per leg) |
+| Farmer's carry | 1 round, 25 kg each hand |
+| Wrist curl | 1 set at the current load (latest 12.5 kg × 30) |
 
 One pass only. Side raises, carries and wrist curls are not taken to failure.
 
