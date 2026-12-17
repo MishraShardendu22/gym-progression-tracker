@@ -44,12 +44,12 @@
       "working_sets": 1,
       "reps_per_side": 30,
       "effort": "fixed 30 reps, not to failure",
-      "load": "current load; latest 17.5 kg per leg"
+      "load": "current load; latest 20 kg per leg"
     },
     "farmers_carry": {
       "days": "every day except Wednesday",
       "working_sets": 1,
-      "load_kg_each_hand": 22.5,
+      "load_kg_each_hand": 25,
       "rounds": 1,
       "effort": "one round, not to failure"
     },
@@ -72,10 +72,10 @@
       "days": "every day except Wednesday",
       "working_sets": 1,
       "exercise": "Wrist curl",
-      "load_kg": null,
+      "load_kg": 12.5,
       "load_basis": "unspecified",
-      "reps": null,
-      "note": "One set every training day at the current load; latest 10 kg × 30, load basis unspecified."
+      "reps": 30,
+      "note": "One set every training day at the current load; latest 12.5 kg × 30, load basis unspecified."
     },
     "removed": [
       "Daily loaded neck flexion/extension/lateral flexion",
@@ -128,12 +128,12 @@
       "machine_setting": 4,
       "latest_sets": [
         {
-          "load_kg": 33.75,
-          "reps": 5,
-          "date": "2026-12-08"
+          "load_kg": 30,
+          "reps": 8,
+          "date": "2026-12-17"
         }
       ],
-      "status": "2026-12-08: 33.75 kg x 5."
+      "status": "2026-12-17: 30 kg × 8, one reported set; below the 10-rep load-PR threshold."
     },
     "shoulder_press": {
       "machine_setting": 5,
@@ -176,11 +176,11 @@
       "latest_sets": [
         {
           "load_kg": 48.75,
-          "reps": 6,
-          "date": "2026-12-13"
+          "reps": 9,
+          "date": "2026-12-17"
         }
       ],
-      "status": "2026-12-13: 48.75 kg x 6, one reported set."
+      "status": "2026-12-17: 48.75 kg × 9, one reported set; below the 10-rep load-PR threshold."
     },
     "biceps_curl": {
       "machine_setting": 5,
@@ -198,11 +198,11 @@
       "latest_sets": [
         {
           "load_kg": 41.25,
-          "reps": 8,
-          "date": "2026-12-13"
+          "reps": 5,
+          "date": "2026-12-17"
         }
       ],
-      "status": "2026-12-13: 41.25 kg x 8, one reported set."
+      "status": "2026-12-17: 41.25 kg × 5, one reported set; below the 10-rep load-PR threshold."
     },
     "abdominal_machine": {
       "machine_setting": 7,
@@ -243,13 +243,13 @@
       "status": "2026-12-10: 52.5 kg x 21, one reported set. Existing rep PR 52.5 kg x 29 retained."
     },
     "cable_lateral_raise": {
-      "load_kg_per_hand": 5,
+      "load_kg_per_hand": null,
       "reps": [
-        15
+        10
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-17",
       "equipment": "Cable machine",
-      "status": "2026-12-13: 5 kg per hand x 15, one reported set."
+      "status": "2026-12-17: 10 reps, one reported set; load not reported."
     },
     "dumbbell_romanian_deadlift": {
       "load_kg_per_dumbbell": 17.5,
@@ -265,9 +265,9 @@
       "latest_sets": [
         100
       ],
-      "date": "2026-12-14",
+      "date": "2026-12-17",
       "previous_benchmark": 100,
-      "status": "2026-12-14: bodyweight x 100, one reported set."
+      "status": "2026-12-17: bodyweight × 100, one reported set; matches the existing 100-rep benchmark."
     },
     "farmers_carry": {
       "load_kg_each_hand": 25,
@@ -293,10 +293,10 @@
     },
     "pull_ups": {
       "load": "bodyweight",
-      "reps": 3,
-      "date": "2026-12-14",
+      "reps": 2,
+      "date": "2026-12-17",
       "frequency": "One max-clean-rep set on training days",
-      "status": "2026-12-14: 3 normal bodyweight pull-ups; separate weighted performance +12.5 kg x 3."
+      "status": "2026-12-17: 2 very slow bodyweight pull-ups; existing 7-rep benchmark retained."
     },
     "deadlift": {
       "latest_sets": [
@@ -327,8 +327,8 @@
         30
       ],
       "reps_basis": "per side",
-      "date": "2026-12-15",
-      "status": "2026-12-15: 20 kg per leg x 30 reps per leg, one set."
+      "date": "2026-12-17",
+      "status": "2026-12-17: 20 kg per leg × 30 reps per leg, one set; matches the existing 20 kg × 30 benchmark."
     },
     "neck_isometrics": {
       "directions": [
@@ -346,11 +346,11 @@
         {
           "load_kg": 12.5,
           "reps": 30,
-          "date": "2026-12-15",
+          "date": "2026-12-17",
           "load_basis": "unspecified"
         }
       ],
-      "status": "2026-12-15: 12.5 kg x 30, one set; load basis unspecified."
+      "status": "2026-12-17: 12.5 kg × 30, one set; load basis unspecified."
     },
     "rear_delt_fly": {
       "machine_setting": null,
@@ -441,12 +441,13 @@
     "2026-12-10: user-reported Upper Body B session. Lat pulldown was one reported 52.5 kg combo sequence (3/2/1, total 6); only one of the two prescribed combo sets was reported. Do not infer a second set. Pull-ups were not reported.",
     "2026-12-12: Saturday Legs B. User reported one set each for barbell Romanian deadlift (40 kg total x 13), wide-stance leg press (78.75 kg x 10), abdominal crunch (52.5 kg x 11), wrist curl (10 kg x 30), bodyweight knee raises (100), and Farmer's carry (22.5 kg each hand, one round). Pull-up report: 3 standard bodyweight reps, +10 kg x 4, and one one-arm pull-up per arm. Calf raise and standing side leg raise were not reported; no completion inferred.",
     "2026-12-14: Monday Pull A. User reported one lat-pulldown combo set at 56.25 kg (2/2/2, total 6); second prescribed combo set not reported. User also reported 45 kg biceps curl x 5, 33.75 kg rear-delt fly x 5, 60 kg seated row x 6, 3 normal bodyweight pull-ups, +12.5 kg weighted pull-ups x 3, seated knee raises x 100, wrist curl 10 kg x 30, standing side leg raise 17.5 kg per leg x 30, and Farmer's carry 25 kg each hand for one round.",
-    "2026-12-15: Tuesday Legs A was a partial session. User reported standing side leg raise 20 kg per leg x 30, wrist curl 12.5 kg x 30, weighted pull-ups +12.5 kg x 4, bodyweight knee raises x 100, conventional deadlift 60 kg x 2 and 70 kg x 1, and Smith machine squat 20 kg x 2 and 30 kg x 1. User was too tired to complete the remaining scheduled exercises. Deadlift and Smith squat load bases were not specified."
+    "2026-12-15: Tuesday Legs A was a partial session. User reported standing side leg raise 20 kg per leg x 30, wrist curl 12.5 kg x 30, weighted pull-ups +12.5 kg x 4, bodyweight knee raises x 100, conventional deadlift 60 kg x 2 and 70 kg x 1, and Smith machine squat 20 kg x 2 and 30 kg x 1. User was too tired to complete the remaining scheduled exercises. Deadlift and Smith squat load bases were not specified.",
+    "2026-12-17: cable lateral raise load was not reported; do not infer it from the previous 5 kg per hand session."
   ],
   "daily_coaching_protocol": [
     "Follow agent.md. Wednesday is a complete rest day. The daily block is one pass on every other day. Lat pulldown is one row per combo set. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-15.md",
+  "latest_session_reference": "sessions/2026-12-17.md",
   "week_start_day": "Sunday",
   "active_phase": {
     "name": "Push/Pull/Legs x2, Wednesday rest",
