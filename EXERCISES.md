@@ -1,39 +1,63 @@
 # Exercise Catalogue
 
-Canonical exercise names to use in `workout-log.csv`. Rows before 2026-12-08 labeled rear-delt fly were confirmed as pectoral fly. From 2026-12-08 on, rear-delt fly is a separate exercise on the same machine.
+Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-21 (week starts Monday, Wednesday rest).
 
 - Latest performance: [`current-state.json`](current-state.json).
 - PRs: [`personal-records.csv`](personal-records.csv).
 - Every set: [`workout-log.csv`](workout-log.csv).
 - The previous version of this file, with per-session notes up to 2026-12-04, is in [`archive/EXERCISES-before-2026-12-06.md`](archive/EXERCISES-before-2026-12-06.md).
 
-| Canonical name | Older names in the log | Equipment | Setting | Load basis | Scheduled |
-|---|---|---|---:|---|---|
-| Flat chest press | Chest press | Combined press machine | 3 | machine stack | Sun |
-| Incline chest press | Incline press | Combined press machine | 4 | machine stack | Thu |
-| Shoulder press | – | Combined press machine | 5 | machine stack | Sun, Thu |
-| Pectoral fly | Rear-delt fly (label on rows before 2026-12-08 only) | Pec fly machine | 5 | machine stack | Sun, Thu |
-| Rear-delt fly | – | Pec fly machine, reversed | not recorded | machine stack | Mon, Fri |
-| Lat pulldown | Grip-named rows (very-wide / wide / close) before 2026-12-11 | Lat pulldown / row machine | not recorded | machine stack | Mon, Fri: 2 combo sets, each one set of very-wide → wide → close |
-| Seated cable row | Seated row | Lat pulldown / row machine | not recorded | machine stack | Mon, Fri |
-| Biceps curl | – | Biceps / triceps machine | 5 | machine stack | Mon, Fri |
-| Triceps | – | Biceps / triceps machine | 5 | machine stack | Sun, Thu |
-| Calf raise | – | Leg press / calf machine | 5 | machine stack | Tue, Sat |
-| Wide-stance leg press | – | Leg press / calf machine | 5 | machine stack | Tue, Sat (2 sets) |
-| Deadlift | – | not recorded | – | total | Tue |
-| Dumbbell Romanian deadlift | – | Dumbbells | – | per dumbbell | Sat |
-| Romanian deadlift (barbell) | – | Barbell | – | total | User-reported variant |
-| Back extension | – | Back extension machine | 1 | machine stack | Tue |
-| Abdominal crunch | Abdominal machine | Abdominal machine | 7 | machine stack | Tue, Sat |
-| Seated knee raises | – | Bodyweight | – | bodyweight | Sun, Thu |
-| Cable lateral raise | Lateral raise | Cable machine | – | per hand | Sun, Thu |
-| Pull-ups | Weighted pull-ups (added weight) | Pull-up station | – | bodyweight / added weight | Every day except Wed, 1 max-clean-rep set |
-| Standing side leg raise | Leg side raise, Leg side exercise | Weight plate | – | per leg | Every day except Wed: 30 per side, once |
-| Farmer's carry | – | Dumbbells | – | per hand | Every day except Wed: one round |
-| Wrist curl | – | Dumbbell | – | unspecified until confirmed | Every day except Wed: one set |
-| Side-lying leg raise (hip abduction) | – | – | – | per leg | **Not done by the user** (confirmed 2026-12-06) |
-| Neck isometric (front/back/left/right) | – | None | – | – | Tue, Fri: 2 × 10-second holds per direction |
+## Scheduled
 
-**Wednesday is a rest day.** Lat pulldown is logged as one row per combo set since 2026-12-11; older grip rows were merged (see progression.md).
+| Canonical name | Other names | Equipment | Load basis | Scheduled |
+|---|---|---|---|---|
+| Incline dumbbell press | Incline DB press | Adjustable bench + dumbbells | per dumbbell | Mon |
+| Cable crossover fly | Cable fly | Dual cable crossover | per hand | Mon |
+| Lat pulldown | Grip-named rows before 2026-12-11; combo sets before 2026-12-21 | Lat pulldown / row machine | machine stack | Mon |
+| Chest-supported low row | Low row | Plate-loaded low row with chest pad | total | Mon |
+| Straight-arm cable pulldown | Straight-arm pulldown | Cable crossover, high pulley | machine stack | Mon, Fri |
+| Shoulder press | – | Combined press machine, setting 5 | machine stack | Tue |
+| Cable lateral raise | Lateral raise | Cable crossover, low pulley | per hand | Tue, Sat |
+| Rear-delt fly | – | Pec fly machine, reversed | machine stack | Tue |
+| Incline dumbbell curl | Incline curl | Adjustable bench + dumbbells | per dumbbell | Tue |
+| Overhead cable triceps extension | Overhead triceps extension | Cable crossover, rope | machine stack | Tue |
+| Smith machine squat | Smith squat | Smith machine | total | Thu |
+| Seated leg curl | Leg curl | Leg extension / leg curl combo | machine stack | Thu, Sun |
+| Leg extension | – | Leg extension / leg curl combo | machine stack | Thu, Sun |
+| Romanian deadlift (barbell) | Barbell RDL, RDL | Barbell | total | Thu |
+| Calf raise | – | Leg press / calf machine, setting 5 | machine stack | Thu, Sun |
+| Plate-loaded ab crunch | Ab crunch machine | Plate-loaded abdominal crunch machine | total | Thu |
+| Flat chest press | Chest press | Combined press machine, setting 3 | machine stack | Fri |
+| Pectoral fly | Rear-delt fly (label on rows before 2026-12-08 only) | Pec fly machine, setting 5 | machine stack | Fri |
+| Pull-ups | Weighted pull-ups (added weight) | Pull-up bar on the cable crossover | bodyweight / added weight | Fri |
+| Seated cable row | Seated row | Lat pulldown / row machine | machine stack | Fri |
+| Cable face pull | Face pull | Cable crossover, rope | machine stack | Sat |
+| Bayesian cable curl | Bayesian curl | Cable crossover, low pulley | per hand | Sat |
+| EZ-bar skull crusher | Skull crusher | EZ-curl bar + flat bench | total | Sat |
+| Hammer curl | – | Dumbbells | per dumbbell | Sat |
+| Angled leg press | Leg press | Plate-loaded angled leg press | total | Sun |
+| Hip adduction | Adductor, hip adductor | Hip adductor / abductor machine | machine stack | Sun |
+| Decline sit-up | – | Decline sit-up bench | bodyweight | Sun |
+| Seated knee raises | – | Bodyweight | bodyweight | Every day except Wed: warm-up, not to failure |
+| Skipping | – | Skipping rope | bodyweight | Every day except Wed: rounds × minutes |
+| Shadowboxing | – | None | bodyweight | Every day except Wed: rounds × minutes |
+| Wrist curl | – | Dumbbell | unspecified until confirmed | Mon, Thu, Sat: 1 set to failure |
+| Reverse wrist curl | – | Dumbbell | unspecified until confirmed | Tue, Fri, Sun: 1 set to failure |
+| Neck isometric (front/back/left/right) | – | None | – | Thu, Sun: 2 × 10-second holds per direction |
 
-**Unavailable at this gym:** hamstring curl machine, leg extension machine.
+## No longer scheduled (kept for history and the site)
+
+| Canonical name | Other names |
+|---|---|
+| Conventional deadlift | Deadlift |
+| Dumbbell Romanian deadlift | Romanian deadlift (before 2026-12-21) |
+| Wide-stance leg press | – |
+| Incline chest press | Incline press |
+| Biceps curl | – |
+| Triceps | – |
+| Abdominal crunch | Abdominal machine |
+| Back extension | – |
+| Standing side leg raise | Leg side raise, Leg side exercise |
+| Farmer's carry | – |
+
+Pectoral fly and rear-delt fly are separate exercises on the same machine. Rows before 2026-12-08 labelled rear-delt fly are pectoral fly.

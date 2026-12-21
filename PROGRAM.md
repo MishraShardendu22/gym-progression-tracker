@@ -1,119 +1,82 @@
 # Training Program
 
-Program version 2026-12-11. Week starts Sunday. Time zone Asia/Kolkata.
+Program version 2026-12-21. **Week starts Monday.** Time zone Asia/Kolkata. Machine copy: [program.json](program.json).
 
-Push / Pull / Legs, twice a week, with **Wednesday as the only rest day**.
+Six training days, **Wednesday is the only rest day**. Every muscle is trained twice a week, and muscles that work together are never trained on back-to-back days in a way that tires the next session.
 
-- **Wednesday is a complete rest day:** no gym, no daily block, no neck work.
-- **Normal exercises:** 2 working sets, each to failure with clean technique. Deadlift and RDL stop at technical failure.
-- **Lat pulldown:** 2 working sets. Each set is **one continuous combo**: about a third of the reps with a very-wide grip, then wide, then close, without resting. It is ONE set, not three. Log it as one row (see agent.md).
-- **Wide-stance leg press:** 2 working sets.
-- **Daily block:** one pass on every training day (all days except Wednesday).
-- **Neck isometrics:** Tuesday and Friday only.
-- No warm-up sets. Never move a missed workout to another day.
+## Method (every exercise)
+- **1 working set per exercise.** A 2nd set is optional if the first went badly.
+- **Load:** the heaviest load that allows 10+ clean reps.
+- **Lowering:** each rep goes down in 2–3 s, with a short pause in the stretch.
+- **Failure and partials:** go to failure, then keep doing half reps in the stretched half of the movement until you can't move the weight. This is called lengthened partials. Training at long muscle lengths grows muscle at least as well as full range alone (Wolf 2023 meta-analysis; Pedrosa 2022 leg extension; Kassiano 2023 calves).
+- **Exceptions:** Smith machine squat and barbell RDL stop at technical failure, with no partials.
+- **Warm-up:** seated knee raises only, enough to feel warm. No warm-up sets.
+- Never move a missed workout to another day.
 
 ## Weekly split
 
-| Day | Session | Working sets (excluding the daily block) |
+| Day | Session | Exercises (1 set each) |
+|---|---|---|
+| **Mon** | Chest + Back A | Incline dumbbell press · Cable crossover fly · Lat pulldown · Chest-supported low row · Straight-arm cable pulldown |
+| **Tue** | Shoulders + Arms A | Shoulder press · Cable lateral raise · Rear-delt fly · Incline dumbbell curl · Overhead cable triceps extension |
+| **Wed** | **Rest** | Nothing |
+| **Thu** | Legs A + neck | Smith machine squat · Seated leg curl · Leg extension · Romanian deadlift (barbell) · Calf raise · Plate-loaded ab crunch |
+| **Fri** | Chest + Back B | Flat chest press · Pectoral fly · Pull-ups · Seated cable row · Straight-arm cable pulldown |
+| **Sat** | Shoulders + Arms B | Cable lateral raise · Cable face pull · Bayesian cable curl · EZ-bar skull crusher · Hammer curl |
+| **Sun** | Legs B + neck | Angled leg press · Leg extension · Seated leg curl · Hip adduction · Calf raise · Decline sit-up |
+
+## Every training day (Mon, Tue, Thu–Sun), in this order
+1. **Warm-up:** seated knee raises, 3–5 min, not to failure.
+2. **Lifting** from the table above (25–35 min).
+3. **Skipping:** 1 min rest between rounds.
+   - Week of 21 Dec: 6 × 1 min.
+   - From 28 Dec: 6 × 2 min.
+   - From 4 Jan: 7–8 × 3 min.
+   - On legs days (Thu, Sun), do half.
+4. **Shadowboxing:** 3–4 rounds × 2–3 min, following the Fight your way Fit beginner playlist. Week 1 stance and footwork, week 2 jab and cross, week 3 hooks and uppercuts, week 4 defence.
+5. **Forearms:** 1 set to failure. Wrist curl on Mon, Thu and Sat; reverse wrist curl on Tue, Fri and Sun.
+
+**Neck isometrics** on Thu and Sun: front, back, left and right, 2 rounds of 10-second holds per direction. Stop if it hurts.
+
+## Why these exercises
+Every pick loads the muscle hard in its stretched position, which research links to more growth.
+
+| Muscle | Exercises | Reason |
+|---|---|---|
+| Chest | Incline DB press, cable crossover fly, flat chest press, pec fly | Presses for load; flies with a deep stretch. Incline covers the upper chest. |
+| Back | Lat pulldown, pull-ups, chest-supported low row, seated cable row, straight-arm pulldown | Vertical and horizontal pulls. The chest pad on the low row removes lower-back fatigue, so the set ends when the back fails. The straight-arm pulldown trains the lats at full stretch without biceps limiting it. |
+| Side and rear delts | Cable lateral raise ×2, rear-delt fly, face pull | Cable behind the body keeps tension at the bottom. Front delts already get work from every press. |
+| Biceps | Incline DB curl, Bayesian cable curl, hammer curl | The first two put the arm behind the body, stretching the long head. Hammer curls add brachialis and forearm. |
+| Triceps | Overhead cable extension, EZ-bar skull crusher (behind the head) | Overhead extensions grew the triceps about 40% more than pushdowns (Maeo 2023). |
+| Quads | Smith squat, angled leg press, leg extension ×2 | Deep squats grow quads, glutes and adductors more than half squats (Kubo 2019). Leg extension isolates the quads. |
+| Hamstrings | Seated leg curl ×2, barbell RDL | Seated curls grew hamstrings more than lying curls, 14% vs 9% (Maeo 2021). RDL trains them stretched at the hip. |
+| Glutes, adductors | Squat, leg press, RDL, hip adduction | The adductors are a large part of the thigh and only get trained hard with deep squats or the machine. |
+| Calves | Calf raise, knees straight, ×2 | Straight knees stretch the gastrocnemius. Lengthened partials grew it more than full range (Kassiano 2023). |
+| Abs | Daily knee raises, ab crunch machine, decline sit-up | — |
+
+## Why this order
+- **Arms (Tue, Sat) are always followed by rest or legs,** so biceps and triceps are fresh for chest and back days.
+- **Chest and back come 72+ hours apart** (Mon → Fri), and so do shoulders and arms (Tue → Sat) and legs (Thu → Sun).
+- **The heaviest leg day (Thu, squat and RDL) comes right after Wednesday's rest.**
+- **About weekly volume:** with 1 set, each muscle gets about 4–6 hard sets a week. More weekly sets grow more muscle (Schoenfeld 2017). 1 set gives the most growth per minute, and lengthened partials add stimulus to it. If progress stalls for 3+ weeks, add the optional 2nd set on lagging muscles first.
+
+## Equipment (Bengaluru gym, confirmed 2026-12-20)
+| Equipment | Exercises | Setting |
 |---|---|---:|
-| Sun | Push A | 12 |
-| Mon | Pull A | 8 + pull-ups first |
-| Tue | Legs A (deadlift) | 10 |
-| **Wed** | **Rest** | 0 |
-| Thu | Push B | 12 |
-| Fri | Pull B | 8 + pull-ups first |
-| Sat | Legs B (RDL) | 10 |
-
-### Sunday: Push A
-1. Flat chest press, 2 sets
-2. Shoulder press, 2 sets
-3. Pectoral fly, 2 sets
-4. Triceps, 2 sets
-5. Cable lateral raise, 2 sets
-6. Seated knee raises, 2 sets
-7. Daily block
-
-### Monday: Pull A
-1. Pull-ups: the daily-block set, done first, to failure
-2. Lat pulldown, 2 combo sets (very-wide → wide → close in one set)
-3. Seated cable row, 2 sets
-4. Rear-delt fly (pec-fly machine reversed), 2 sets
-5. Biceps curl, 2 sets
-6. Rest of the daily block
-
-### Tuesday: Legs A
-1. Conventional deadlift, 2 sets
-2. Wide-stance leg press, 2 sets
-3. Calf raise, 2 sets
-4. Back extension, 2 sets
-5. Abdominal crunch, 2 sets
-6. Daily block
-7. Neck isometrics
-
-### Wednesday: Rest
-No gym, no daily block, no neck work. Walking is fine. Eat and drink the normal food plan.
-
-### Thursday: Push B
-1. Incline chest press, 2 sets
-2. Shoulder press, 2 sets
-3. Pectoral fly, 2 sets
-4. Triceps, 2 sets
-5. Cable lateral raise, 2 sets
-6. Seated knee raises, 2 sets
-7. Daily block
-
-### Friday: Pull B
-1. Pull-ups: the daily-block set, done first, to failure
-2. Seated cable row, 2 sets
-3. Lat pulldown, 2 combo sets (very-wide → wide → close in one set)
-4. Rear-delt fly, 2 sets
-5. Biceps curl, 2 sets
-6. Rest of the daily block
-7. Neck isometrics
-
-### Saturday: Legs B
-1. Dumbbell Romanian deadlift, 2 sets
-2. Wide-stance leg press, 2 sets
-3. Calf raise, 2 sets
-4. Abdominal crunch, 2 sets
-5. Daily block
-
-## Daily block (every day except Wednesday)
-| Exercise | Prescription |
-|---|---|
-| Pull-ups | 1 set, maximum clean bodyweight reps (first exercise on Mon and Fri) |
-| Standing side leg raise | 1 set, 30 reps per side at the current load (latest 20 kg per leg) |
-| Farmer's carry | 1 round, 25 kg each hand |
-| Wrist curl | 1 set at the current load (latest 12.5 kg × 30) |
-
-One pass only. Side raises, carries and wrist curls are not taken to failure.
-
-## Neck isometrics
-Tuesday and Friday: front, back, left and right, 2 rounds of 10-second holds per direction. Keep the head neutral; stop if there is pain.
-
-## Why this layout
-- **Each muscle is trained twice a week with 72–96 hours between sessions:** push Sun/Thu, pull Mon/Fri, legs Tue/Sat. Twice-a-week training beats once a week for growth (Schoenfeld 2016), and above that, weekly sets matter more than frequency (Schoenfeld 2019).
-- **Sessions take similar effort.** Push days have more sets but mostly isolation work. Pull days start with max pull-ups. Leg days have fewer sets but the heaviest lifts.
-- **The hardest day comes right before the rest day:** Tuesday's deadlift is followed by Wednesday off.
-- **Muscles trained on back-to-back days don't overlap:** Saturday legs → Sunday push; Monday pull → Tuesday legs; Thursday push → Friday pull.
-- **Lower back is never loaded on consecutive days:** deadlift and back extension on Tuesday, RDL on Saturday.
-- **Abs get 48 hours between sessions:** knee raises Sun/Thu, crunch Tue/Sat.
-- **2 sets taken to real failure** grow muscle about as well as more sets stopped short (Refalo 2023), and need longer recovery (Morán-Navarro 2017). That's why each muscle gets 72+ hours.
-
-## Current gym and equipment (Bengaluru)
-| Equipment | Exercise | Setting |
-|---|---|---:|
-| Combined press machine | Flat chest press / incline press / shoulder press | 3 / 4 / 5 |
-| Leg press / calf machine | Wide-stance leg press, calf raise | 5 |
-| Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
+| Combined press machine | Flat chest press / shoulder press | 3 / 5 |
 | Pec fly machine | Pectoral fly; rear-delt fly (reversed) | 5 / not recorded |
-| Biceps / triceps machine | Biceps curl, triceps | 5 |
-| Abdominal machine | Abdominal crunch | 7 |
-| Cable machine | Cable lateral raise | – |
-| Back extension machine | Back extension | 1 |
-| Dumbbells | RDL, farmer's carry, wrist curl | – |
-| Weight plates | Standing side leg raise | – |
-| Pull-up station | Pull-ups | – |
-| Conventional deadlift setup | Conventional deadlift | not recorded |
+| Adjustable bench + dumbbells (up to ~30 kg) | Incline DB press, incline DB curl, hammer curl | – |
+| Dual cable crossover with pull-up bar | Cable crossover fly, cable lateral raise, overhead triceps extension, Bayesian curl, face pull, straight-arm pulldown, pull-ups | – |
+| Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
+| Plate-loaded low row (chest pad) | Chest-supported low row | – |
+| Smith machine | Smith machine squat | – |
+| Barbells, EZ-curl bars | Barbell RDL, EZ-bar skull crusher | – |
+| Leg extension / leg curl combo | Leg extension, seated leg curl | not recorded |
+| Plate-loaded angled leg press | Angled leg press | – |
+| Leg press / calf machine | Calf raise | 5 |
+| Hip adductor / abductor machine | Hip adduction | – |
+| Plate-loaded abdominal crunch machine | Plate-loaded ab crunch | – |
+| Decline sit-up bench | Decline sit-up | – |
+| Also available, not scheduled | 45° back extension, single cable column, sandbags, Swiss balls | – |
 
-Unavailable: seated or lying hamstring curl machine, and leg extension. Never prescribe them.
+Old exercises no longer scheduled are kept in the log and on the site: conventional deadlift, dumbbell RDL, wide-stance leg press, back extension, abdominal crunch (old machine), biceps curl and triceps (old machine), incline chest press, standing side leg raise and farmer's carry.

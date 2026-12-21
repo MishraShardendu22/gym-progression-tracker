@@ -382,3 +382,14 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Cable lateral raise: 10 reps, one set; load not reported. Do not infer a load or update its load-specific PR.
 - No new qualifying PR was established. Existing PR entries remain unchanged.
 - Farmer's carry was not reported for this session. Latest confirmed carry remains 25 kg each hand for one round on 2026-12-14; current daily-block prescription updated from the stale 22.5 kg to 25 kg each hand.
+
+## Confirmed update: 2026-12-21 Monday (new program)
+- **User request (2026-12-20/21):** week starts Monday, Wednesday rest; skipping, shadowboxing and wrist curls every other day; the gym got new machines; pick the exercises with the most growth stimulus, old ones can go.
+- **Split:** Mon Chest + Back A, Tue Shoulders + Arms A, Wed rest, Thu Legs A, Fri Chest + Back B, Sat Shoulders + Arms B, Sun Legs B. Arms days are followed by legs or rest, so chest and back sessions start with fresh biceps and triceps.
+- **Method:** 1 set per exercise to failure, then lengthened partials (Wolf 2023; Pedrosa 2022; Kassiano 2023). Optional 2nd set. Smith squat and barbell RDL stop at technical failure.
+- **Exercise choices:** overhead cable triceps extension (Maeo 2023), seated leg curl (Maeo 2021), stretch-biased curls, flies and calf raises, chest-supported low row.
+- **Removed from the schedule:** conventional deadlift, dumbbell RDL, wide-stance leg press, incline chest press, old biceps/triceps machine, old abdominal machine, back extension, daily pull-ups, standing side leg raise, farmer's carry, lat pulldown combo sets. Their log rows and PRs stay.
+- **Equipment:** leg extension and hamstring curl are now available (combo machine); the old "never prescribe them" rule is gone.
+- **Daily:** knee-raise warm-up; skipping 6 × 1 min (week of 21 Dec), 6 × 2 min (from 28 Dec), 7–8 × 3 min (from 4 Jan), half on legs days; shadowboxing 3–4 rounds; wrist curl Mon/Thu/Sat, reverse wrist curl Tue/Fri/Sun.
+- **Neck isometrics:** Thu and Sun.
+- **Supplements:** creatine removed from the rest-day food note; the user's parents don't allow it.

@@ -1,27 +1,35 @@
-# Friday: Pull B
+# Friday: Chest + Back B
 
-Every set: heaviest load you can do for 10+ clean reps, then keep going to failure. No warm-up sets.
+**1. Warm-up:** seated knee raises. First thing: 3–5 min of easy reps until you feel warm. Not to failure.
 
-| Exercise | Setting | Last session | Today | Sets |
-|---|---|---|---|---|
-| Pull-ups (do first) | – | BW × 3, 14 Dec | **max clean reps** (best 7) | 1 |
-| Seated cable row | – | 60 kg × 6, 14 Dec | **56.25 kg** (−3.75: only 6 reps last time) | 2 |
-| Lat pulldown | – | 56.25 kg × 6 (2/2/2), 14 Dec | **52.5 kg** (−3.75: only 6 reps last time) | 2 combo |
-| Rear-delt fly | – | 33.75 kg × 5, 14 Dec | **30 kg** (−3.75: only 5 reps last time) | 2 |
-| Biceps curl | 5 | 45 kg × 5, 14 Dec | **41.25 kg** (−3.75: only 5 reps last time) | 2 |
-
-**Daily block** (one pass, not to failure except pull-ups)
+**2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and RDL stop at technical failure, no partials.
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Standing side leg raise | – | 20 kg × 30, 15 Dec | **20 kg per leg × 30 per side** | 1 |
-| Farmer's carry | – | 25 kg × 1, 14 Dec | **25 kg each hand, 1 round** | 1 |
-| Wrist curl | – | 12.5 kg × 30, 15 Dec | **12.5 kg, 1 set** | 1 |
+| Flat chest press | 3 | 41.25 kg × 10, 13 Dec | **41.25 kg** (same: aim for 10+) | 1 |
+| Pectoral fly | 5 | 48.75 kg × 9, 17 Dec | **48.75 kg** (same: aim for 10+) | 1 |
+| Pull-ups | – | BW × 2, 17 Dec | **max clean reps** (best 7) | 1 |
+| Seated cable row | – | 60 kg × 6, 14 Dec | **56.25 kg** (−3.75: only 6 reps last time) | 1 |
+| Straight-arm cable pulldown | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 
-**Neck isometrics:** front, back, left, right. 2 rounds of 10-second holds each. Stop if it hurts.
+**How to do them**
 
-**Lat pulldown:** each set is ONE combo. Very-wide → wide → close, no rest between grips. Report it as `load × total (a/b/c)`.
+- **Flat chest press:** Combined press machine, setting 3.
+- **Pectoral fly:** Pec-fly machine, setting 5. Let the arms open into a full stretch.
+- **Pull-ups:** Max clean bodyweight reps. Above 12 reps, add weight.
+- **Seated cable row:** Let the shoulders reach forward at the start of each rep.
+- **Straight-arm cable pulldown:** Rope or bar on the high pulley, arms almost straight, hips back; start with arms overhead.
 
-When done, send ChatGPT every set as `exercise: load × reps`.
+**3. Skipping.** After lifting, 1 min rest between rounds. Week of 21 Dec: 6 × 1 min. From 28 Dec: 6 × 2 min. From 4 Jan: 7–8 × 3 min. On legs days (Thu, Sun) do half.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-15) by scripts/build_plans.py. Do not edit by hand.</sub>
+**4. Shadowboxing.** After skipping: 3–4 rounds × 2–3 min, 1 min rest. Follow the Fight your way Fit beginner playlist in order: week 1 stance and footwork, week 2 jab and cross, week 3 hooks and uppercuts, week 4 defence.
+
+**5. Reverse wrist curl:** 1 set to failure.
+
+| Exercise | Setting | Last session | Today | Sets |
+|---|---|---|---|---|
+| Reverse wrist curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+
+When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
+
+<sub>Built from workout-log.csv (last logged session 2026-12-17) by scripts/build_plans.py. Do not edit by hand.</sub>

@@ -1,23 +1,35 @@
-# Saturday: Legs B
+# Saturday: Shoulders + Arms B
 
-Every set: heaviest load you can do for 10+ clean reps, then keep going to failure. No warm-up sets.
+**1. Warm-up:** seated knee raises. First thing: 3–5 min of easy reps until you feel warm. Not to failure.
 
-| Exercise | Setting | Last session | Today | Sets |
-|---|---|---|---|---|
-| Dumbbell Romanian deadlift | – | 17.5 kg × 10, 8 Dec | **17.5 kg per dumbbell** (same: aim for 10+) | 2 |
-| Wide-stance leg press | 5 | 78.75 kg × 10, 12 Dec | **78.75 kg** (same: aim for 10+) | 2 |
-| Calf raise | 5 | 52.5 kg × 21, 10 Dec | **56.25 kg** (+3.75: you got 21 reps) | 2 |
-| Abdominal crunch | 7 | 52.5 kg × 11, 12 Dec | **56.25 kg** (+3.75: you got 11 reps) | 2 |
-
-**Daily block** (one pass, not to failure except pull-ups)
+**2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and RDL stop at technical failure, no partials.
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Pull-ups | – | BW × 3, 14 Dec | **max clean reps** (best 7) | 1 |
-| Standing side leg raise | – | 20 kg × 30, 15 Dec | **20 kg per leg × 30 per side** | 1 |
-| Farmer's carry | – | 25 kg × 1, 14 Dec | **25 kg each hand, 1 round** | 1 |
-| Wrist curl | – | 12.5 kg × 30, 15 Dec | **12.5 kg, 1 set** | 1 |
+| Cable lateral raise | – | BW × 10, 17 Dec | Max clean reps | 1 |
+| Cable face pull | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Bayesian cable curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| EZ-bar skull crusher | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Hammer curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 
-When done, send ChatGPT every set as `exercise: load × reps`.
+**How to do them**
 
-<sub>Built from workout-log.csv (last logged session 2026-12-15) by scripts/build_plans.py. Do not edit by hand.</sub>
+- **Cable lateral raise:** One arm at a time, low pulley, cable passing behind your back.
+- **Cable face pull:** Rope at face height, pull to the forehead, elbows high.
+- **Bayesian cable curl:** Low pulley behind you, step forward so the arm is pulled behind the body.
+- **EZ-bar skull crusher:** Lower the bar behind the head, not to the forehead.
+- **Hammer curl:** Dumbbells, palms facing each other.
+
+**3. Skipping.** After lifting, 1 min rest between rounds. Week of 21 Dec: 6 × 1 min. From 28 Dec: 6 × 2 min. From 4 Jan: 7–8 × 3 min. On legs days (Thu, Sun) do half.
+
+**4. Shadowboxing.** After skipping: 3–4 rounds × 2–3 min, 1 min rest. Follow the Fight your way Fit beginner playlist in order: week 1 stance and footwork, week 2 jab and cross, week 3 hooks and uppercuts, week 4 defence.
+
+**5. Wrist curl:** 1 set to failure.
+
+| Exercise | Setting | Last session | Today | Sets |
+|---|---|---|---|---|
+| Wrist curl | – | 12.5 kg × 30, 17 Dec | **12.5 kg, 1 set to failure** | 1 |
+
+When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
+
+<sub>Built from workout-log.csv (last logged session 2026-12-17) by scripts/build_plans.py. Do not edit by hand.</sub>

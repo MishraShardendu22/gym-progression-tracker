@@ -1,9 +1,9 @@
 {
-  "_comment": "Machine-readable copy of the split in PROGRAM.md. scripts/build_plans.py turns it into plans/<weekday>.md. Change both files together. The portfolio /gym page also reads this file: site text, the split and exercise names all come from here.",
+  "_comment": "Machine-readable copy of the split in PROGRAM.md. scripts/build_plans.py turns it into plans/<weekday>.md. Change both files together. The portfolio /gym page also reads this file: site text, the split and exercise names all come from here. Week starts Monday.",
   "site": {
-    "tagline": "Strength-biased hypertrophy, every working set to failure.",
+    "tagline": "Max-growth hypertrophy: one all-out set per exercise, to failure, then stretch-side partials.",
     "start_date": "2026-11-22",
-    "sets_per_exercise": 2,
+    "sets_per_exercise": 1,
     "pr_min_reps": 10,
     "pr_rule": "Load PRs need at least 10 clean reps to failure.",
     "weight_source": {
@@ -12,42 +12,31 @@
     }
   },
   "days": {
-    "sunday": {
-      "name": "Push A",
-      "exercises": [
-        "Flat chest press",
-        "Shoulder press",
-        "Pectoral fly",
-        "Triceps",
-        "Cable lateral raise",
-        "Seated knee raises"
-      ],
-      "daily_block": true,
-      "neck": false
-    },
     "monday": {
-      "name": "Pull A",
+      "name": "Chest + Back A",
       "exercises": [
-        "Pull-ups",
+        "Incline dumbbell press",
+        "Cable crossover fly",
         "Lat pulldown",
-        "Seated cable row",
-        "Rear-delt fly",
-        "Biceps curl"
+        "Chest-supported low row",
+        "Straight-arm cable pulldown"
       ],
       "daily_block": true,
-      "neck": false
+      "neck": false,
+      "forearm": "Wrist curl"
     },
     "tuesday": {
-      "name": "Legs A",
+      "name": "Shoulders + Arms A",
       "exercises": [
-        "Conventional deadlift",
-        "Wide-stance leg press",
-        "Calf raise",
-        "Back extension",
-        "Abdominal crunch"
+        "Shoulder press",
+        "Cable lateral raise",
+        "Rear-delt fly",
+        "Incline dumbbell curl",
+        "Overhead cable triceps extension"
       ],
       "daily_block": true,
-      "neck": true
+      "neck": false,
+      "forearm": "Reverse wrist curl"
     },
     "wednesday": {
       "name": "Rest day",
@@ -56,59 +45,71 @@
       "neck": false
     },
     "thursday": {
-      "name": "Push B",
+      "name": "Legs A",
       "exercises": [
-        "Incline chest press",
-        "Shoulder press",
-        "Pectoral fly",
-        "Triceps",
-        "Cable lateral raise",
-        "Seated knee raises"
+        "Smith machine squat",
+        "Seated leg curl",
+        "Leg extension",
+        "Romanian deadlift (barbell)",
+        "Calf raise",
+        "Plate-loaded ab crunch"
       ],
       "daily_block": true,
-      "neck": false
+      "neck": true,
+      "forearm": "Wrist curl"
     },
     "friday": {
-      "name": "Pull B",
+      "name": "Chest + Back B",
       "exercises": [
+        "Flat chest press",
+        "Pectoral fly",
         "Pull-ups",
         "Seated cable row",
-        "Lat pulldown",
-        "Rear-delt fly",
-        "Biceps curl"
+        "Straight-arm cable pulldown"
       ],
       "daily_block": true,
-      "neck": true
+      "neck": false,
+      "forearm": "Reverse wrist curl"
     },
     "saturday": {
-      "name": "Legs B",
+      "name": "Shoulders + Arms B",
       "exercises": [
-        "Dumbbell Romanian deadlift",
-        "Wide-stance leg press",
-        "Calf raise",
-        "Abdominal crunch"
+        "Cable lateral raise",
+        "Cable face pull",
+        "Bayesian cable curl",
+        "EZ-bar skull crusher",
+        "Hammer curl"
       ],
       "daily_block": true,
-      "neck": false
+      "neck": false,
+      "forearm": "Wrist curl"
+    },
+    "sunday": {
+      "name": "Legs B",
+      "exercises": [
+        "Angled leg press",
+        "Leg extension",
+        "Seated leg curl",
+        "Hip adduction",
+        "Calf raise",
+        "Decline sit-up"
+      ],
+      "daily_block": true,
+      "neck": true,
+      "forearm": "Reverse wrist curl"
     }
   },
   "daily_block": [
-    "Pull-ups",
-    "Standing side leg raise",
-    "Farmer's carry",
+    "Seated knee raises",
+    "Skipping",
+    "Shadowboxing",
     "Wrist curl"
   ],
   "machine_settings": {
     "Flat chest press": "3",
-    "Incline chest press": "4",
     "Shoulder press": "5",
     "Pectoral fly": "5",
-    "Biceps curl": "5",
-    "Triceps": "5",
-    "Wide-stance leg press": "5",
-    "Calf raise": "5",
-    "Abdominal crunch": "7",
-    "Back extension": "1"
+    "Calf raise": "5"
   },
   "aliases": {
     "chest press": "Flat chest press",
@@ -120,10 +121,62 @@
     "deadlift": "Conventional deadlift",
     "leg side raise": "Standing side leg raise",
     "leg side exercise": "Standing side leg raise",
-    "side-lying leg raise": "Standing side leg raise"
+    "side-lying leg raise": "Standing side leg raise",
+    "overhead triceps extension": "Overhead cable triceps extension",
+    "incline curl": "Incline dumbbell curl",
+    "barbell rdl": "Romanian deadlift (barbell)",
+    "rdl": "Romanian deadlift (barbell)",
+    "smith squat": "Smith machine squat",
+    "leg curl": "Seated leg curl",
+    "low row": "Chest-supported low row",
+    "face pull": "Cable face pull",
+    "adductor": "Hip adduction",
+    "hip adductor": "Hip adduction",
+    "skull crusher": "EZ-bar skull crusher",
+    "cable fly": "Cable crossover fly",
+    "straight-arm pulldown": "Straight-arm cable pulldown",
+    "bayesian curl": "Bayesian cable curl",
+    "ab crunch machine": "Plate-loaded ab crunch",
+    "incline db press": "Incline dumbbell press",
+    "leg press": "Angled leg press"
   },
   "alias_prefixes": {
     "lat pulldown": "Lat pulldown",
     "neck isometric": "Neck isometric"
+  },
+  "daily_block_detail": {
+    "Seated knee raises": "First thing: 3–5 min of easy reps until you feel warm. Not to failure.",
+    "Skipping": "After lifting, 1 min rest between rounds. Week of 21 Dec: 6 × 1 min. From 28 Dec: 6 × 2 min. From 4 Jan: 7–8 × 3 min. On legs days (Thu, Sun) do half.",
+    "Shadowboxing": "After skipping: 3–4 rounds × 2–3 min, 1 min rest. Follow the Fight your way Fit beginner playlist in order: week 1 stance and footwork, week 2 jab and cross, week 3 hooks and uppercuts, week 4 defence.",
+    "Wrist curl": "Last thing: 1 set to failure. Wrist curl on Mon, Thu, Sat; reverse wrist curl on Tue, Fri, Sun."
+  },
+  "exercise_cues": {
+    "Incline dumbbell press": "Bench at about 30°. Let the dumbbells sink until you feel the chest stretch.",
+    "Cable crossover fly": "Pulleys at shoulder height. Step forward so the arms are pulled back into a deep chest stretch.",
+    "Lat pulldown": "One grip, slightly wider than shoulders. Let the bar pull your arms fully straight at the top.",
+    "Chest-supported low row": "Plate-loaded row with chest pad. Let the shoulders reach forward at the start of each rep.",
+    "Straight-arm cable pulldown": "Rope or bar on the high pulley, arms almost straight, hips back; start with arms overhead.",
+    "Shoulder press": "Combined press machine, setting 5.",
+    "Cable lateral raise": "One arm at a time, low pulley, cable passing behind your back.",
+    "Rear-delt fly": "Pec-fly machine reversed.",
+    "Incline dumbbell curl": "Bench at 45–60°, arms hanging behind the body.",
+    "Overhead cable triceps extension": "Rope, facing away from the pulley, elbows next to your head. Grows triceps more than pushdowns (Maeo 2023).",
+    "Smith machine squat": "As deep as you can with a flat back. Stop at technical failure; no partials.",
+    "Seated leg curl": "Leg extension / leg curl combo machine in curl mode. Seated beats lying for hamstring growth (Maeo 2021).",
+    "Leg extension": "Lean back if the seat allows. Partials go in the bottom (bent-knee) half.",
+    "Romanian deadlift (barbell)": "Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials.",
+    "Calf raise": "Knees straight, pause 2 s in the bottom stretch. Partials in the bottom half (Kassiano 2023).",
+    "Plate-loaded ab crunch": "Harco abdominal crunch machine.",
+    "Flat chest press": "Combined press machine, setting 3.",
+    "Pectoral fly": "Pec-fly machine, setting 5. Let the arms open into a full stretch.",
+    "Pull-ups": "Max clean bodyweight reps. Above 12 reps, add weight.",
+    "Seated cable row": "Let the shoulders reach forward at the start of each rep.",
+    "Cable face pull": "Rope at face height, pull to the forehead, elbows high.",
+    "Bayesian cable curl": "Low pulley behind you, step forward so the arm is pulled behind the body.",
+    "EZ-bar skull crusher": "Lower the bar behind the head, not to the forehead.",
+    "Hammer curl": "Dumbbells, palms facing each other.",
+    "Angled leg press": "Plate-loaded. Lower until the knees are deep, without the lower back lifting off the pad.",
+    "Hip adduction": "Adductor/abductor machine, legs squeezing in. Open as wide as is comfortable.",
+    "Decline sit-up": "Harco decline bench; hold a plate on the chest once you pass 20 reps."
   }
 }
