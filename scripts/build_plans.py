@@ -82,6 +82,10 @@ def fmt_sets(sets: list[dict], ex: str) -> str:
     return ", ".join(parts)
 
 
+# Heavy lifts use a low rep range instead of 10+.
+HEAVY = {"Conventional deadlift": (3, 6)}
+
+
 def next_load(ex: str, sets: list[dict]) -> str:
     loaded = [(num(r["load_kg"]), int(num(r["reps"]) or 0), r["load_basis"]) for r in sets if num(r["load_kg"]) is not None]
     if not loaded:
@@ -91,6 +95,14 @@ def next_load(ex: str, sets: list[dict]) -> str:
     reps_at_top = max(r for l, r, _ in loaded if l == top)
     step = STEP.get(basis, 2.5)
     unit = BASIS_LABEL.get(basis, "kg")
+    if ex in HEAVY:
+        lo, hi = HEAVY[ex]
+        if reps_at_top < lo:
+            start = math.floor(top * 0.85 / 2.5) * 2.5
+            return f"**{kg(start)} {unit}** (last time was heavy singles; this load is for {lo}–{hi} reps, stop 1 short of failure)"
+        if reps_at_top >= hi:
+            return f"**{kg(top + step)} {unit}** (+{kg(step)}: you got {reps_at_top} reps)"
+        return f"**{kg(top)} {unit}** (same: aim for {hi} reps, stop 1 short of failure)"
     if reps_at_top < 5:
         start = math.floor(top * 0.7 / 2.5) * 2.5
         return f"**{kg(start)} {unit}** (last time was heavy singles; this load is for 10+ reps)"
@@ -174,7 +186,7 @@ def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -
         "",
         "**2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, "
         "lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. "
-        "Squat and RDL stop at technical failure, no partials.",
+        "Squat stops at technical failure and the deadlift 1 rep before failure, no partials.",
         "",
         "| Exercise | Setting | Last session | Today | Sets |",
         "|---|---|---|---|---|",

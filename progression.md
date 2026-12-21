@@ -394,6 +394,12 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - **Neck isometrics:** Thu and Sun.
 - **Supplements:** creatine removed from the rest-day food note; the user's parents don't allow it.
 
+## Confirmed update: 2026-12-22 (exercise swaps)
+- **Fri:** Smith machine bench press replaces the flat chest press machine (user request). Safety stops just above the chest.
+- **Thu:** conventional deadlift replaces the barbell RDL, done right after the Smith squat: 1 heavy set of 3–6 reps, stop 1 rep before failure. Seated leg curl (Thu and Sun) now covers hamstrings; the deadlift adds lower back, glutes and traps. Wednesday stays a full rest day.
+- **Abs (Thu):** the new plate-loaded ab crunch machine, not the old abs/back combo machine.
+- Old chest press and RDL log rows and PRs stay.
+
 ## Weekly review: 2026-12-21
 - No program changes: the new program starts today, so every new lift is "too early".
 - Weight: 51.36 kg average for 14–20 Dec, +1.34 kg vs the week before (target +0.25 to +0.5). Only one comparable week, so the 3,000 kcal target stays; next Monday's review can lower it if the fast gain continues.

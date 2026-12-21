@@ -48,9 +48,9 @@
       "name": "Legs A",
       "exercises": [
         "Smith machine squat",
+        "Conventional deadlift",
         "Seated leg curl",
         "Leg extension",
-        "Romanian deadlift (barbell)",
         "Calf raise",
         "Plate-loaded ab crunch"
       ],
@@ -142,7 +142,10 @@
     "bench press": "Smith machine bench press",
     "smith bench": "Smith machine bench press",
     "smith bench press": "Smith machine bench press",
-    "smith machine bench": "Smith machine bench press"
+    "smith machine bench": "Smith machine bench press",
+    "conventional deadlift": "Conventional deadlift",
+    "conventional": "Conventional deadlift",
+    "dl": "Conventional deadlift"
   },
   "alias_prefixes": {
     "lat pulldown": "Lat pulldown",
@@ -168,7 +171,7 @@
     "Smith machine squat": "As deep as you can with a flat back. Stop at technical failure; no partials.",
     "Seated leg curl": "Leg extension / leg curl combo machine in curl mode. Seated beats lying for hamstring growth (Maeo 2021).",
     "Leg extension": "Lean back if the seat allows. Partials go in the bottom (bent-knee) half.",
-    "Romanian deadlift (barbell)": "Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials.",
+    "Conventional deadlift": "Bar over mid-foot, flat back, push the floor away. 1 heavy set of 3–6 reps, stop 1 rep before failure; no partials. Use straps only when grip fails before your back and legs.",
     "Calf raise": "Knees straight, pause 2 s in the bottom stretch. Partials in the bottom half (Kassiano 2023).",
     "Plate-loaded ab crunch": "Harco abdominal crunch machine.",
     "Smith machine bench press": "Flat bench under the Smith bar; bar touches the lower chest, elbows about 45° from the body. Set the safety stops just above your chest so failing alone is safe. Stop at technical failure; no partials.",

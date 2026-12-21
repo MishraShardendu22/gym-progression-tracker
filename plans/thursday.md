@@ -2,23 +2,23 @@
 
 **1. Warm-up:** seated knee raises. First thing: 3–5 min of easy reps until you feel warm. Not to failure.
 
-**2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and RDL stop at technical failure, no partials.
+**2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat stops at technical failure and the deadlift 1 rep before failure, no partials.
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
 | Smith machine squat | – | 20 kg × 2, 30 kg × 1, 15 Dec | **20 kg** (last time was heavy singles; this load is for 10+ reps) | 1 |
+| Conventional deadlift | – | 60 kg × 2, 70 kg × 1, 15 Dec | **57.5 kg** (last time was heavy singles; this load is for 3–6 reps, stop 1 short of failure) | 1 |
 | Seated leg curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Leg extension | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
-| Romanian deadlift (barbell) | – | 40 kg × 13, 12 Dec | **42.5 kg** (+2.5: you got 13 reps) | 1 |
 | Calf raise | 5 | 52.5 kg × 21, 10 Dec | **56.25 kg** (+3.75: you got 21 reps) | 1 |
 | Plate-loaded ab crunch | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 
 **How to do them**
 
 - **Smith machine squat:** As deep as you can with a flat back. Stop at technical failure; no partials.
+- **Conventional deadlift:** Bar over mid-foot, flat back, push the floor away. 1 heavy set of 3–6 reps, stop 1 rep before failure; no partials. Use straps only when grip fails before your back and legs.
 - **Seated leg curl:** Leg extension / leg curl combo machine in curl mode. Seated beats lying for hamstring growth (Maeo 2021).
 - **Leg extension:** Lean back if the seat allows. Partials go in the bottom (bent-knee) half.
-- **Romanian deadlift (barbell):** Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials.
 - **Calf raise:** Knees straight, pause 2 s in the bottom stretch. Partials in the bottom half (Kassiano 2023).
 - **Plate-loaded ab crunch:** Harco abdominal crunch machine.
 
