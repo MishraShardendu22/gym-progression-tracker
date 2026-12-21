@@ -127,14 +127,31 @@ def exercise_row(ex: str, log: dict[str, list[dict]], settings: dict[str, str], 
 
 
 def review_note(day: str, program: dict) -> list[str]:
-    """On the first training day of the week, show the latest weekly review summary."""
+    """Show the latest weekly review summary on the first training day after it ran.
+
+    The review runs Monday around noon (scripts/weekly_review.py), after Monday's
+    8 AM message, so its summary goes into the next training day's plan (Tuesday).
+    Reviews older than 7 days are not shown.
+    """
     path = program.get("latest_review")
-    first = next((d for d, p in program["days"].items() if p["exercises"]), None)
-    if not path or day != first or not (ROOT / path).exists():
+    if not path or not (ROOT / path).exists():
+        return []
+    from datetime import date, timedelta
+    ran = date.fromisoformat(Path(path).stem)
+    if (date.today() - ran).days > 7:
+        return []
+    names = list(program["days"])  # Monday first
+    first = None
+    for i in range(1, 8):
+        name = names[(ran.weekday() + i) % 7]
+        if program["days"][name]["exercises"]:
+            first = name
+            break
+    if day != first:
         return []
     text = (ROOT / path).read_text()
     summary = text.split("## Summary", 1)[-1].split("\n## ", 1)[0].strip()
-    return [f"**This week's changes** (from the weekly review, [{path}]({path})):", "", summary, ""]
+    return [f"**Weekly review, {ran:%a %d %b}** ([{path}]({path})):", "", summary, ""]
 
 
 def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -> str:

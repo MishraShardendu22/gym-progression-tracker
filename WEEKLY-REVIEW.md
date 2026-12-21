@@ -1,6 +1,6 @@
 # Weekly Review
 
-Runs every Monday at 05:00 Asia/Kolkata, before the 06:00 workout message, as a scheduled Claude task. It reviews the Monday–Sunday week that just ended.
+Runs every Monday at 12:00 Asia/Kolkata as a scheduled Claude task on the owner's laptop (task `gym-weekly-review`; the laptop is reliably awake from about 11:00). It reviews the Monday–Sunday week that just ended. If the laptop was off, the run happens the next time the Claude app opens.
 
 ## Steps
 1. Clone this repo and `MishraShardendu22/food-progression-nutrition-calculator` side by side.
@@ -8,7 +8,7 @@ Runs every Monday at 05:00 Asia/Kolkata, before the 06:00 workout message, as a 
    - writes `reviews/<today>.md`;
    - sets `extra_sets` and `latest_review` in `program.json`;
    - may change `targets.kcal` in the nutrition repo's `current-state.json`.
-3. Run `python3 -I scripts/build_plans.py`. The Monday plan now starts with the review summary, so the daily coach sends it without extra work.
+3. Run `python3 -I scripts/build_plans.py`. The plan for the next training day after the review (normally Tuesday) now starts with the review summary, so ChatGPT's 8 AM workout message tells the user without extra work. Reviews older than 7 days are not shown.
 4. If the calorie target changed, also update the kcal number in the nutrition repo's `README.md` and `agent.md` (they must match `current-state.json`).
 5. In this repo, add a dated `## Weekly review: YYYY-MM-DD` entry to `progression.md` that copies the summary.
 6. Validate JSON, commit each repo with message `Weekly review YYYY-MM-DD`, push to `main`, and fetch back to confirm.

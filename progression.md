@@ -397,4 +397,4 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 ## Weekly review: 2026-12-21
 - No program changes: the new program starts today, so every new lift is "too early".
 - Weight: 51.36 kg average for 14–20 Dec, +1.34 kg vs the week before (target +0.25 to +0.5). Only one comparable week, so the 3,000 kcal target stays; next Monday's review can lower it if the fast gain continues.
-- From now on this runs automatically every Monday at 05:00 IST (WEEKLY-REVIEW.md).
+- From now on this runs automatically every Monday at 12:00 IST; the summary shows at the top of the next training day's plan (WEEKLY-REVIEW.md).

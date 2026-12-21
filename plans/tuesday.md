@@ -1,5 +1,10 @@
 # Tuesday: Shoulders + Arms A
 
+**Weekly review, Mon 21 Dec** ([reviews/2026-12-21.md](reviews/2026-12-21.md)):
+
+- No program changes this week: keep going.
+- Weight: 51.36 kg average, +1.34 kg vs last week (target +0.25 to +0.5 kg/week).
+
 **1. Warm-up:** seated knee raises. First thing: 3–5 min of easy reps until you feel warm. Not to failure.
 
 **2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and RDL stop at technical failure, no partials.
