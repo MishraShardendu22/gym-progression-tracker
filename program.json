@@ -61,7 +61,7 @@
     "friday": {
       "name": "Chest + Back B",
       "exercises": [
-        "Flat chest press",
+        "Smith machine bench press",
         "Pectoral fly",
         "Pull-ups",
         "Seated cable row",
@@ -106,7 +106,6 @@
     "Wrist curl"
   ],
   "machine_settings": {
-    "Flat chest press": "3",
     "Shoulder press": "5",
     "Pectoral fly": "5",
     "Calf raise": "5"
@@ -138,7 +137,12 @@
     "bayesian curl": "Bayesian cable curl",
     "ab crunch machine": "Plate-loaded ab crunch",
     "incline db press": "Incline dumbbell press",
-    "leg press": "Angled leg press"
+    "leg press": "Angled leg press",
+    "bench": "Smith machine bench press",
+    "bench press": "Smith machine bench press",
+    "smith bench": "Smith machine bench press",
+    "smith bench press": "Smith machine bench press",
+    "smith machine bench": "Smith machine bench press"
   },
   "alias_prefixes": {
     "lat pulldown": "Lat pulldown",
@@ -167,7 +171,7 @@
     "Romanian deadlift (barbell)": "Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials.",
     "Calf raise": "Knees straight, pause 2 s in the bottom stretch. Partials in the bottom half (Kassiano 2023).",
     "Plate-loaded ab crunch": "Harco abdominal crunch machine.",
-    "Flat chest press": "Combined press machine, setting 3.",
+    "Smith machine bench press": "Flat bench under the Smith bar; bar touches the lower chest, elbows about 45° from the body. Set the safety stops just above your chest so failing alone is safe. Stop at technical failure; no partials.",
     "Pectoral fly": "Pec-fly machine, setting 5. Let the arms open into a full stretch.",
     "Pull-ups": "Max clean bodyweight reps. Above 12 reps, add weight.",
     "Seated cable row": "Let the shoulders reach forward at the start of each rep.",
