@@ -17,6 +17,8 @@ ROOT = Path(__file__).resolve().parent.parent
 PROGRAM = json.loads((ROOT / "program.json").read_text())
 ALIASES = {k.lower(): v for k, v in PROGRAM.get("aliases", {}).items()}
 ALIAS_PREFIXES = PROGRAM.get("alias_prefixes", {})
+# Exercises the weekly review moved to 2 working sets (scripts/weekly_review.py).
+SETS = PROGRAM.get("extra_sets", {})
 
 # Smallest practical load step per load basis (kg).
 STEP = {"machine stack": 3.75, "per dumbbell": 2.5, "per hand": 2.5, "per leg": 2.5, "total": 2.5}
@@ -103,7 +105,7 @@ def exercise_row(ex: str, log: dict[str, list[dict]], settings: dict[str, str], 
     rows = log.get(ex, [])
     setting = settings.get(ex, "–")
     if not rows:
-        return f"| {ex} | {setting} | no log yet | pick a load for 10+ reps, report what you used | 1 |"
+        return f"| {ex} | {setting} | no log yet | pick a load for 10+ reps, report what you used | {SETS.get(ex, 1)} |"
     date, sets = last_session(rows)
     months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
     last = f"{fmt_sets(sets, ex)}, {int(date[8:])} {months[int(date[5:7]) - 1]}"
@@ -121,7 +123,18 @@ def exercise_row(ex: str, log: dict[str, list[dict]], settings: dict[str, str], 
         target = f"**{kg(load)} kg, 1 set to failure**"
     else:
         target = next_load(ex, sets)
-    return f"| {ex} | {setting} | {last} | {target} | 1 |"
+    return f"| {ex} | {setting} | {last} | {target} | {SETS.get(ex, 1)} |"
+
+
+def review_note(day: str, program: dict) -> list[str]:
+    """On the first training day of the week, show the latest weekly review summary."""
+    path = program.get("latest_review")
+    first = next((d for d, p in program["days"].items() if p["exercises"]), None)
+    if not path or day != first or not (ROOT / path).exists():
+        return []
+    text = (ROOT / path).read_text()
+    summary = text.split("## Summary", 1)[-1].split("\n## ", 1)[0].strip()
+    return [f"**This week's changes** (from the weekly review, [{path}]({path})):", "", summary, ""]
 
 
 def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -> str:
@@ -137,9 +150,9 @@ def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -
     settings = program["machine_settings"]
     cues = program.get("exercise_cues", {})
     detail = program.get("daily_block_detail", {})
-    lines = [
-        f"# {title}: {plan['name']}",
-        "",
+    lines = [f"# {title}: {plan['name']}", ""]
+    lines += review_note(day, program)
+    lines += [
         f"**1. Warm-up:** seated knee raises. {detail.get('Seated knee raises', '')}".rstrip(),
         "",
         "**2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, "

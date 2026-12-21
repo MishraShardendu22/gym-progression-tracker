@@ -13,6 +13,7 @@ The source of truth for the user's training: the program, every logged set, curr
 | [`current-state.json`](current-state.json) | Latest session and latest performance per exercise |
 | [`personal-records.csv`](personal-records.csv) | Current PR per exercise, one row each |
 | [`workout-log.csv`](workout-log.csv) | Every set since 2026-10-30, one row per set, never pruned |
+| [`WEEKLY-REVIEW.md`](WEEKLY-REVIEW.md), [`reviews/`](reviews) | Monday review: stalled lifts get a 2nd set, calorie target adjusts to the weight trend |
 | [`progression.md`](progression.md) | Dated progression decisions and rule changes |
 | [`sessions/`](sessions) | One readable note per workout |
 | [`archive/`](archive) | Superseded program phases, kept for history |

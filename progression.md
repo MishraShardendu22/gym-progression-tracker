@@ -393,3 +393,8 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - **Daily:** knee-raise warm-up; skipping 6 × 1 min (week of 21 Dec), 6 × 2 min (from 28 Dec), 7–8 × 3 min (from 4 Jan), half on legs days; shadowboxing 3–4 rounds; wrist curl Mon/Thu/Sat, reverse wrist curl Tue/Fri/Sun.
 - **Neck isometrics:** Thu and Sun.
 - **Supplements:** creatine removed from the rest-day food note; the user's parents don't allow it.
+
+## Weekly review: 2026-12-21
+- No program changes: the new program starts today, so every new lift is "too early".
+- Weight: 51.36 kg average for 14–20 Dec, +1.34 kg vs the week before (target +0.25 to +0.5). Only one comparable week, so the 3,000 kcal target stays; next Monday's review can lower it if the fast gain continues.
+- From now on this runs automatically every Monday at 05:00 IST (WEEKLY-REVIEW.md).
