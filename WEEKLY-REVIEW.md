@@ -19,6 +19,8 @@ The script decides; the agent never adds its own changes. If a script rule looks
 - **Score per set:** load × (1 + reps / 30). Bodyweight exercises use reps.
 - **Stalled lift:** logged in at least 2 of the last 3 weeks, and its best score in those 3 weeks is not above its best before them. The lift gets a 2nd working set. If it is already on 2 sets, the review only flags it.
 - **New lift:** fewer than 3 logged weeks. No change.
+- **New program:** stalls are judged only on weeks since `program_start` in program.json (2026-12-21), because older weeks used other set counts, grips and order. First stall decisions in the review of 11 Jan 2027.
+- **Not logged in the reviewed week:** no change for that lift.
 - **Weight:** weekly average needs 3+ weigh-ins.
   - Gain above 0.5 kg/week two weeks in a row: kcal target −200.
   - Gain below 0.25 kg/week two weeks in a row: +200, but only if logged calories averaged within 10% of the target. Otherwise the review says to eat to target first.

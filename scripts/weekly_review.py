@@ -88,6 +88,10 @@ def review_lifts(program: dict, this_week: date) -> tuple[list[dict], list[str]]
     extra = program.get("extra_sets", {})
     data = scores(program)
     recent = [this_week - timedelta(weeks=i) for i in range(3)]
+    # Only judge stalls on weeks of the current program: older weeks used other
+    # set counts, grips and exercise order, so their scores are not comparable.
+    start = week_start(date.fromisoformat(program.get("program_start", "2000-01-01")))
+    first_judged = start + timedelta(weeks=3)
     results, missed = [], []
     for ex in scheduled:
         weeks = data.get(ex, {})
@@ -95,7 +99,12 @@ def review_lifts(program: dict, this_week: date) -> tuple[list[dict], list[str]]
             missed.append(ex)
         in_recent = [weeks[w] for w in recent if w in weeks]
         before = [s for w, s in weeks.items() if w < recent[-1]]
-        if len(weeks) < 3 or not before:
+        if recent[-1] < start:
+            status = "new program"
+            action = f"too early: program started {start:%d %b}, first judged in the review of {first_judged:%d %b}"
+        elif this_week not in weeks:
+            status, action = "not logged", "not logged this week: no change"
+        elif len(weeks) < 3 or not before:
             status, action = "new", "too early to judge (fewer than 3 logged weeks)"
         elif len(in_recent) < 2:
             status, action = "sparse", "logged in fewer than 2 of the last 3 weeks: no change"
