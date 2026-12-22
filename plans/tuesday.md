@@ -12,10 +12,10 @@
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
 | Shoulder press | 5 | 30 kg × 9, 22 Dec | **30 kg** (same: aim for 10+) | 1 |
-| Cable lateral raise | – | 2.5 kg × 8, 22 Dec | **2.5 kg each hand** (same: aim for 10+) | 1 |
-| Rear-delt fly | – | 33.75 kg × 10, 22 Dec | **33.75 kg** (same: aim for 10+) | 1 |
-| Incline dumbbell curl | – | 7.5 kg × 10, 22 Dec | **7.5 kg per dumbbell** (same: aim for 10+) | 1 |
-| Overhead cable triceps extension | – | 10 kg × 12, 22 Dec | **13.75 kg** (+3.75: you got 12 reps) | 1 |
+| Cable lateral raise | – | 2.5 kg × 8, 2.5 kg × 15, 22 Dec | **5 kg each hand** (+2.5: you got 15 reps) | 1 |
+| Rear-delt fly | – | 33.75 kg × 10, 37.5 kg × 5, 22 Dec | **33.75 kg** (−3.75: only 5 reps last time) | 1 |
+| Incline dumbbell curl | – | 7.5 kg × 10, 10 kg × 5, 22 Dec | **7.5 kg per dumbbell** (−2.5: only 5 reps last time) | 1 |
+| Overhead cable triceps extension | – | 10 kg × 12, 12.5 kg × 20, 22 Dec | **16.25 kg** (+3.75: you got 20 reps) | 1 |
 
 **How to do them**
 

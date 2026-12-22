@@ -6,7 +6,7 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Cable lateral raise | – | 2.5 kg × 8, 22 Dec | **2.5 kg each hand** (same: aim for 10+) | 1 |
+| Cable lateral raise | – | 2.5 kg × 8, 2.5 kg × 15, 22 Dec | **5 kg each hand** (+2.5: you got 15 reps) | 1 |
 | Cable face pull | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Bayesian cable curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | EZ-bar skull crusher | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
