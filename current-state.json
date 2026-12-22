@@ -99,11 +99,11 @@
       "latest_sets": [
         {
           "load_kg": 30,
-          "reps": 8,
-          "date": "2026-12-13"
+          "reps": 9,
+          "date": "2026-12-22"
         }
       ],
-      "status": "2026-12-13: 30 kg x 8, one reported set."
+      "status": "2026-12-22: 30 kg × 9, one working set; below the 10-rep load-PR threshold. Existing 26.25 kg × 10 load PR retained."
     },
     "lat_pulldown": {
       "machine_setting": null,
@@ -202,13 +202,16 @@
       "status": "2026-12-10: 52.5 kg x 21, one reported set. Existing rep PR 52.5 kg x 29 retained."
     },
     "cable_lateral_raise": {
-      "load_kg_per_hand": null,
-      "reps": [
-        10
+      "load_kg_per_hand": 2.5,
+      "latest_sets": [
+        {
+          "load_kg_per_hand": 2.5,
+          "reps": 8,
+          "date": "2026-12-22"
+        }
       ],
-      "date": "2026-12-17",
       "equipment": "Cable machine",
-      "status": "2026-12-17: 10 reps, one reported set; load not reported."
+      "status": "2026-12-22: 2.5 kg per hand × 8 without assistance, one working set; below 10 reps. Existing PR at 5 kg per hand retained."
     },
     "dumbbell_romanian_deadlift": {
       "load_kg_per_dumbbell": 17.5,
@@ -222,11 +225,11 @@
     "seated_knee_raises": {
       "load": "bodyweight",
       "latest_sets": [
-        100
+        46
       ],
-      "date": "2026-12-17",
+      "date": "2026-12-22",
       "previous_benchmark": 100,
-      "status": "2026-12-17: bodyweight × 100, one reported set; matches the existing 100-rep benchmark."
+      "status": "2026-12-22: bodyweight × 46 as warm-up; existing 100-rep benchmark retained."
     },
     "farmers_carry": {
       "load_kg_each_hand": 25,
@@ -316,11 +319,11 @@
       "latest_sets": [
         {
           "load_kg": 33.75,
-          "reps": 5,
-          "date": "2026-12-14"
+          "reps": 10,
+          "date": "2026-12-22"
         }
       ],
-      "status": "2026-12-14: 33.75 kg x 5, one reported set; pec-fly machine reversed, machine setting not reported."
+      "status": "2026-12-22: 33.75 kg × 10, one working set; matches the existing qualifying load PR. Pec-fly machine reversed; setting not reported."
     },
     "one_arm_pull_ups": {
       "load": "bodyweight",
@@ -363,6 +366,38 @@
         }
       ],
       "status": "2026-12-15: Smith machine squat 20 kg x 2 and 30 kg x 1. Load basis not specified."
+    },
+    "incline_dumbbell_curl": {
+      "latest_sets": [
+        {
+          "load_kg_per_dumbbell": 7.5,
+          "reps": 10,
+          "date": "2026-12-22"
+        }
+      ],
+      "status": "2026-12-22: 7.5 kg per dumbbell × 10, one working set."
+    },
+    "overhead_cable_triceps_extension": {
+      "latest_sets": [
+        {
+          "load_kg": 10,
+          "reps": 12,
+          "date": "2026-12-22",
+          "load_basis": "machine stack"
+        }
+      ],
+      "status": "2026-12-22: 10 kg machine stack × 12, one working set."
+    },
+    "reverse_wrist_curl": {
+      "latest_sets": [
+        {
+          "load_kg": 7.5,
+          "reps": 15,
+          "date": "2026-12-22",
+          "load_basis": "unspecified"
+        }
+      ],
+      "status": "2026-12-22: 7.5 kg × 15, one working set; load basis unspecified."
     }
   },
   "data_quality_notes": [
@@ -406,7 +441,7 @@
   "daily_coaching_protocol": [
     "Follow agent.md. Week starts Monday. Wednesday is a complete rest day. Every other day: knee-raise warm-up, lifting, skipping, shadowboxing, forearms. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-17.md",
+  "latest_session_reference": "sessions/2026-12-22.md",
   "week_start_day": "Monday",
   "active_phase": {
     "name": "Chest+Back / Shoulders+Arms / Legs ×2, 1 set to failure + lengthened partials, Wednesday rest",
