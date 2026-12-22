@@ -30,10 +30,10 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Reverse wrist curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Reverse wrist curl | – | 7.5 kg × 15, 22 Dec | **7.5 kg, 1 set to failure** | 1 |
 
 **Neck isometrics:** front, back, left, right. 2 rounds of 10-second holds each. Stop if it hurts.
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-17) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-22) by scripts/build_plans.py. Do not edit by hand.</sub>

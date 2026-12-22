@@ -6,7 +6,7 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Cable lateral raise | – | BW × 10, 17 Dec | Max clean reps | 1 |
+| Cable lateral raise | – | 2.5 kg × 8, 22 Dec | **2.5 kg each hand** (same: aim for 10+) | 1 |
 | Cable face pull | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Bayesian cable curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | EZ-bar skull crusher | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
@@ -32,4 +32,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-17) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-22) by scripts/build_plans.py. Do not edit by hand.</sub>

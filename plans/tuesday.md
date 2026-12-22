@@ -11,11 +11,11 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Shoulder press | 5 | 30 kg × 8, 13 Dec | **30 kg** (same: aim for 10+) | 1 |
-| Cable lateral raise | – | BW × 10, 17 Dec | Max clean reps | 1 |
-| Rear-delt fly | – | 33.75 kg × 5, 14 Dec | **30 kg** (−3.75: only 5 reps last time) | 1 |
-| Incline dumbbell curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
-| Overhead cable triceps extension | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Shoulder press | 5 | 30 kg × 9, 22 Dec | **30 kg** (same: aim for 10+) | 1 |
+| Cable lateral raise | – | 2.5 kg × 8, 22 Dec | **2.5 kg each hand** (same: aim for 10+) | 1 |
+| Rear-delt fly | – | 33.75 kg × 10, 22 Dec | **33.75 kg** (same: aim for 10+) | 1 |
+| Incline dumbbell curl | – | 7.5 kg × 10, 22 Dec | **7.5 kg per dumbbell** (same: aim for 10+) | 1 |
+| Overhead cable triceps extension | – | 10 kg × 12, 22 Dec | **13.75 kg** (+3.75: you got 12 reps) | 1 |
 
 **How to do them**
 
@@ -33,8 +33,8 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Reverse wrist curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Reverse wrist curl | – | 7.5 kg × 15, 22 Dec | **7.5 kg, 1 set to failure** | 1 |
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-17) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-22) by scripts/build_plans.py. Do not edit by hand.</sub>
