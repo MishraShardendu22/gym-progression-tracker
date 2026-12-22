@@ -408,9 +408,9 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 ## Confirmed update: 2026-12-22 Tuesday
 - Seated knee raises: bodyweight × 46 as warm-up; the existing 100-rep benchmark is unchanged.
 - Shoulder press setting 5: 30 kg × 9, one working set; below the 10-rep load-PR threshold. Hold or reduce next exposure.
-- Cable lateral raise: 2.5 kg per hand × 8 without assistance, one working set; below 10 reps. Existing 5 kg per hand benchmark remains unchanged.
-- Rear-delt fly: 33.75 kg × 10, one working set; matches the existing qualifying load PR. No PR change.
-- Incline dumbbell curl: 7.5 kg per dumbbell × 10, one working set; hold next exposure.
-- Overhead cable triceps extension: 10 kg machine stack × 12, one working set; use the smallest practical increase next exposure.
+- Cable lateral raise: 2.5 kg per hand × 8 without assistance, then 2.5 kg per hand × 15; existing 5 kg per hand benchmark remains unchanged.
+- Rear-delt fly: 33.75 kg × 10, then 37.5 kg × 5. The first set matches the existing qualifying load PR; the heavier second set is below 10 reps, so no PR change.
+- Incline dumbbell curl: 7.5 kg per dumbbell × 10, then 10 kg per dumbbell × 5; hold or reduce next exposure.
+- Overhead cable triceps extension: 10 kg machine stack × 12, then 12.5 kg × 20. New qualifying load PR: 12.5 kg × 20; use the smallest practical increase next exposure.
 - Reverse wrist curl: 7.5 kg × 15, one working set; load basis unspecified. Use the smallest practical increase next exposure.
 - Skipping and shadowboxing were not reported; no completion inferred.
