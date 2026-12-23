@@ -2,7 +2,7 @@
 
 **1. Warm-up:** seated knee raises. First thing: 3–5 min of easy reps until you feel warm. Not to failure.
 
-**2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat stops at technical failure and the deadlift 1 rep before failure, no partials.
+**2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and RDL stop at technical failure and the conventional deadlift 1 rep before failure, no partials.
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
@@ -10,7 +10,7 @@
 | Cable face pull | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Bayesian cable curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | EZ-bar skull crusher | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
-| Hammer curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Preacher curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 
 **How to do them**
 
@@ -18,7 +18,7 @@
 - **Cable face pull:** Rope at face height, pull to the forehead, elbows high.
 - **Bayesian cable curl:** Low pulley behind you, step forward so the arm is pulled behind the body.
 - **EZ-bar skull crusher:** Lower the bar behind the head, not to the forehead.
-- **Hammer curl:** Dumbbells, palms facing each other.
+- **Preacher curl:** One dumbbell at a time, upper arm flat on the back of the incline bench (or a preacher bench). Lower until the arm is almost straight, no bouncing at the bottom. Report the weight per dumbbell.
 
 **3. Skipping.** After lifting, 1 min rest between rounds. Week of 21 Dec: 6 × 1 min. From 28 Dec: 6 × 2 min. From 4 Jan: 7–8 × 3 min. On legs days (Thu, Sun) do half.
 

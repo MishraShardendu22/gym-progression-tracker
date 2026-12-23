@@ -414,3 +414,8 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Overhead cable triceps extension: 10 kg machine stack × 12, then 12.5 kg × 20. New qualifying load PR: 12.5 kg × 20; use the smallest practical increase next exposure.
 - Reverse wrist curl: 7.5 kg × 15, one working set; load basis unspecified. Use the smallest practical increase next exposure.
 - Skipping and shadowboxing were not reported; no completion inferred.
+
+## Confirmed update: 2026-12-24 (exercise swaps)
+- **Sat:** preacher curl replaces hammer curl (user confirmed). No growth study found for hammer curls; preacher curls grew the brachialis and brachioradialis more than incline curls (PMID 42829982).
+- **Sun:** barbell RDL replaces the second seated leg curl (user confirmed). Seated leg curl stays on Thursday. This corrects the 2026-12-22 note that leg curls alone cover the hamstrings: hip-hinge and knee-flexion work grow different hamstring muscles (PMID 40586278).
+- `PROGRAM.md` and `EXERCISES.md` now also show the 2026-12-22 swaps (Smith bench, conventional deadlift).

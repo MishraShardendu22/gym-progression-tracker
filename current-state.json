@@ -4,16 +4,16 @@
     "monday": "Chest + Back A: Incline dumbbell press, Cable crossover fly, Lat pulldown, Chest-supported low row, Straight-arm cable pulldown",
     "tuesday": "Shoulders + Arms A: Shoulder press, Cable lateral raise, Rear-delt fly, Incline dumbbell curl, Overhead cable triceps extension",
     "wednesday": "Rest day: no gym, no skipping, no boxing, no wrist curls, no neck work",
-    "thursday": "Legs A: Smith machine squat, Seated leg curl, Leg extension, Romanian deadlift (barbell), Calf raise, Plate-loaded ab crunch, neck isometrics",
-    "friday": "Chest + Back B: Flat chest press, Pectoral fly, Pull-ups, Seated cable row, Straight-arm cable pulldown",
-    "saturday": "Shoulders + Arms B: Cable lateral raise, Cable face pull, Bayesian cable curl, EZ-bar skull crusher, Hammer curl",
-    "sunday": "Legs B: Angled leg press, Leg extension, Seated leg curl, Hip adduction, Calf raise, Decline sit-up, neck isometrics",
+    "thursday": "Legs A: Smith machine squat, Conventional deadlift, Seated leg curl, Leg extension, Calf raise, Plate-loaded ab crunch, neck isometrics",
+    "friday": "Chest + Back B: Smith machine bench press, Pectoral fly, Pull-ups, Seated cable row, Straight-arm cable pulldown",
+    "saturday": "Shoulders + Arms B: Cable lateral raise, Cable face pull, Bayesian cable curl, EZ-bar skull crusher, Preacher curl",
+    "sunday": "Legs B: Angled leg press, Romanian deadlift (barbell), Leg extension, Hip adduction, Calf raise, Decline sit-up, neck isometrics",
     "every_day": "Every day except Wednesday: seated knee raises warm-up, lifting, skipping (6×1 min week of 21 Dec, 6×2 min from 28 Dec, 7–8×3 min from 4 Jan; half on legs days), shadowboxing 3–4 rounds, then wrist curl (Mon/Thu/Sat) or reverse wrist curl (Tue/Fri/Sun), 1 set to failure."
   },
   "fixed_exercises": {
     "default_working_sets": 1,
     "optional_second_set": true,
-    "failure_rule": "Every set to failure, then lengthened partials; Smith squat and barbell RDL stop at technical failure.",
+    "failure_rule": "Every set to failure, then lengthened partials; Smith squat and barbell RDL stop at technical failure. Conventional deadlift: 3–6 reps, stop 1 rep before failure.",
     "lat_pulldown": {
       "days": [
         "Monday"
@@ -57,7 +57,8 @@
       "latest_wrist_curl": "12.5 kg × 30 (2026-12-17)"
     },
     "removed_2026_12_21": [
-      "Conventional deadlift",
+      "Flat chest press",
+      "Hammer curl",
       "Dumbbell Romanian deadlift",
       "Wide-stance leg press",
       "Incline chest press",

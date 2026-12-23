@@ -1,6 +1,6 @@
 # Exercise Catalogue
 
-Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-21 (week starts Monday, Wednesday rest).
+Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24 (week starts Monday, Wednesday rest).
 
 - Latest performance: [`current-state.json`](current-state.json).
 - PRs: [`personal-records.csv`](personal-records.csv).
@@ -22,19 +22,20 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-21
 | Incline dumbbell curl | Incline curl | Adjustable bench + dumbbells | per dumbbell | Tue |
 | Overhead cable triceps extension | Overhead triceps extension | Cable crossover, rope | machine stack | Tue |
 | Smith machine squat | Smith squat | Smith machine | total | Thu |
-| Seated leg curl | Leg curl | Leg extension / leg curl combo | machine stack | Thu, Sun |
+| Seated leg curl | Leg curl | Leg extension / leg curl combo | machine stack | Thu |
 | Leg extension | – | Leg extension / leg curl combo | machine stack | Thu, Sun |
-| Romanian deadlift (barbell) | Barbell RDL, RDL | Barbell | total | Thu |
+| Conventional deadlift | Deadlift | Barbell | total | Thu |
+| Romanian deadlift (barbell) | Barbell RDL, RDL | Barbell | total | Sun |
 | Calf raise | – | Leg press / calf machine, setting 5 | machine stack | Thu, Sun |
 | Plate-loaded ab crunch | Ab crunch machine | Plate-loaded abdominal crunch machine | total | Thu |
-| Flat chest press | Chest press | Combined press machine, setting 3 | machine stack | Fri |
+| Smith machine bench press | Bench, bench press, Smith bench | Smith machine + flat bench | total | Fri |
 | Pectoral fly | Rear-delt fly (label on rows before 2026-12-08 only) | Pec fly machine, setting 5 | machine stack | Fri |
 | Pull-ups | Weighted pull-ups (added weight) | Pull-up bar on the cable crossover | bodyweight / added weight | Fri |
 | Seated cable row | Seated row | Lat pulldown / row machine | machine stack | Fri |
 | Cable face pull | Face pull | Cable crossover, rope | machine stack | Sat |
 | Bayesian cable curl | Bayesian curl | Cable crossover, low pulley | per hand | Sat |
 | EZ-bar skull crusher | Skull crusher | EZ-curl bar + flat bench | total | Sat |
-| Hammer curl | – | Dumbbells | per dumbbell | Sat |
+| Preacher curl | Preacher | Dumbbell + incline bench | per dumbbell | Sat |
 | Angled leg press | Leg press | Plate-loaded angled leg press | total | Sun |
 | Hip adduction | Adductor, hip adductor | Hip adductor / abductor machine | machine stack | Sun |
 | Decline sit-up | – | Decline sit-up bench | bodyweight | Sun |
@@ -49,7 +50,8 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-21
 
 | Canonical name | Other names |
 |---|---|
-| Conventional deadlift | Deadlift |
+| Flat chest press | Chest press |
+| Hammer curl | – |
 | Dumbbell Romanian deadlift | Romanian deadlift (before 2026-12-21) |
 | Wide-stance leg press | – |
 | Incline chest press | Incline press |

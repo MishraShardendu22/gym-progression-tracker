@@ -13,7 +13,7 @@ The newest explicit user instruction wins.
 ## 1. Goal and method
 - **Goal:** maximum muscle growth.
 - **Every exercise:** 1 working set to failure with clean technique, then lengthened partials (half reps in the stretched half) until the weight won't move. A 2nd set is optional, only if the user chooses.
-- **Exceptions:** Smith machine squat and barbell RDL stop at technical failure, with no partials.
+- **Exceptions:** Smith machine squat and barbell RDL stop at technical failure, with no partials. Conventional deadlift: 3–6 reps, stop 1 rep before failure.
 - **Tempo:** lower each rep in 2–3 s, with a short pause in the stretch.
 - **Load selection:** use the heaviest practical load that allows at least 10 clean reps. For next time:
   - above 10 reps: smallest practical increase;

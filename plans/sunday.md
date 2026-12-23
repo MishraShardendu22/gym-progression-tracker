@@ -2,13 +2,13 @@
 
 **1. Warm-up:** seated knee raises. First thing: 3–5 min of easy reps until you feel warm. Not to failure.
 
-**2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat stops at technical failure and the deadlift 1 rep before failure, no partials.
+**2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and RDL stop at technical failure and the conventional deadlift 1 rep before failure, no partials.
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
 | Angled leg press | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Romanian deadlift (barbell) | – | 40 kg × 13, 12 Dec | **42.5 kg** (+2.5: you got 13 reps) | 1 |
 | Leg extension | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
-| Seated leg curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Hip adduction | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Calf raise | 5 | 52.5 kg × 21, 10 Dec | **56.25 kg** (+3.75: you got 21 reps) | 1 |
 | Decline sit-up | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
@@ -16,8 +16,8 @@
 **How to do them**
 
 - **Angled leg press:** Plate-loaded. Lower until the knees are deep, without the lower back lifting off the pad.
+- **Romanian deadlift (barbell):** Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials.
 - **Leg extension:** Lean back if the seat allows. Partials go in the bottom (bent-knee) half.
-- **Seated leg curl:** Leg extension / leg curl combo machine in curl mode. Seated beats lying for hamstring growth (Maeo 2021).
 - **Hip adduction:** Adductor/abductor machine, legs squeezing in. Open as wide as is comfortable.
 - **Calf raise:** Knees straight, pause 2 s in the bottom stretch. Partials in the bottom half (Kassiano 2023).
 - **Decline sit-up:** Harco decline bench; hold a plate on the chest once you pass 20 reps.

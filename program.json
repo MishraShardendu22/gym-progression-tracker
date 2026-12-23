@@ -78,7 +78,7 @@
         "Cable face pull",
         "Bayesian cable curl",
         "EZ-bar skull crusher",
-        "Hammer curl"
+        "Preacher curl"
       ],
       "daily_block": true,
       "neck": false,
@@ -88,8 +88,8 @@
       "name": "Legs B",
       "exercises": [
         "Angled leg press",
+        "Romanian deadlift (barbell)",
         "Leg extension",
-        "Seated leg curl",
         "Hip adduction",
         "Calf raise",
         "Decline sit-up"
@@ -145,7 +145,10 @@
     "smith machine bench": "Smith machine bench press",
     "conventional deadlift": "Conventional deadlift",
     "conventional": "Conventional deadlift",
-    "dl": "Conventional deadlift"
+    "dl": "Conventional deadlift",
+    "preacher": "Preacher curl",
+    "preacher curls": "Preacher curl",
+    "dumbbell preacher curl": "Preacher curl"
   },
   "alias_prefixes": {
     "lat pulldown": "Lat pulldown",
@@ -181,10 +184,11 @@
     "Cable face pull": "Rope at face height, pull to the forehead, elbows high.",
     "Bayesian cable curl": "Low pulley behind you, step forward so the arm is pulled behind the body.",
     "EZ-bar skull crusher": "Lower the bar behind the head, not to the forehead.",
-    "Hammer curl": "Dumbbells, palms facing each other.",
     "Angled leg press": "Plate-loaded. Lower until the knees are deep, without the lower back lifting off the pad.",
     "Hip adduction": "Adductor/abductor machine, legs squeezing in. Open as wide as is comfortable.",
-    "Decline sit-up": "Harco decline bench; hold a plate on the chest once you pass 20 reps."
+    "Decline sit-up": "Harco decline bench; hold a plate on the chest once you pass 20 reps.",
+    "Preacher curl": "One dumbbell at a time, upper arm flat on the back of the incline bench (or a preacher bench). Lower until the arm is almost straight, no bouncing at the bottom. Report the weight per dumbbell.",
+    "Romanian deadlift (barbell)": "Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials."
   },
   "extra_sets": {},
   "latest_review": "reviews/2026-12-21.md",

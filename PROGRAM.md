@@ -1,6 +1,6 @@
 # Training Program
 
-Program version 2026-12-21. **Week starts Monday.** Time zone Asia/Kolkata. Machine copy: [program.json](program.json).
+Program version 2026-12-24. **Week starts Monday.** Time zone Asia/Kolkata. Machine copy: [program.json](program.json).
 
 Six training days, **Wednesday is the only rest day**. Every muscle is trained twice a week, and muscles that work together are never trained on back-to-back days in a way that tires the next session.
 
@@ -9,7 +9,7 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 - **Load:** the heaviest load that allows 10+ clean reps.
 - **Lowering:** each rep goes down in 2–3 s, with a short pause in the stretch.
 - **Failure and partials:** go to failure, then keep doing half reps in the stretched half of the movement until you can't move the weight. This is called lengthened partials. Training at long muscle lengths grows muscle at least as well as full range alone (Wolf 2023 meta-analysis; Pedrosa 2022 leg extension; Kassiano 2023 calves).
-- **Exceptions:** Smith machine squat and barbell RDL stop at technical failure, with no partials.
+- **Exceptions:** Smith machine squat and barbell RDL stop at technical failure, with no partials. Conventional deadlift is 1 heavy set of 3–6 reps, stopping 1 rep before failure.
 - **Warm-up:** seated knee raises only, enough to feel warm. No warm-up sets.
 - Never move a missed workout to another day.
 
@@ -20,10 +20,10 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 | **Mon** | Chest + Back A | Incline dumbbell press · Cable crossover fly · Lat pulldown · Chest-supported low row · Straight-arm cable pulldown |
 | **Tue** | Shoulders + Arms A | Shoulder press · Cable lateral raise · Rear-delt fly · Incline dumbbell curl · Overhead cable triceps extension |
 | **Wed** | **Rest** | Nothing |
-| **Thu** | Legs A + neck | Smith machine squat · Seated leg curl · Leg extension · Romanian deadlift (barbell) · Calf raise · Plate-loaded ab crunch |
-| **Fri** | Chest + Back B | Flat chest press · Pectoral fly · Pull-ups · Seated cable row · Straight-arm cable pulldown |
-| **Sat** | Shoulders + Arms B | Cable lateral raise · Cable face pull · Bayesian cable curl · EZ-bar skull crusher · Hammer curl |
-| **Sun** | Legs B + neck | Angled leg press · Leg extension · Seated leg curl · Hip adduction · Calf raise · Decline sit-up |
+| **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Calf raise · Plate-loaded ab crunch |
+| **Fri** | Chest + Back B | Smith machine bench press · Pectoral fly · Pull-ups · Seated cable row · Straight-arm cable pulldown |
+| **Sat** | Shoulders + Arms B | Cable lateral raise · Cable face pull · Bayesian cable curl · EZ-bar skull crusher · Preacher curl |
+| **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Calf raise · Decline sit-up |
 
 ## Every training day (Mon, Tue, Thu–Sun), in this order
 1. **Warm-up:** seated knee raises, 3–5 min, not to failure.
@@ -43,34 +43,34 @@ Every pick loads the muscle hard in its stretched position, which research links
 
 | Muscle | Exercises | Reason |
 |---|---|---|
-| Chest | Incline DB press, cable crossover fly, flat chest press, pec fly | Presses for load; flies with a deep stretch. Incline covers the upper chest. |
+| Chest | Incline DB press, cable crossover fly, Smith machine bench press, pec fly | Presses for load; flies with a deep stretch. Incline covers the upper chest. |
 | Back | Lat pulldown, pull-ups, chest-supported low row, seated cable row, straight-arm pulldown | Vertical and horizontal pulls. The chest pad on the low row removes lower-back fatigue, so the set ends when the back fails. The straight-arm pulldown trains the lats at full stretch without biceps limiting it. |
-| Side and rear delts | Cable lateral raise ×2, rear-delt fly, face pull | Cable behind the body keeps tension at the bottom. Front delts already get work from every press. |
-| Biceps | Incline DB curl, Bayesian cable curl, hammer curl | The first two put the arm behind the body, stretching the long head. Hammer curls add brachialis and forearm. |
+| Side and rear delts | Cable lateral raise ×2, rear-delt fly, face pull | Cable and dumbbell lateral raises grow the side delts about equally (Larsen 2025). Front delts already get work from every press. |
+| Biceps | Incline DB curl, Bayesian cable curl, preacher curl | Incline curls grew the biceps more; preacher curls grew the brachialis and brachioradialis more (2026 MRI study, PMID 42829982). |
 | Triceps | Overhead cable extension, EZ-bar skull crusher (behind the head) | Overhead extensions grew the triceps about 40% more than pushdowns (Maeo 2023). |
 | Quads | Smith squat, angled leg press, leg extension ×2 | Deep squats grow quads, glutes and adductors more than half squats (Kubo 2019). Leg extension isolates the quads. |
-| Hamstrings | Seated leg curl ×2, barbell RDL | Seated curls grew hamstrings more than lying curls, 14% vs 9% (Maeo 2021). RDL trains them stretched at the hip. |
-| Glutes, adductors | Squat, leg press, RDL, hip adduction | The adductors are a large part of the thigh and only get trained hard with deep squats or the machine. |
+| Hamstrings | Seated leg curl (Thu), barbell RDL (Sun) | Seated curls grew hamstrings more than lying curls, 14% vs 9% (Maeo 2021). Stiff-leg deadlifts mainly grew the semimembranosus, knee-flexion (Nordic) work the semitendinosus (PMID 40586278), so both stay. |
+| Glutes, adductors | Squat, leg press, conventional deadlift, RDL, hip adduction | The adductors are a large part of the thigh and only get trained hard with deep squats or the machine. |
 | Calves | Calf raise, knees straight, ×2 | Straight knees stretch the gastrocnemius. Lengthened partials grew it more than full range (Kassiano 2023). |
 | Abs | Daily knee raises, ab crunch machine, decline sit-up | — |
 
 ## Why this order
 - **Arms (Tue, Sat) are always followed by rest or legs,** so biceps and triceps are fresh for chest and back days.
 - **Chest and back come 72+ hours apart** (Mon → Fri), and so do shoulders and arms (Tue → Sat) and legs (Thu → Sun).
-- **The heaviest leg day (Thu, squat and RDL) comes right after Wednesday's rest.**
+- **The heaviest leg day (Thu, squat and deadlift) comes right after Wednesday's rest.**
 - **About weekly volume:** with 1 set, each muscle gets about 4–6 hard sets a week. More weekly sets grow more muscle (Schoenfeld 2017). 1 set gives the most growth per minute, and lengthened partials add stimulus to it. If progress stalls for 3+ weeks, add the optional 2nd set on lagging muscles first.
 
 ## Equipment (Bengaluru gym, confirmed 2026-12-20)
 | Equipment | Exercises | Setting |
 |---|---|---:|
-| Combined press machine | Flat chest press / shoulder press | 3 / 5 |
+| Combined press machine | Shoulder press | 5 |
 | Pec fly machine | Pectoral fly; rear-delt fly (reversed) | 5 / not recorded |
-| Adjustable bench + dumbbells (up to ~30 kg) | Incline DB press, incline DB curl, hammer curl | – |
+| Adjustable bench + dumbbells (up to ~30 kg) | Incline DB press, incline DB curl, preacher curl | – |
 | Dual cable crossover with pull-up bar | Cable crossover fly, cable lateral raise, overhead triceps extension, Bayesian curl, face pull, straight-arm pulldown, pull-ups | – |
 | Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
 | Plate-loaded low row (chest pad) | Chest-supported low row | – |
-| Smith machine | Smith machine squat | – |
-| Barbells, EZ-curl bars | Barbell RDL, EZ-bar skull crusher | – |
+| Smith machine | Smith machine squat, Smith machine bench press | – |
+| Barbells, EZ-curl bars | Conventional deadlift, barbell RDL, EZ-bar skull crusher | – |
 | Leg extension / leg curl combo | Leg extension, seated leg curl | not recorded |
 | Plate-loaded angled leg press | Angled leg press | – |
 | Leg press / calf machine | Calf raise | 5 |
@@ -79,4 +79,4 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Decline sit-up bench | Decline sit-up | – |
 | Also available, not scheduled | 45° back extension, single cable column, sandbags, Swiss balls | – |
 
-Old exercises no longer scheduled are kept in the log and on the site: conventional deadlift, dumbbell RDL, wide-stance leg press, back extension, abdominal crunch (old machine), biceps curl and triceps (old machine), incline chest press, standing side leg raise and farmer's carry.
+Old exercises no longer scheduled are kept in the log and on the site: flat chest press, dumbbell RDL, wide-stance leg press, back extension, abdominal crunch (old machine), biceps curl and triceps (old machine), incline chest press, standing side leg raise and farmer's carry.
