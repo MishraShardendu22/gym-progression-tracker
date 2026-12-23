@@ -6,12 +6,12 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Smith machine squat | – | 20 kg × 2, 30 kg × 1, 15 Dec | **20 kg** (last time was heavy singles; this load is for 10+ reps) | 1 |
-| Conventional deadlift | – | 60 kg × 2, 70 kg × 1, 15 Dec | **57.5 kg** (last time was heavy singles; this load is for 3–6 reps, stop 1 short of failure) | 1 |
+| Smith machine squat | – | 30 kg × ?, 20 Dec | **20 kg** (last time was heavy singles; this load is for 10+ reps) | 1 |
+| Conventional deadlift | – | 80 kg × ?, 20 Dec | **67.5 kg** (from your 80 kg best; this load is for 3–6 reps, stop 1 short of failure) | 1 |
 | Seated leg curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Leg extension | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Calf raise | 5 | 52.5 kg × 21, 10 Dec | **56.25 kg** (+3.75: you got 21 reps) | 1 |
-| Plate-loaded ab crunch | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Plate-loaded ab crunch | – | 6.25 kg × ?, 20 Dec | **6.25 kg** (reps not reported last time: aim for 10+, go lighter next time if under 8) | 1 |
 
 **How to do them**
 

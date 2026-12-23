@@ -351,6 +351,11 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-17,Thursday,Incline chest press,4,working,1,30,machine stack,8,,
 2026-12-17,Thursday,Triceps,5,working,1,41.25,machine stack,5,,Reported as 37.5 + 3.75 kg.
 2026-12-17,Thursday,Cable lateral raise,,working,1,,unspecified,10,,Load not reported.
+2026-12-20,Sunday,Smith machine squat,,working,1,30,unspecified,,,User-reported PR; reps not reported. Date from the user's chat screenshot (52.4 kg body weight = 20 Dec).
+2026-12-20,Sunday,Plate-loaded ab crunch,,working,1,6.25,total,,,User-reported PR; reps not reported. Date from the user's chat screenshot (52.4 kg body weight = 20 Dec).
+2026-12-20,Sunday,Conventional deadlift,,working,1,80,unspecified,,,User-reported PR; reps not reported. Date from the user's chat screenshot (52.4 kg body weight = 20 Dec).
+2026-12-20,Sunday,Smith machine bench press,,working,1,35,unspecified,,,User-reported PR; reps not reported. Date from the user's chat screenshot (52.4 kg body weight = 20 Dec).
+2026-12-20,Sunday,Angled leg press,,working,1,55,total,,,User-reported PR; reps not reported. Date from the user's chat screenshot (52.4 kg body weight = 20 Dec).
 2026-12-22,Tuesday,Seated knee raises,,warm-up,1,bodyweight,bodyweight,46,,
 2026-12-22,Tuesday,Shoulder press,5,working,1,30,machine stack,9,,
 2026-12-22,Tuesday,Cable lateral raise,,working,1,2.5,per hand,8,,No assistance reported.
@@ -362,3 +367,4 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-22,Tuesday,Rear-delt fly,,working,2,37.5,machine stack,5,,Pec-fly machine reversed; setting not reported.
 2026-12-22,Tuesday,Incline dumbbell curl,,working,2,10,per dumbbell,5,,
 2026-12-22,Tuesday,Overhead cable triceps extension,,working,2,12.5,machine stack,20,,
+2026-12-22,Tuesday,Overhead cable triceps extension,,working,3,15,machine stack,,,User-reported PR on 2026-12-24; reps not reported and exact day not stated; filed under the latest session of this exercise.

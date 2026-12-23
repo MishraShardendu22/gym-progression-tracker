@@ -87,7 +87,7 @@ HEAVY = {"Conventional deadlift": (3, 6)}
 
 
 def next_load(ex: str, sets: list[dict]) -> str:
-    loaded = [(num(r["load_kg"]), int(num(r["reps"]) or 0), r["load_basis"]) for r in sets if num(r["load_kg"]) is not None]
+    loaded = [(num(r["load_kg"]), int(num(r["reps"]) or 0), r["load_basis"]) for r in sets if num(r["load_kg"]) is not None and r["reps"]]
     if not loaded:
         return "Max clean reps"
     top = max(l for l, _, _ in loaded)
@@ -113,6 +113,21 @@ def next_load(ex: str, sets: list[dict]) -> str:
     return f"**{kg(max(top - step, 0))} {unit}** (−{kg(step)}: only {reps_at_top} rep{'s' if reps_at_top != 1 else ''} last time)"
 
 
+def load_without_reps(ex: str, rows: list[dict], sets: list[dict]) -> str:
+    """The last session has loads but no reps: use the last session with reps, else repeat the load."""
+    top = max((num(r["load_kg"]) or 0 for r in sets), default=0)
+    if ex in HEAVY and top:
+        lo, hi = HEAVY[ex]
+        start = math.floor(top * 0.85 / 2.5) * 2.5
+        return f"**{kg(start)} kg** (from your {kg(top)} kg best; this load is for {lo}–{hi} reps, stop 1 short of failure)"
+    known = [r for r in rows if r["reps"] and num(r["load_kg"])]
+    if known:
+        return next_load(ex, last_session(known)[1])
+    if top:
+        return f"**{kg(top)} kg** (reps not reported last time: aim for 10+, go lighter next time if under 8)"
+    return next_load(ex, sets)
+
+
 def exercise_row(ex: str, log: dict[str, list[dict]], settings: dict[str, str], daily: bool = False) -> str:
     rows = log.get(ex, [])
     setting = settings.get(ex, "–")
@@ -134,7 +149,7 @@ def exercise_row(ex: str, log: dict[str, list[dict]], settings: dict[str, str], 
         load = max(num(r["load_kg"]) or 0 for r in sets)
         target = f"**{kg(load)} kg, 1 set to failure**"
     else:
-        target = next_load(ex, sets)
+        target = next_load(ex, sets) if any(r["reps"] for r in sets) else load_without_reps(ex, rows, sets)
     return f"| {ex} | {setting} | {last} | {target} | {SETS.get(ex, 1)} |"
 
 

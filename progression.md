@@ -419,3 +419,8 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - **Sat:** preacher curl replaces hammer curl (user confirmed). No growth study found for hammer curls; preacher curls grew the brachialis and brachioradialis more than incline curls (PMID 42829982).
 - **Sun:** barbell RDL replaces the second seated leg curl (user confirmed). Seated leg curl stays on Thursday. This corrects the 2026-12-22 note that leg curls alone cover the hamstrings: hip-hinge and knee-flexion work grow different hamstring muscles (PMID 40586278).
 - `PROGRAM.md` and `EXERCISES.md` now also show the 2026-12-22 swaps (Smith bench, conventional deadlift).
+
+## Confirmed update: 2026-12-24 (user-reported PRs from past days)
+- Filed under 2026-12-20: Smith machine squat 30 kg, plate-loaded ab crunch 6.25 kg, conventional deadlift 80 kg (previous best 70 kg), Smith machine bench press 35 kg, angled leg press 55 kg.
+- Overhead cable triceps extension 15 kg (previous 12.5 kg x 20), exact day not stated; filed under 2026-12-22.
+- Reps were not reported for any of them. The user calls them PRs, so `personal-records.csv` lists them with empty reps. Fill in reps if the user gives them; do not infer.

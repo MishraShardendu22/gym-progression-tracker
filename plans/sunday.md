@@ -6,7 +6,7 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Angled leg press | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Angled leg press | – | 55 kg × ?, 20 Dec | **55 kg** (reps not reported last time: aim for 10+, go lighter next time if under 8) | 1 |
 | Romanian deadlift (barbell) | – | 40 kg × 13, 12 Dec | **42.5 kg** (+2.5: you got 13 reps) | 1 |
 | Leg extension | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Hip adduction | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
