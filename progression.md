@@ -424,3 +424,6 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Filed under 2026-12-20: Smith machine squat 30 kg, plate-loaded ab crunch 6.25 kg, conventional deadlift 80 kg (previous best 70 kg), Smith machine bench press 35 kg, angled leg press 55 kg.
 - Overhead cable triceps extension 15 kg (previous 12.5 kg x 20), exact day not stated; filed under 2026-12-22.
 - Reps were not reported for any of them. The user calls them PRs, so `personal-records.csv` lists them with empty reps. Fill in reps if the user gives them; do not infer.
+
+## Correction: 2026-12-25
+- Overhead cable triceps extension 15 kg belongs to 2026-12-20 with the other user-reported lifts, not 2026-12-22 (user confirmed). Reps still not reported.

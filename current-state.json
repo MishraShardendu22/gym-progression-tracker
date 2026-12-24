@@ -394,15 +394,9 @@
           "reps": 20,
           "date": "2026-12-22",
           "load_basis": "machine stack"
-        },
-        {
-          "load_kg": 15,
-          "reps": null,
-          "date": "2026-12-22",
-          "load_basis": "machine stack"
         }
       ],
-      "status": "2026-12-22: 10 kg machine stack × 12 and 12.5 kg × 20, two working sets. New qualifying load PR: 12.5 kg × 20. 15 kg user-reported PR on 2026-12-24; reps and exact day not reported."
+      "status": "2026-12-22: 10 kg machine stack × 12 and 12.5 kg × 20, two working sets. New qualifying load PR: 12.5 kg × 20. 2026-12-20: 15 kg user-reported PR, reps not reported."
     },
     "reverse_wrist_curl": {
       "latest_sets": [
