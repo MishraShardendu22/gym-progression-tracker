@@ -6,11 +6,11 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Angled leg press | – | 55 kg × ?, 20 Dec | **55 kg** (reps not reported last time: aim for 10+, go lighter next time if under 8) | 1 |
+| Angled leg press | – | 40 kg × 6, 55 kg × 10, 24 Dec | **55 kg** (same: aim for 10+) | 1 |
 | Romanian deadlift (barbell) | – | 40 kg × 13, 12 Dec | **42.5 kg** (+2.5: you got 13 reps) | 1 |
-| Leg extension | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Leg extension | – | 55 kg × 17, 24 Dec | **58.75 kg** (+3.75: you got 17 reps) | 1 |
 | Hip adduction | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
-| Calf raise | 5 | 52.5 kg × 21, 10 Dec | **56.25 kg** (+3.75: you got 21 reps) | 1 |
+| Calf raise | 5 | 40 kg × 10, 50 kg × 11, 24 Dec | **53.75 kg** (+3.75: you got 11 reps) | 1 |
 | Decline sit-up | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 
 **How to do them**
@@ -36,4 +36,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-22) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-24) by scripts/build_plans.py. Do not edit by hand.</sub>
