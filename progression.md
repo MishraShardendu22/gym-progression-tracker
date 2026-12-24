@@ -440,3 +440,12 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 ## PR index correction: 2026-12-25
 - Validation found two rows for `wide_stance_leg_press` in personal-records.csv. Retained the higher, later 78.75 kg × 10 record and removed the stale 75 kg × 23 duplicate so the PR index has one row per exercise.
 
+## Confirmed update: 2026-12-21 Monday
+- Seated knee raises: bodyweight × 46 as warm-up; existing 100-rep benchmark retained.
+- Shoulder press setting 5: 30 kg × 9, one working set; below the 10-rep load-PR threshold. Existing 26.25 kg × 10 load PR retained.
+- Cable lateral raise: 2.5 kg per hand × 8 without assistance, then 2.5 kg × 15. Existing 5 kg per hand benchmark retained.
+- Rear-delt fly: 33.75 kg × 10, then 37.5 kg × 5. First set matches the existing qualifying load PR; second set does not qualify.
+- Incline dumbbell curl: 7.5 kg per dumbbell × 10, then 10 kg × 5.
+- Overhead cable triceps extension: 10 kg machine stack × 12, then 12.5 kg × 20. Existing user-reported 15 kg PR from 2026-12-20 remains the highest reported load; reps for that PR were not supplied.
+- Reverse wrist curl: 7.5 kg × 15, one working set.
+- Skipping and shadowboxing were not reported. No completion inferred.
