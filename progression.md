@@ -449,3 +449,7 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Overhead cable triceps extension: 10 kg machine stack × 12, then 12.5 kg × 20. Existing user-reported 15 kg PR from 2026-12-20 remains the highest reported load; reps for that PR were not supplied.
 - Reverse wrist curl: 7.5 kg × 15, one working set.
 - Skipping and shadowboxing were not reported. No completion inferred.
+
+## Correction: 2026-12-25 (date of the user-reported lifts)
+- The user confirmed they trained on Wednesday 2026-12-23. Smith machine squat 30 kg, plate-loaded ab crunch 6.25 kg, conventional deadlift 80 kg, Smith machine bench press 35 kg, angled leg press 55 kg and overhead cable triceps extension 15 kg move from 2026-12-20 to 2026-12-23. Reps still not reported.
+- One-off: Wednesday stays the scheduled rest day.

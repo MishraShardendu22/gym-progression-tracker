@@ -6,7 +6,7 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Smith machine bench press | – | 35 kg × ?, 20 Dec | **35 kg** (reps not reported last time: aim for 10+, go lighter next time if under 8) | 1 |
+| Smith machine bench press | – | 35 kg × ?, 23 Dec | **35 kg** (reps not reported last time: aim for 10+, go lighter next time if under 8) | 1 |
 | Pectoral fly | 5 | 48.75 kg × 9, 17 Dec | **48.75 kg** (same: aim for 10+) | 1 |
 | Pull-ups | – | BW × 2, 17 Dec | **max clean reps** (best 7) | 1 |
 | Seated cable row | – | 60 kg × 6, 14 Dec | **56.25 kg** (−3.75: only 6 reps last time) | 1 |
