@@ -368,3 +368,12 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-22,Tuesday,Rear-delt fly,,working,2,37.5,machine stack,5,,Pec-fly machine reversed; setting not reported.
 2026-12-22,Tuesday,Incline dumbbell curl,,working,2,10,per dumbbell,5,,
 2026-12-22,Tuesday,Overhead cable triceps extension,,working,2,12.5,machine stack,20,,
+2026-12-24,Thursday,Smith machine squat,,working,1,30,total,10,,
+2026-12-24,Thursday,Smith machine squat,,working,2,45,total,1,,User-reported maximum single.
+2026-12-24,Thursday,Calf raise,5,working,1,40,machine stack,10,,
+2026-12-24,Thursday,Calf raise,5,working,2,50,machine stack,11,,
+2026-12-24,Thursday,Angled leg press,,working,1,40,total,6,,"User noted Harco angle-dependent effective load; angle and machine geometry were not supplied, so the reported 40 kg is not recalculated."
+2026-12-24,Thursday,Angled leg press,,working,2,55,total,10,,
+2026-12-24,Thursday,Seated leg curl,,working,1,80,machine stack,15,,
+2026-12-24,Thursday,Plate-loaded ab crunch,,working,1,7.5,total,5,,User described the movement as abdominal oblique crunch; catalogue canonical name used.
+2026-12-24,Thursday,Leg extension,,working,1,55,machine stack,17,,

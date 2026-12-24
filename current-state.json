@@ -195,12 +195,17 @@
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 52.5,
-          "reps": 21,
-          "date": "2026-12-10"
+          "load_kg": 40,
+          "reps": 10,
+          "date": "2026-12-24"
+        },
+        {
+          "load_kg": 50,
+          "reps": 11,
+          "date": "2026-12-24"
         }
       ],
-      "status": "2026-12-10: 52.5 kg x 21, one reported set. Existing rep PR 52.5 kg x 29 retained."
+      "status": "2026-12-24: setting 5, 40 kg × 10 and 50 kg × 11. Existing 52.5 kg benchmark retained."
     },
     "cable_lateral_raise": {
       "load_kg_per_hand": 2.5,
@@ -359,12 +364,18 @@
       "latest_sets": [
         {
           "load_kg": 30,
-          "reps": null,
-          "date": "2026-12-20",
-          "load_basis": "unspecified"
+          "reps": 10,
+          "date": "2026-12-24",
+          "load_basis": "total"
+        },
+        {
+          "load_kg": 45,
+          "reps": 1,
+          "date": "2026-12-24",
+          "load_basis": "total"
         }
       ],
-      "status": "2026-12-20: Smith machine squat 30 kg, user-reported PR; reps not reported."
+      "status": "2026-12-24: Smith machine squat 30 kg × 10 and 45 kg × 1. Failure status was not reported; no qualifying load PR inferred."
     },
     "incline_dumbbell_curl": {
       "latest_sets": [
@@ -412,13 +423,13 @@
     "plate_loaded_ab_crunch": {
       "latest_sets": [
         {
-          "load_kg": 6.25,
-          "reps": null,
-          "date": "2026-12-20",
+          "load_kg": 7.5,
+          "reps": 5,
+          "date": "2026-12-24",
           "load_basis": "total"
         }
       ],
-      "status": "2026-12-20: Plate-loaded ab crunch 6.25 kg, user-reported PR; reps not reported."
+      "status": "2026-12-24: 7.5 kg total × 5. User described this as abdominal oblique crunch; catalogue canonical name used. Failure status not reported."
     },
     "smith_machine_bench_press": {
       "latest_sets": [
@@ -434,13 +445,41 @@
     "angled_leg_press": {
       "latest_sets": [
         {
+          "load_kg": 40,
+          "reps": 6,
+          "date": "2026-12-24",
+          "load_basis": "total"
+        },
+        {
           "load_kg": 55,
-          "reps": null,
-          "date": "2026-12-20",
+          "reps": 10,
+          "date": "2026-12-24",
           "load_basis": "total"
         }
       ],
-      "status": "2026-12-20: Angled leg press 55 kg, user-reported PR; reps not reported."
+      "status": "2026-12-24: 40 kg × 6 and 55 kg × 10. Angle-dependent effective load was noted, but angle and machine geometry were not supplied, so no conversion was calculated. Failure status not reported."
+    },
+    "seated_leg_curl": {
+      "latest_sets": [
+        {
+          "load_kg": 80,
+          "reps": 15,
+          "date": "2026-12-24",
+          "load_basis": "machine stack"
+        }
+      ],
+      "status": "2026-12-24: 80 kg machine stack × 15. Machine setting and failure status not reported."
+    },
+    "leg_extension": {
+      "latest_sets": [
+        {
+          "load_kg": 55,
+          "reps": 17,
+          "date": "2026-12-24",
+          "load_basis": "machine stack"
+        }
+      ],
+      "status": "2026-12-24: 55 kg machine stack × 17. Machine setting and failure status not reported."
     }
   },
   "data_quality_notes": [
@@ -484,7 +523,7 @@
   "daily_coaching_protocol": [
     "Follow agent.md. Week starts Monday. Wednesday is a complete rest day. Every other day: knee-raise warm-up, lifting, skipping, shadowboxing, forearms. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-22.md",
+  "latest_session_reference": "sessions/2026-12-24.md",
   "week_start_day": "Monday",
   "active_phase": {
     "name": "Chest+Back / Shoulders+Arms / Legs ×2, 1 set to failure + lengthened partials, Wednesday rest",

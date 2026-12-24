@@ -427,3 +427,16 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 
 ## Correction: 2026-12-25
 - Overhead cable triceps extension 15 kg belongs to 2026-12-20 with the other user-reported lifts, not 2026-12-22 (user confirmed). Reps still not reported.
+
+## Confirmed update: 2026-12-24 Thursday
+- Smith machine squat: 30 kg × 10 and 45 kg × 1. The 45 kg single does not meet the 10-rep load-PR criterion. Failure status was not reported; no qualifying PR inferred.
+- Calf raise setting 5: 40 kg × 10 and 50 kg × 11. Existing 52.5 kg benchmark retained.
+- Angled leg press: 40 kg × 6 and 55 kg × 10. The user noted angle-dependent effective load for the 40 kg set; angle and machine geometry were not supplied, so no conversion was calculated. Failure status was not reported; no qualifying PR inferred.
+- Seated leg curl: 80 kg machine stack × 15. Machine setting and failure status not reported.
+- Plate-loaded ab crunch: 7.5 kg total × 5. User described the movement as abdominal oblique crunch; catalogue canonical name used.
+- Leg extension: 55 kg machine stack × 17. Machine setting and failure status not reported.
+- Seated knee raises, wrist curls, skipping, shadowboxing and neck isometrics were not reported; no completion inferred.
+
+## PR index correction: 2026-12-25
+- Validation found two rows for `wide_stance_leg_press` in personal-records.csv. Retained the higher, later 78.75 kg × 10 record and removed the stale 75 kg × 23 duplicate so the PR index has one row per exercise.
+
