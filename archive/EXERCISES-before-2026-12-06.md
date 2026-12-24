@@ -1,8 +1,8 @@
 # Exercise Reference and Performance
 
-The machine inventory below is confirmed for the user's current Bengaluru gym. This file describes equipment and latest performance references. The single current PR/best benchmark per exercise is maintained in `personal-records.csv`; full set history remains in `workout-log.csv`. Machine setting and machine load are separate values.
+The machine inventory below is confirmed for the user's current gym. This file describes equipment and latest performance references. The single current PR/best benchmark per exercise is maintained in `personal-records.csv`; full set history remains in `workout-log.csv`. Machine setting and machine load are separate values.
 
-## Confirmed Bengaluru equipment
+## Confirmed current-gym equipment
 
 - Combined press machine: chest press setting 3, incline press setting 4, shoulder press setting 5.
 - Combined leg press/calf raise machine: setting 5 for both.
@@ -42,7 +42,7 @@ See [`personal-records.csv`](personal-records.csv) for the current PR/best bench
 | Side-lying hip abduction | N/A | 15 kg per leg × 30 per leg | Latest session 2026-11-26; historical best remains 20 kg per leg × 30. |
 | Dumbbell Romanian deadlift | N/A | 15 kg per dumbbell × 10 (30 kg total) | Latest session 2026-11-24: 12.5 kg per dumbbell × 10, then 15 kg per dumbbell × 10. |
 | Seated knee raises | N/A | Bodyweight × 75 | Latest session 2026-11-26. During the active no-rest phase, every day including Wednesday. |
-| Farmer's carry | N/A | 20 kg each hand × 3 rounds | Latest Bengaluru session 2026-11-24: walking to and fro inside the gym. |
+| Farmer's carry | N/A | 20 kg each hand × 3 rounds | Latest current-gym session 2026-11-24: walking to and fro inside the gym. |
 | Pull-ups | N/A | Bodyweight × 6 max reps | Latest report 2026-11-26; set/attempt count not specified. New rep PR. |
 
 
@@ -50,16 +50,16 @@ See [`personal-records.csv`](personal-records.csv) for the current PR/best bench
 
 | Machine / movement | Setting | Availability |
 |---|---:|---|
-| Chest press | 3 | Bengaluru, combined press machine |
-| Incline press | 4 | Bengaluru, combined press machine |
-| Shoulder press | 5 | Bengaluru, combined press machine |
-| Leg press | 5 | Bengaluru, combined leg press/calf machine |
+| Chest press | 3 | Current gym, combined press machine |
+| Incline press | 4 | Current gym, combined press machine |
+| Shoulder press | 5 | Current gym, combined press machine |
+| Leg press | 5 | Current gym, combined leg press/calf machine |
 | Calf raise | 5 | Same machine as leg press |
-| Lat pulldown / seated row | Not recorded | Bengaluru, combined machine |
-| Abdominal machine | 7 | Bengaluru |
-| Back extension | 1 | Bengaluru |
-| Biceps / triceps | 5 | Bengaluru, combined machine |
-| Pectoral fly | 5 | Bengaluru |
+| Lat pulldown / seated row | Not recorded | Current gym, combined machine |
+| Abdominal machine | 7 | Current gym |
+| Back extension | 1 | Current gym |
+| Biceps / triceps | 5 | Current gym, combined machine |
+| Pectoral fly | 5 | Current gym |
 | Cable machine | N/A | Lateral raises and pulls only |
 
 ## Current fixed performance references

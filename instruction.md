@@ -1,6 +1,6 @@
 # Training Instructions
 
-Standing rules last changed 2026-12-21. Time zone Asia/Kolkata. **Week starts Monday.** Gym: Bengaluru.
+Standing rules last changed 2026-12-21. Time zone Asia/Kolkata. **Week starts Monday.** Gym: see the equipment list in PROGRAM.md.
 
 Follow the exact split in PROGRAM.md (machine copy: program.json). Today's workout is pre-built in plans/<weekday>.md. Make no substitutions, additions or frequency changes unless the user explicitly asks.
 

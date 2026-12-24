@@ -15,9 +15,9 @@ The canonical rules are in [instruction.md](instruction.md). In brief:
 - Pull-ups are daily max-rep bodyweight work; latest report: 4 reps.
 - Carry each new confirmed load and rep target forward. Maintain one current PR/best benchmark row per exercise in `personal-records.csv`, updating that row in place. Do not infer estimated 1RM. `workout-log.csv` retains every historical set.
 
-## Confirmed Bengaluru equipment
+## Confirmed current-gym equipment
 
-The current Bengaluru inventory is confirmed in [PROGRAM.md](PROGRAM.md) and [instruction.md](instruction.md): combined chest/incline/shoulder press (settings 3/4/5); combined leg press/calf raise (setting 5); combined lat pulldown/seated row; abdominal machine (setting 7); back extension (setting 1); combined biceps/triceps (setting 5); Pectoral fly (setting 5); cable machine used for lateral raises and pulls; dumbbells for RDL; pull-up station. Seated/lying hamstring curl is unavailable. Do not classify the confirmed machines as Kanpur-only.
+The current-gym inventory is confirmed in [PROGRAM.md](PROGRAM.md) and [instruction.md](instruction.md): combined chest/incline/shoulder press (settings 3/4/5); combined leg press/calf raise (setting 5); combined lat pulldown/seated row; abdominal machine (setting 7); back extension (setting 1); combined biceps/triceps (setting 5); Pectoral fly (setting 5); cable machine used for lateral raises and pulls; dumbbells for RDL; pull-up station. Seated/lying hamstring curl is unavailable. Do not classify the confirmed machines as previous-gym-only.
 
 ## Automatic carry-forward
 
@@ -34,7 +34,7 @@ The current Bengaluru inventory is confirmed in [PROGRAM.md](PROGRAM.md) and [in
 2. Lateral raise equipment/load convention remains unspecified.
 3. Side-lying leg-raise reps on 2026-11-24 may be per leg or total; not confirmed.
 4. Farmer's carry distance/time per round was not supplied on 2026-11-24.
-5. Historical machine availability from Kanpur/previous gyms is not confirmed for Bengaluru.
+5. Historical machine availability from previous gyms is not confirmed for the current gym.
 
 ## Older reconstructed ambiguities from previous gyms
 1. Chest press: user clarified the same weight/reps as incline press, currently represented as 10 kg × 10, but older entries differ.
@@ -53,6 +53,6 @@ The current Bengaluru inventory is confirmed in [PROGRAM.md](PROGRAM.md) and [in
 
 Read `instruction.md`, `agent.md`, `PROGRAM.md`, `EXERCISES.md`, `current-state.json`, `workout-log.csv`, and relevant session notes before coaching. Follow the tool-agnostic workflow in `agent.md`. Determine local date/day in Asia/Kolkata. Apply only dated active-phase exceptions. Never shift the weekly split after a missed day.
 
-Use the complete confirmed Bengaluru equipment inventory in `instruction.md` and `PROGRAM.md`. The only explicitly unavailable listed machine is seated/lying hamstring curl. Warm-up is exactly seated knee raises, Farmer's carries, and side-lying leg raises. Pull-ups are also performed daily as separate max-rep bodyweight work.
+Use the complete confirmed current-gym equipment inventory in `instruction.md` and `PROGRAM.md`. The only explicitly unavailable listed machine is seated/lying hamstring curl. Warm-up is exactly seated knee raises, Farmer's carries, and side-lying leg raises. Pull-ups are also performed daily as separate max-rep bodyweight work.
 
 Follow the user's strength-biased hypertrophy style, failure-based minimum-10-rep method, and 2-or-3-sets-for-all rule. Recommend exact starting loads from latest results. Track load PR and rep PR separately and carry every new confirmed load/rep target forward. Log each set individually and preserve ambiguity. After reported sessions, update the CSV, current state, exercise references, progression notes, and dated session file. Verify GitHub writes before reporting a commit.

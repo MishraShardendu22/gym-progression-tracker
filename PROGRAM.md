@@ -60,7 +60,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 - **The heaviest leg day (Thu, squat and deadlift) comes right after Wednesday's rest.**
 - **About weekly volume:** with 1 set, each muscle gets about 4–6 hard sets a week. More weekly sets grow more muscle (Schoenfeld 2017). 1 set gives the most growth per minute, and lengthened partials add stimulus to it. If progress stalls for 3+ weeks, add the optional 2nd set on lagging muscles first.
 
-## Equipment (Bengaluru gym, confirmed 2026-12-20)
+## Equipment (current gym, confirmed 2026-12-20)
 | Equipment | Exercises | Setting |
 |---|---|---:|
 | Combined press machine | Shoulder press | 5 |

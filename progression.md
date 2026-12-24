@@ -83,17 +83,17 @@ Dated progression decisions and rule changes, oldest first. Current rules: [inst
 
 
 ## Coaching system correction: 2026-11-24
-- User confirms the current gym is in Bengaluru. Historical Kanpur/previous-gym equipment must not be treated as available in Bengaluru.
+- User confirms the current gym is the one they train at now. Historical previous-gym equipment must not be treated as available at the current gym.
 - The warm-up is seated knee raises, Farmer's carries, and side-lying leg raises. No extra warm-up routine by default.
 - User's working sets normally go to failure; 10 reps is a minimum, not a cap.
 - Farmer's carries corrected to 20 kg each hand for 3 rounds. Carry 20 kg each hand forward as the next starting load.
 - Seated knee raise target updated to 75 bodyweight reps on training days except Wednesday.
 - Side-lying leg raise latest load updated to 15 kg × 30; whether reps are per leg or total remains unspecified.
-- Preserve historic machine data, but do not prescribe a machine unless Bengaluru availability is explicitly confirmed.
+- Preserve historic machine data, but do not prescribe a machine unless current-gym availability is explicitly confirmed.
 
 
 ## User confirmation and current-gym corrections: 2026-11-24
-- Full Bengaluru equipment inventory confirmed: combined chest/incline/shoulder press machine with settings 3/4/5; combined leg press/calf raise machine setting 5; combined lat pulldown/seated row machine; abdominal machine setting 7; back extension setting 1; combined biceps/triceps machine setting 5; Pectoral fly setting 5; cable machine used for lateral raises and pulls; dumbbells; pull-up station. These are not Kanpur-only machines. Seated/lying hamstring curl remains unavailable.
+- Full current-gym equipment inventory confirmed: combined chest/incline/shoulder press machine with settings 3/4/5; combined leg press/calf raise machine setting 5; combined lat pulldown/seated row machine; abdominal machine setting 7; back extension setting 1; combined biceps/triceps machine setting 5; Pectoral fly setting 5; cable machine used for lateral raises and pulls; dumbbells; pull-up station. These are not previous-gym-only machines. Seated/lying hamstring curl remains unavailable.
 - RDL load basis: 15 kg per dumbbell, 30 kg total. 2026-11-24 set data corrected accordingly.
 - Lateral raise: 5 kg per hand on the cable machine.
 - Side-lying leg raise: 20 kg per leg × 30 reps per leg. 2026-11-24 record corrected from the earlier ambiguous/wrong entry.
@@ -108,7 +108,7 @@ Dated progression decisions and rule changes, oldest first. Current rules: [inst
 
 
 ## Explicit user correction: 2026-11-24
-- The complete machine inventory above is confirmed in Bengaluru. Do not confuse it with Kanpur equipment. The settings are: chest 3, incline 4, shoulder 5, leg press/calf 5, lat/row combined setting unknown, abs 7, back extension 1, biceps/triceps 5, pectoral fly 5.
+- The complete machine inventory above is confirmed at the current gym. Do not confuse it with previous-gym equipment. The settings are: chest 3, incline 4, shoulder 5, leg press/calf 5, lat/row combined setting unknown, abs 7, back extension 1, biceps/triceps 5, pectoral fly 5.
 - Daily pull-ups are a separate max-rep exercise, including Wednesdays. Latest is 4 bodyweight reps.
 - Side-lying leg raises are 20 kg per leg for 30 reps per leg.
 - Farmer's carry is 20 kg in each hand, 3 rounds on normal training days.
