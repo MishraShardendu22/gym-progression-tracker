@@ -453,3 +453,6 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 ## Correction: 2026-12-25 (date of the user-reported lifts)
 - The user confirmed they trained on Wednesday 2026-12-23. Smith machine squat 30 kg, plate-loaded ab crunch 6.25 kg, conventional deadlift 80 kg, Smith machine bench press 35 kg, angled leg press 55 kg and overhead cable triceps extension 15 kg move from 2026-12-20 to 2026-12-23. Reps still not reported.
 - One-off: Wednesday stays the scheduled rest day.
+
+## Correction: 2026-12-25 (20 Dec restored)
+- The user wanted the six lifts logged on Wednesday 2026-12-23 **as well as** Sunday 2026-12-20, not moved. The 2026-12-20 rows, session file and PR dates are restored as they were; the 2026-12-23 rows stay. This replaces the "move" in the correction above.
