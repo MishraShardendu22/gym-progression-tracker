@@ -10,7 +10,7 @@
 | Cable crossover fly | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Lat pulldown | – | 56.25 kg × 6 (2/2/2), 14 Dec | **52.5 kg** (−3.75: only 6 reps last time) | 1 |
 | Chest-supported low row | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
-| Straight-arm cable pulldown | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Straight-arm cable pulldown | – | 17.6 kg × 8, 25 Dec | **17.6 kg** (same: aim for 10+) | 1 |
 
 **How to do them**
 
@@ -32,4 +32,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-24) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-25) by scripts/build_plans.py. Do not edit by hand.</sub>

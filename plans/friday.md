@@ -6,11 +6,11 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Smith machine bench press | – | 35 kg × ?, 23 Dec | **35 kg** (reps not reported last time: aim for 10+, go lighter next time if under 8) | 1 |
-| Pectoral fly | 5 | 48.75 kg × 9, 17 Dec | **48.75 kg** (same: aim for 10+) | 1 |
-| Pull-ups | – | BW × 2, 17 Dec | **max clean reps** (best 7) | 1 |
+| Smith machine bench press | – | 35 kg × 9, 25 Dec | **35 kg** (same: aim for 10+) | 1 |
+| Pectoral fly | 5 | 48.75 kg × 9, 25 Dec | **48.75 kg** (same: aim for 10+) | 1 |
+| Pull-ups | – | BW × 9, 25 Dec | **max clean reps** (best 9) | 1 |
 | Seated cable row | – | 60 kg × 6, 14 Dec | **56.25 kg** (−3.75: only 6 reps last time) | 1 |
-| Straight-arm cable pulldown | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Straight-arm cable pulldown | – | 17.6 kg × 8, 25 Dec | **17.6 kg** (same: aim for 10+) | 1 |
 
 **How to do them**
 
@@ -28,8 +28,8 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Reverse wrist curl | – | 7.5 kg × 15, 22 Dec | **7.5 kg, 1 set to failure** | 1 |
+| Reverse wrist curl | – | 7.5 kg × 10, 25 Dec | **7.5 kg, 1 set to failure** | 1 |
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-24) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-25) by scripts/build_plans.py. Do not edit by hand.</sub>
