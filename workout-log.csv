@@ -394,3 +394,8 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-24,Thursday,Seated leg curl,,working,1,80,machine stack,15,,
 2026-12-24,Thursday,Plate-loaded ab crunch,,working,1,7.5,total,5,,User described the movement as abdominal oblique crunch; catalogue canonical name used.
 2026-12-24,Thursday,Leg extension,,working,1,55,machine stack,17,,
+2026-12-25,Friday,Smith machine bench press,,working,1,35,total,9,,
+2026-12-25,Friday,Pectoral fly,5,working,1,48.75,machine stack,9,,
+2026-12-25,Friday,Pull-ups,,working,1,,bodyweight,9,,
+2026-12-25,Friday,Straight-arm cable pulldown,,working,1,17.6,machine stack,8,,"User described this as straight-arm cable row; canonical exercise name used."
+2026-12-25,Friday,Reverse wrist curl,,working,1,7.5,unspecified,10,,"10 reps each wrist."
