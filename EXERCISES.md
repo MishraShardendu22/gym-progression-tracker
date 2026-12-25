@@ -11,7 +11,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 
 | Canonical name | Other names | Equipment | Load basis | Scheduled |
 |---|---|---|---|---|
-| Incline dumbbell press | Incline DB press | Adjustable bench + dumbbells | per dumbbell | Mon |
+| Incline Smith machine press | Incline Smith press, incline bench; from 2026-12-28 also a plain "incline press" | Smith machine + adjustable bench at about 30° | total | Mon |
 | Cable crossover fly | Cable fly | Dual cable crossover | per hand | Mon |
 | Lat pulldown | Grip-named rows before 2026-12-11; combo sets before 2026-12-21 | Lat pulldown / row machine | machine stack | Mon |
 | Chest-supported low row | Low row | Plate-loaded low row with chest pad | total | Mon |

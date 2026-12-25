@@ -456,3 +456,7 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 
 ## Correction: 2026-12-25 (20 Dec restored)
 - The user wanted the six lifts logged on Wednesday 2026-12-23 **as well as** Sunday 2026-12-20, not moved. The 2026-12-20 rows, session file and PR dates are restored as they were; the 2026-12-23 rows stay. This replaces the "move" in the correction above.
+
+## Confirmed update: 2026-12-25 (Monday incline press)
+- **Mon:** Incline Smith machine press replaces the incline dumbbell press (user confirmed). Reason: less effort spent on getting dumbbells into position and steadying them, and safer to fail alone. The dumbbell version was never logged, so there is no history to carry over.
+- Safety stop cue for both Smith presses corrected: the bar can just touch the chest and go no lower. The old Friday cue said "just above your chest", which would have cut the rep short.

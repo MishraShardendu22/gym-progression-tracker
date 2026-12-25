@@ -17,7 +17,7 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 
 | Day | Session | Exercises (1 set each) |
 |---|---|---|
-| **Mon** | Chest + Back A | Incline dumbbell press · Cable crossover fly · Lat pulldown · Chest-supported low row · Straight-arm cable pulldown |
+| **Mon** | Chest + Back A | Incline Smith machine press · Cable crossover fly · Lat pulldown · Chest-supported low row · Straight-arm cable pulldown |
 | **Tue** | Shoulders + Arms A | Shoulder press · Cable lateral raise · Rear-delt fly · Incline dumbbell curl · Overhead cable triceps extension |
 | **Wed** | **Rest** | Nothing |
 | **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Calf raise · Plate-loaded ab crunch |
@@ -43,7 +43,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 
 | Muscle | Exercises | Reason |
 |---|---|---|
-| Chest | Incline DB press, cable crossover fly, Smith machine bench press, pec fly | Presses for load; flies with a deep stretch. Incline covers the upper chest. |
+| Chest | Incline Smith machine press, cable crossover fly, Smith machine bench press, pec fly | Presses for load; flies with a deep stretch. Incline covers the upper chest. |
 | Back | Lat pulldown, pull-ups, chest-supported low row, seated cable row, straight-arm pulldown | Vertical and horizontal pulls. The chest pad on the low row removes lower-back fatigue, so the set ends when the back fails. The straight-arm pulldown trains the lats at full stretch without biceps limiting it. |
 | Side and rear delts | Cable lateral raise ×2, rear-delt fly, face pull | Cable and dumbbell lateral raises grow the side delts about equally (Larsen 2025). Front delts already get work from every press. |
 | Biceps | Incline DB curl, Bayesian cable curl, preacher curl | Incline curls grew the biceps more; preacher curls grew the brachialis and brachioradialis more (2026 MRI study, PMID 42829982). |
@@ -65,11 +65,11 @@ Every pick loads the muscle hard in its stretched position, which research links
 |---|---|---:|
 | Combined press machine | Shoulder press | 5 |
 | Pec fly machine | Pectoral fly; rear-delt fly (reversed) | 5 / not recorded |
-| Adjustable bench + dumbbells (up to ~30 kg) | Incline DB press, incline DB curl, preacher curl | – |
+| Adjustable bench + dumbbells (up to ~30 kg) | Incline DB curl, preacher curl | – |
 | Dual cable crossover with pull-up bar | Cable crossover fly, cable lateral raise, overhead triceps extension, Bayesian curl, face pull, straight-arm pulldown, pull-ups | – |
 | Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
 | Plate-loaded low row (chest pad) | Chest-supported low row | – |
-| Smith machine | Smith machine squat, Smith machine bench press | – |
+| Smith machine | Smith machine squat, Smith machine bench press, incline Smith machine press | – |
 | Barbells, EZ-curl bars | Conventional deadlift, barbell RDL, EZ-bar skull crusher | – |
 | Leg extension / leg curl combo | Leg extension, seated leg curl | not recorded |
 | Plate-loaded angled leg press | Angled leg press | – |
@@ -79,4 +79,4 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Decline sit-up bench | Decline sit-up | – |
 | Also available, not scheduled | 45° back extension, single cable column, sandbags, Swiss balls | – |
 
-Old exercises no longer scheduled are kept in the log and on the site: flat chest press, dumbbell RDL, wide-stance leg press, back extension, abdominal crunch (old machine), biceps curl and triceps (old machine), incline chest press, standing side leg raise and farmer's carry.
+Old exercises no longer scheduled are kept in the log and on the site: flat chest press, dumbbell RDL, wide-stance leg press, back extension, abdominal crunch (old machine), biceps curl and triceps (old machine), incline chest press, incline dumbbell press (never logged), standing side leg raise and farmer's carry.

@@ -14,7 +14,7 @@
 
 **How to do them**
 
-- **Smith machine bench press:** Flat bench under the Smith bar; bar touches the lower chest, elbows about 45° from the body. Set the safety stops just above your chest so failing alone is safe. Stop at technical failure; no partials.
+- **Smith machine bench press:** Flat bench under the Smith bar; bar touches the lower chest, elbows about 45° from the body. Set the safety stops so the bar can just touch your chest and go no lower, so failing alone is safe. Stop at technical failure; no partials.
 - **Pectoral fly:** Pec-fly machine, setting 5. Let the arms open into a full stretch.
 - **Pull-ups:** Max clean bodyweight reps. Above 12 reps, add weight.
 - **Seated cable row:** Let the shoulders reach forward at the start of each rep.

@@ -20,7 +20,7 @@
     "monday": {
       "name": "Chest + Back A",
       "exercises": [
-        "Incline dumbbell press",
+        "Incline Smith machine press",
         "Cable crossover fly",
         "Lat pulldown",
         "Chest-supported low row",
@@ -142,6 +142,12 @@
     "bayesian curl": "Bayesian cable curl",
     "ab crunch machine": "Plate-loaded ab crunch",
     "incline db press": "Incline dumbbell press",
+    "incline smith press": "Incline Smith machine press",
+    "smith incline press": "Incline Smith machine press",
+    "smith machine incline press": "Incline Smith machine press",
+    "incline smith bench": "Incline Smith machine press",
+    "incline bench": "Incline Smith machine press",
+    "incline bench press": "Incline Smith machine press",
     "leg press": "Angled leg press",
     "bench": "Smith machine bench press",
     "bench press": "Smith machine bench press",
@@ -166,7 +172,7 @@
     "Wrist curl": "Last thing: 1 set to failure. Wrist curl on Mon, Thu, Sat; reverse wrist curl on Tue, Fri, Sun."
   },
   "exercise_cues": {
-    "Incline dumbbell press": "Bench at about 30°. Let the dumbbells sink until you feel the chest stretch.",
+    "Incline Smith machine press": "Bench at about 30° under the Smith bar, lined up so the bar comes down to your upper chest. Set the safety stops so the bar can just touch your chest and go no lower. Lower for 2–3 s, press to failure, then hook the bar. No partials.",
     "Cable crossover fly": "Pulleys at shoulder height. Step forward so the arms are pulled back into a deep chest stretch.",
     "Lat pulldown": "One grip, slightly wider than shoulders. Let the bar pull your arms fully straight at the top.",
     "Chest-supported low row": "Plate-loaded row with chest pad. Let the shoulders reach forward at the start of each rep.",
@@ -182,7 +188,7 @@
     "Conventional deadlift": "Bar over mid-foot, flat back, push the floor away. 1 heavy set of 3–6 reps, stop 1 rep before failure; no partials. Use straps only when grip fails before your back and legs.",
     "Calf raise": "Knees straight, pause 2 s in the bottom stretch. Partials in the bottom half (Kassiano 2023).",
     "Plate-loaded ab crunch": "Harco abdominal crunch machine.",
-    "Smith machine bench press": "Flat bench under the Smith bar; bar touches the lower chest, elbows about 45° from the body. Set the safety stops just above your chest so failing alone is safe. Stop at technical failure; no partials.",
+    "Smith machine bench press": "Flat bench under the Smith bar; bar touches the lower chest, elbows about 45° from the body. Set the safety stops so the bar can just touch your chest and go no lower, so failing alone is safe. Stop at technical failure; no partials.",
     "Pectoral fly": "Pec-fly machine, setting 5. Let the arms open into a full stretch.",
     "Pull-ups": "Max clean bodyweight reps. Above 12 reps, add weight.",
     "Seated cable row": "Let the shoulders reach forward at the start of each rep.",
