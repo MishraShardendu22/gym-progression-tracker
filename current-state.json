@@ -137,10 +137,11 @@
         {
           "load_kg": 48.75,
           "reps": 9,
-          "date": "2026-12-17"
+          "date": "2026-12-25",
+          "load_basis": "machine stack"
         }
       ],
-      "status": "2026-12-17: 48.75 kg × 9, one reported set; below the 10-rep load-PR threshold."
+      "status": "2026-12-25: setting 5, 48.75 kg × 9; below the 10-rep load-PR threshold."
     },
     "biceps_curl": {
       "machine_setting": 5,
@@ -266,10 +267,10 @@
     },
     "pull_ups": {
       "load": "bodyweight",
-      "reps": 2,
-      "date": "2026-12-17",
+      "reps": 9,
+      "date": "2026-12-25",
       "frequency": "One max-clean-rep set on training days",
-      "status": "2026-12-17: 2 very slow bodyweight pull-ups; existing 7-rep benchmark retained."
+      "status": "2026-12-25: 9 bodyweight pull-ups, new max-clean-rep benchmark."
     },
     "deadlift": {
       "latest_sets": [
@@ -413,12 +414,13 @@
       "latest_sets": [
         {
           "load_kg": 7.5,
-          "reps": 15,
-          "date": "2026-12-22",
-          "load_basis": "unspecified"
+          "reps": 10,
+          "date": "2026-12-25",
+          "load_basis": "unspecified",
+          "notes": "10 reps each wrist"
         }
       ],
-      "status": "2026-12-22: 7.5 kg × 15, one working set; load basis unspecified."
+      "status": "2026-12-25: 7.5 kg × 10 each wrist, one working set; load basis unspecified."
     },
     "plate_loaded_ab_crunch": {
       "latest_sets": [
@@ -435,12 +437,12 @@
       "latest_sets": [
         {
           "load_kg": 35,
-          "reps": null,
-          "date": "2026-12-23",
-          "load_basis": "unspecified"
+          "reps": 9,
+          "date": "2026-12-25",
+          "load_basis": "total"
         }
       ],
-      "status": "2026-12-23: Smith machine bench press 35 kg, user-reported PR; reps not reported."
+      "status": "2026-12-25: 35 kg × 9, one working set; below the 10-rep load-PR threshold. Previous user-reported 35 kg PR had unspecified reps."
     },
     "angled_leg_press": {
       "latest_sets": [
@@ -480,6 +482,17 @@
         }
       ],
       "status": "2026-12-24: 55 kg machine stack × 17. Machine setting and failure status not reported."
+    },
+    "straight_arm_cable_pulldown": {
+      "latest_sets": [
+        {
+          "load_kg": 17.6,
+          "reps": 8,
+          "date": "2026-12-25",
+          "load_basis": "machine stack"
+        }
+      ],
+      "status": "2026-12-25: 17.6 kg × 8, one working set. User called this straight-arm cable row; canonical name used. Below the 10-rep load-PR threshold."
     }
   },
   "data_quality_notes": [
@@ -523,7 +536,7 @@
   "daily_coaching_protocol": [
     "Follow agent.md. Week starts Monday. Wednesday is a complete rest day. Every other day: knee-raise warm-up, lifting, skipping, shadowboxing, forearms. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-24.md",
+  "latest_session_reference": "sessions/2026-12-25.md",
   "week_start_day": "Monday",
   "active_phase": {
     "name": "Chest+Back / Shoulders+Arms / Legs ×2, 1 set to failure + lengthened partials, Wednesday rest",
