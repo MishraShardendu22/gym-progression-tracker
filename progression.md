@@ -460,3 +460,12 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 ## Confirmed update: 2026-12-25 (Monday incline press)
 - **Mon:** Incline Smith machine press replaces the incline dumbbell press (user confirmed). Reason: less effort spent on getting dumbbells into position and steadying them, and safer to fail alone. The dumbbell version was never logged, so there is no history to carry over.
 - Safety stop cue for both Smith presses corrected: the bar can just touch the chest and go no lower. The old Friday cue said "just above your chest", which would have cut the rep short.
+
+## Confirmed update: 2026-12-25 Friday
+- Smith machine bench press: 35 kg × 9, one working set; below the 10-rep load-PR threshold. Hold or reduce next exposure.
+- Pectoral fly setting 5: 48.75 kg × 9, one working set; below the 10-rep load-PR threshold. Hold or reduce next exposure.
+- Pull-ups: 9 bodyweight reps, one max-clean-rep set; new bodyweight rep benchmark. Update the existing pull-up PR row.
+- Straight-arm cable pulldown: 17.6 kg × 8, one working set. User called this a straight-arm cable row; canonical exercise name used. Below the 10-rep load-PR threshold; hold or reduce next exposure.
+- Reverse wrist curl: 7.5 kg × 10 each wrist, one working set; load basis unspecified. Exactly 10 reps; hold the load next exposure.
+- Seated cable row, skipping, shadowboxing and warm-up were not reported; no completion inferred.
+
