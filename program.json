@@ -9,6 +9,11 @@
     "weight_source": {
       "repo": "MishraShardendu22/food-progression-nutrition-calculator",
       "path": "body-weight.csv"
+    },
+    "nutrition_source": {
+      "repo": "MishraShardendu22/food-progression-nutrition-calculator",
+      "path": "daily-totals.csv",
+      "targets_path": "current-state.json"
     }
   },
   "days": {
