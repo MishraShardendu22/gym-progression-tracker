@@ -56,5 +56,5 @@ One grip (slightly wider than the shoulders), 1 set, one row in the log. The old
 ## 8. PRs
 - personal-records.csv is the only PR index, with at most one row per exercise. Update an existing row in place.
 - **Loaded-exercise load PR:** the heaviest load completed for at least 10 clean reps to failure. For lat pulldown rows before 2026-12-21, count the combined reps of one combo set.
-- Bodyweight exercise and carry benchmarks must be comparable. Daily pull-up max-rep sets can update the bodyweight rep benchmark.
+- Bodyweight benchmarks must be comparable. Daily pull-up max-rep sets can update the bodyweight rep benchmark.
 - current-state.json stores the latest session performance, not a PR list. workout-log.csv stores every reported set and is never pruned.

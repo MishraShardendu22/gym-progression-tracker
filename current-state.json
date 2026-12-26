@@ -55,46 +55,9 @@
       ],
       "working_sets": 1,
       "latest_wrist_curl": "12.5 kg × 30 (2026-12-17)"
-    },
-    "removed_2026_12_21": [
-      "Flat chest press",
-      "Hammer curl",
-      "Dumbbell Romanian deadlift",
-      "Wide-stance leg press",
-      "Incline chest press",
-      "Biceps curl (old machine)",
-      "Triceps (old machine)",
-      "Abdominal crunch (old machine)",
-      "Back extension",
-      "Daily pull-ups",
-      "Standing side leg raise",
-      "Farmer's carry",
-      "Lat pulldown combo sets"
-    ]
+    }
   },
   "known_records": {
-    "chest_press": {
-      "machine_setting": 3,
-      "latest_sets": [
-        {
-          "load_kg": 41.25,
-          "reps": 10,
-          "date": "2026-12-13"
-        }
-      ],
-      "status": "2026-12-13: 41.25 kg x 10, one reported set."
-    },
-    "incline_press": {
-      "machine_setting": 4,
-      "latest_sets": [
-        {
-          "load_kg": 30,
-          "reps": 8,
-          "date": "2026-12-17"
-        }
-      ],
-      "status": "2026-12-17: 30 kg × 8, one reported set; below the 10-rep load-PR threshold."
-    },
     "shoulder_press": {
       "machine_setting": 5,
       "latest_sets": [
@@ -144,71 +107,6 @@
       ],
       "status": "2026-12-25: setting 5, 48.75 kg × 9; below the 10-rep load-PR threshold."
     },
-    "biceps_curl": {
-      "machine_setting": 5,
-      "latest_sets": [
-        {
-          "load_kg": 45,
-          "reps": 5,
-          "date": "2026-12-14"
-        }
-      ],
-      "status": "2026-12-14: 45 kg x 5, one reported set; below the 10-rep qualifying threshold."
-    },
-    "triceps": {
-      "machine_setting": 5,
-      "latest_sets": [
-        {
-          "load_kg": 41.25,
-          "reps": 5,
-          "date": "2026-12-17"
-        }
-      ],
-      "status": "2026-12-17: 41.25 kg × 5, one reported set; below the 10-rep load-PR threshold."
-    },
-    "abdominal_machine": {
-      "machine_setting": 7,
-      "latest_sets": [
-        {
-          "load_kg": 52.5,
-          "reps": 11,
-          "date": "2026-12-12"
-        }
-      ],
-      "status": "2026-12-12: 52.5 kg x 11, one reported set."
-    },
-    "back_extension": {
-      "machine_setting": 1,
-      "latest_sets": [
-        {
-          "load_kg": 45,
-          "reps": 10,
-          "date": "2026-12-09"
-        },
-        {
-          "load_kg": 45,
-          "reps": 10,
-          "date": "2026-12-09"
-        }
-      ],
-      "status": "2026-12-09: 45 kg x 10 and x 10. Machine setting 1; existing 45 kg load PR retained."
-    },
-    "calf_raise": {
-      "machine_setting": 5,
-      "latest_sets": [
-        {
-          "load_kg": 40,
-          "reps": 10,
-          "date": "2026-12-24"
-        },
-        {
-          "load_kg": 50,
-          "reps": 11,
-          "date": "2026-12-24"
-        }
-      ],
-      "status": "2026-12-24: setting 5, 40 kg × 10 and 50 kg × 11. Existing 52.5 kg benchmark retained."
-    },
     "cable_lateral_raise": {
       "latest_sets": [
         {
@@ -219,46 +117,6 @@
         }
       ],
       "status": "2026-12-26: 2.5 kg per hand × 10."
-    },
-    "dumbbell_romanian_deadlift": {
-      "load_kg_per_dumbbell": 17.5,
-      "total_load_kg": 35,
-      "reps": [
-        10
-      ],
-      "date": "2026-12-08",
-      "status": "2026-12-08: one working set, 17.5 kg per dumbbell x 10 (35 kg total); stop at technical failure."
-    },
-    "seated_knee_raises": {
-      "load": "bodyweight",
-      "latest_sets": [
-        46
-      ],
-      "date": "2026-12-22",
-      "previous_benchmark": 100,
-      "status": "2026-12-22: bodyweight × 46 as warm-up; existing 100-rep benchmark retained."
-    },
-    "farmers_carry": {
-      "load_kg_each_hand": 25,
-      "latest_sets": [
-        1
-      ],
-      "unit": "carry/round",
-      "date": "2026-12-14",
-      "distance": "not reported",
-      "duration": "not reported",
-      "status": "2026-12-14: 25 kg each hand for one round."
-    },
-    "wide_stance_leg_press": {
-      "machine_setting": 5,
-      "latest_sets": [
-        {
-          "load_kg": 78.75,
-          "reps": 10,
-          "date": "2026-12-12"
-        }
-      ],
-      "status": "2026-12-12: 78.75 kg x 10, one reported set."
     },
     "pull_ups": {
       "load": "bodyweight",
@@ -289,15 +147,6 @@
       "reps": 4,
       "date": "2026-12-15",
       "status": "2026-12-15: +12.5 kg x 4, one reported set."
-    },
-    "standing_side_leg_raise": {
-      "load_kg_per_leg": 20,
-      "latest_sets": [
-        30
-      ],
-      "reps_basis": "per side",
-      "date": "2026-12-17",
-      "status": "2026-12-17: 20 kg per leg × 30 reps per leg, one set; matches the existing 20 kg × 30 benchmark."
     },
     "neck_isometrics": {
       "directions": [
@@ -337,12 +186,6 @@
       ],
       "status": "2026-12-22: 33.75 kg × 10 and 37.5 kg × 5, two working sets; first set matches the existing qualifying load PR. Pec-fly machine reversed; setting not reported."
     },
-    "one_arm_pull_ups": {
-      "load": "bodyweight",
-      "reps_per_arm": 2,
-      "date": "2026-12-13",
-      "status": "2026-12-13: two one-arm pull-ups per arm."
-    },
     "barbell_romanian_deadlift": {
       "total_load_kg": 40,
       "latest_sets": [
@@ -353,14 +196,6 @@
         }
       ],
       "status": "2026-12-12: barbell Romanian deadlift, 40 kg total x 13."
-    },
-    "bodyweight_knee_raises": {
-      "load": "bodyweight",
-      "latest_sets": [
-        100
-      ],
-      "date": "2026-12-15",
-      "status": "2026-12-15: bodyweight knee raises x 100; exact setup not specified."
     },
     "smith_machine_squat": {
       "latest_sets": [
@@ -541,7 +376,7 @@
       ],
       "status": "2026-12-26: 50 kg total × 10; new qualifying load PR."
     },
-    "preacher_curl": {
+    "machine_preacher_curl": {
       "latest_sets": [
         {
           "load_kg": 33.75,
@@ -562,28 +397,6 @@
         }
       ],
       "status": "2026-12-26: 20 kg machine stack × 15; new qualifying load PR."
-    },
-    "bayesian_cable_curl": {
-      "latest_sets": [
-        {
-          "load_kg_per_hand": 7.5,
-          "reps": 15,
-          "date": "2026-12-26",
-          "load_basis": "per hand"
-        }
-      ],
-      "status": "2026-12-26: 7.5 kg per hand × 15; new qualifying load PR."
-    },
-    "hammer_curl": {
-      "latest_sets": [
-        {
-          "load_kg": 10,
-          "reps": 10,
-          "date": "2026-12-26",
-          "load_basis": "unspecified"
-        }
-      ],
-      "status": "2026-12-26: 10 kg × 10; load basis unspecified."
     },
     "smith_calf_raise": {
       "latest_sets": [
@@ -660,48 +473,17 @@
       {
         "item": "Combined press machine",
         "exercises": [
-          "Chest press",
-          "Incline press",
           "Shoulder press"
         ],
         "settings": {
-          "chest_press": 3,
-          "incline_press": 4,
           "shoulder_press": 5
         }
-      },
-      {
-        "item": "Combined leg press/calf raise machine",
-        "exercises": [
-          "Wide-stance leg press",
-          "Calf raise"
-        ],
-        "settings": {
-          "leg_press": 5,
-          "calf_raise": 5
-        }
-      },
-      {
-        "item": "Combined lat pulldown/seated row machine",
-        "settings": "Unknown"
-      },
-      {
-        "item": "Abdominal machine",
-        "setting": 7
-      },
-      {
-        "item": "Back extension machine",
-        "setting": 1
-      },
-      {
-        "item": "Combined biceps/triceps machine",
-        "setting": 5
       },
       {
         "item": "Pec fly / rear-delt machine",
         "exercises": [
           "Pectoral fly",
-          "Rear-delt fly (reverse)"
+          "Rear-delt fly"
         ],
         "settings": {
           "pectoral_fly": 5,
@@ -709,41 +491,92 @@
         }
       },
       {
-        "item": "Cable machine",
-        "use": "Lateral raises and pulls only"
+        "item": "Smith machine",
+        "exercises": [
+          "Smith incline",
+          "Smith bench",
+          "Smith shrug",
+          "Smith machine squat",
+          "Smith calf raise",
+          "Seated Smith calf raise"
+        ]
       },
       {
-        "item": "Dumbbells",
-        "use": "RDL, farmer's carry, neck work, forearm work"
+        "item": "Dual cable crossover with pull-up bar",
+        "exercises": [
+          "Cable lateral raise",
+          "Cable face pull",
+          "Overhead cable triceps extension",
+          "Straight-arm cable pulldown",
+          "Pull-ups"
+        ]
       },
       {
-        "item": "Pull-up station",
-        "use": "Pull-ups"
+        "item": "Combined lat pulldown/seated row machine",
+        "exercises": [
+          "Lat pulldown",
+          "Seated cable row"
+        ],
+        "settings": "Unknown"
       },
       {
-        "item": "Weight plates",
-        "use": "Standing side leg raise"
+        "item": "Plate-loaded low row (chest pad)",
+        "exercises": [
+          "Chest-supported low row"
+        ]
+      },
+      {
+        "item": "Life Fitness biceps curl / triceps extension machine",
+        "exercises": [
+          "Machine preacher curl"
+        ],
+        "settings": "not recorded"
+      },
+      {
+        "item": "Adjustable bench + dumbbells (to ~30 kg)",
+        "exercises": [
+          "Incline dumbbell curl",
+          "Wrist curl",
+          "Reverse wrist curl"
+        ]
+      },
+      {
+        "item": "Barbells",
+        "exercises": [
+          "Conventional deadlift",
+          "Romanian deadlift (barbell)"
+        ]
+      },
+      {
+        "item": "Leg extension / leg curl combo",
+        "exercises": [
+          "Leg extension",
+          "Seated leg curl"
+        ],
+        "settings": "not recorded"
+      },
+      {
+        "item": "Plate-loaded angled leg press",
+        "exercises": [
+          "Angled leg press"
+        ]
+      },
+      {
+        "item": "Hip adductor / abductor machine",
+        "exercises": [
+          "Hip adduction",
+          "Hip abduction"
+        ]
+      },
+      {
+        "item": "Plate-loaded abdominal crunch machine",
+        "exercises": [
+          "Plate-loaded ab crunch"
+        ]
       }
     ],
     "explicitly_unavailable": [],
-    "instruction": "See PROGRAM.md for the current equipment table.",
-    "new_2026_12_20": [
-      "Dual cable crossover with pull-up bar",
-      "Single cable column",
-      "Smith machine",
-      "Leg extension / leg curl combo",
-      "Hip adductor / abductor machine",
-      "Plate-loaded angled leg press",
-      "Plate-loaded low row (chest pad)",
-      "Plate-loaded abdominal crunch machine",
-      "Decline sit-up bench",
-      "45° back extension",
-      "Adjustable benches",
-      "EZ-curl bars",
-      "Dumbbells to ~30 kg",
-      "Sandbags",
-      "Swiss balls"
-    ]
+    "instruction": "See PROGRAM.md for the current equipment table."
   },
   "training_method": {
     "working_sets": "1 per exercise to failure, then lengthened partials; optional 2nd set",
@@ -751,8 +584,8 @@
     "failure_definition": "Next clean concentric rep impossible, then half reps in the stretched half until the weight won't move. Smith squat, barbell RDL and neck stop at technical failure.",
     "next_session_load_rule": "Above 10 at failure: smallest practical increase. Below 10: hold or reduce. Exactly 10: hold unless trend supports increase.",
     "warm_up": "Easy skipping, 3 min, until warm.",
-    "exercise_order": "Main lifts, accessories, one-pass daily block (pull-ups first on Mon and Fri); neck isometrics Tuesday and Friday only.",
-    "lat_pulldown": "2 combo working sets. Each set is one continuous very-wide → wide → close sequence. Log one row per combo set: reps = combined total, grip split in notes.",
+    "exercise_order": "Follow PROGRAM.md: warm-up, lifting, skipping, shadowboxing, bag work, forearms; neck isometrics on Thursday and Sunday.",
+    "lat_pulldown": "1 set, one grip slightly wider than the shoulders, one row in the log.",
     "tempo": "Lower each rep in 2–3 s with a short pause in the stretch."
   },
   "canonical_documents": {
@@ -766,7 +599,7 @@
     "timezone": "Asia/Kolkata",
     "note": "Daily workout message, every day; on Wednesday it says rest day and previews Thursday."
   },
-  "program_version": "2026-12-24",
+  "program_version": "2026-12-27",
   "latest_bodyweight": {
     "weight_kg": 52.2,
     "date": "2026-12-25",

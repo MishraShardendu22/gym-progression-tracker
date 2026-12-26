@@ -115,8 +115,7 @@
   ],
   "machine_settings": {
     "Shoulder press": "5",
-    "Pectoral fly": "5",
-    "Calf raise": "5"
+    "Pectoral fly": "5"
   },
   "aliases": {
     "abductor": "Hip abduction",
@@ -161,20 +160,16 @@
     "face pull": "Cable face pull",
     "adductor": "Hip adduction",
     "hip adductor": "Hip adduction",
-    "skull crusher": "EZ-bar skull crusher",
-    "cable fly": "Cable crossover fly",
     "pec fly": "Pectoral fly",
     "pec deck": "Pectoral fly",
     "pec dec": "Pectoral fly",
     "pec deck fly": "Pectoral fly",
     "straight-arm pulldown": "Straight-arm cable pulldown",
-    "bayesian curl": "Bayesian cable curl",
     "ab crunch machine": "Plate-loaded ab crunch",
     "abdominal oblique crunch": "Plate-loaded ab crunch",
     "ab oblique crunch": "Plate-loaded ab crunch",
     "oblique crunch": "Plate-loaded ab crunch",
     "plate-loaded abdominal oblique crunch": "Plate-loaded ab crunch",
-    "incline db press": "Incline dumbbell press",
     "incline smith press": "Smith incline",
     "smith incline press": "Smith incline",
     "smith machine incline press": "Smith incline",
@@ -235,11 +230,9 @@
     "Pull-ups": "Max clean bodyweight reps. Above 12 reps, add weight.",
     "Seated cable row": "Let the shoulders reach forward at the start of each rep.",
     "Cable face pull": "Rope at face height, pull to the forehead, elbows high.",
-    "Bayesian cable curl": "Low pulley behind you, step forward so the arm is pulled behind the body.",
     "Angled leg press": "Plate-loaded. Lower until the knees are deep, without the lower back lifting off the pad.",
     "Hip adduction": "Adductor/abductor machine, legs squeezing in. Open as wide as is comfortable.",
     "Hip abduction": "Same machine as hip adduction, pads on the outside of the knees, legs pushing out. Start with the knees together, push as wide as you can, lower in 2–3 s without letting the weights slam.",
-    "Decline sit-up": "Harco decline bench; hold a plate on the chest once you pass 20 reps.",
     "Smith shrug": "Smith bar at mid-thigh, hands just outside the legs, arms straight. Lift the shoulders straight up towards the ears, hold 1 s, lower in 2–3 s until you feel the traps stretch. No rolling the shoulders, no bending the elbows.",
     "Machine preacher curl": "Life Fitness biceps / triceps machine, on the biceps curl side. Set the seat so the backs of your upper arms lie flat on the pad and your elbows line up with the machine's pivot. Lower in 2–3 s until the arms are almost straight, no bouncing at the bottom.",
     "Romanian deadlift (barbell)": "Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials."

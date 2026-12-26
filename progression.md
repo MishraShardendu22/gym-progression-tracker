@@ -523,3 +523,9 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 
 ## Confirmed update: 2026-12-27 (upper traps)
 - **Mon:** Smith shrug added at the end of lifting, 1 set (user said they can do shrugs on the Smith machine). It fills the last light spot in the back work.
+
+## Confirmed update: 2026-12-27 (repo clean-up)
+- Exercises the user no longer does are removed from the plan data, exercise list, equipment table, current state and PR list (user request).
+- Their PRs and last performances moved to `archive/personal-records-retired-2026-12-27.csv` and `archive/known-records-retired-2026-12-27.json`. `workout-log.csv` and `sessions/` are unchanged.
+- `program.json` keeps a few old-name aliases only so that past log rows still group correctly.
+- Stale notes fixed in `current-state.json`: neck days, exercise order and the old lat pulldown combo.

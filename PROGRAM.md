@@ -75,13 +75,8 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
 | Plate-loaded low row (chest pad) | Chest-supported low row | – |
 | Smith machine | Smith machine squat, Smith bench, Smith incline, Smith calf raise, seated Smith calf raise, Smith shrug | – |
-| Barbells, EZ-curl bars | Conventional deadlift, barbell RDL | – |
+| Barbells | Conventional deadlift, barbell RDL | – |
 | Leg extension / leg curl combo | Leg extension, seated leg curl | not recorded |
 | Plate-loaded angled leg press | Angled leg press | – |
-| Leg press / calf machine | Not scheduled since 2026-12-26 (was calf raise) | 5 |
 | Hip adductor / abductor machine | Hip adduction, hip abduction | – |
 | Plate-loaded abdominal crunch machine | Plate-loaded ab crunch | – |
-| Decline sit-up bench | Not scheduled since 2026-12-27 (was decline sit-up) | – |
-| Also available, not scheduled | 45° back extension, single cable column, sandbags, Swiss balls | – |
-
-Old exercises no longer scheduled are kept in the log and on the site: flat chest press, dumbbell RDL, wide-stance leg press, calf raise (machine), back extension, abdominal crunch (old machine), biceps curl and triceps (old machine), incline chest press, incline dumbbell press, cable crossover fly and EZ-bar skull crusher (never logged), decline sit-up (never logged), Bayesian cable curl, standing side leg raise and farmer's carry.

@@ -1,6 +1,6 @@
 # Exercise Catalogue
 
-Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24 (week starts Monday, Wednesday rest).
+Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-27 (week starts Monday, Wednesday rest).
 
 - Latest performance: [`current-state.json`](current-state.json).
 - PRs: [`personal-records.csv`](personal-records.csv).
@@ -47,24 +47,6 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Reverse wrist curl | – | Dumbbell | unspecified until confirmed | Tue, Fri, Sun: 1 set to failure |
 | Neck isometric (front/back/left/right) | – | None | – | Thu, Sun: 2 × 10-second holds per direction |
 
-## No longer scheduled (kept for history and the site)
-
-| Canonical name | Other names |
-|---|---|
-| Flat chest press | Chest press |
-| Hammer curl | – |
-| Dumbbell Romanian deadlift | Romanian deadlift (before 2026-12-21) |
-| Wide-stance leg press | – |
-| Calf raise | Leg press / calf machine, setting 5; machine stack (before 2026-12-26) |
-| Incline chest press | Incline press |
-| Biceps curl | – |
-| Triceps | – |
-| Abdominal crunch | Abdominal machine |
-| Decline sit-up | – |
-| Back extension | – |
-| Standing side leg raise | Leg side raise, Leg side exercise |
-| Farmer's carry | – |
-| Bayesian cable curl | Bayesian curl (Sat until 2026-12-26) |
-| Seated knee raises | Bodyweight knee raises; daily warm-up until 2026-12-26 |
+Only these exercises are done now. Do not schedule, suggest or log any other exercise unless the user asks for it or reports it. Older names in `workout-log.csv` and `sessions/` are past sessions and stay as logged.
 
 Pectoral fly and rear-delt fly are separate exercises on the same machine. Rows before 2026-12-08 labelled rear-delt fly are pectoral fly.

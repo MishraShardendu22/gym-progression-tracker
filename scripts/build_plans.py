@@ -28,7 +28,7 @@ BASIS_LABEL = {
     "per hand": "kg each hand",
     "per leg": "kg per leg",
 }
-BODYWEIGHT = {"Pull-ups", "Seated knee raises", "Decline sit-up", "Tibialis raise"}
+BODYWEIGHT = {"Pull-ups", "Tibialis raise"}
 FOREARM = {"Wrist curl", "Reverse wrist curl"}
 
 
@@ -141,12 +141,6 @@ def exercise_row(ex: str, log: dict[str, list[dict]], settings: dict[str, str], 
     if ex in BODYWEIGHT:
         best = max(int(num(r["reps"]) or 0) for r in rows)
         target = f"**max clean reps** (best {best})"
-    elif ex == "Standing side leg raise":
-        load = max(num(r["load_kg"]) or 0 for r in sets)
-        target = f"**{kg(load)} kg per leg × 30 per side**"
-    elif ex == "Farmer's carry":
-        load = max(num(r["load_kg"]) or 0 for r in sets)
-        target = f"**{kg(load)} kg each hand, 1 round**"
     elif ex in FOREARM:
         load = max(num(r["load_kg"]) or 0 for r in sets)
         target = f"**{kg(load)} kg, 1 set to failure**"
