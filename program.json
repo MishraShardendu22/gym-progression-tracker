@@ -21,7 +21,7 @@
       "name": "Chest + Back A",
       "exercises": [
         "Incline Smith machine press",
-        "Cable crossover fly",
+        "Pectoral fly",
         "Lat pulldown",
         "Chest-supported low row",
         "Straight-arm cable pulldown"
@@ -138,6 +138,10 @@
     "hip adductor": "Hip adduction",
     "skull crusher": "EZ-bar skull crusher",
     "cable fly": "Cable crossover fly",
+    "pec fly": "Pectoral fly",
+    "pec deck": "Pectoral fly",
+    "pec dec": "Pectoral fly",
+    "pec deck fly": "Pectoral fly",
     "straight-arm pulldown": "Straight-arm cable pulldown",
     "bayesian curl": "Bayesian cable curl",
     "ab crunch machine": "Plate-loaded ab crunch",
@@ -173,7 +177,6 @@
   },
   "exercise_cues": {
     "Incline Smith machine press": "Bench at about 30° under the Smith bar, lined up so the bar comes down to your upper chest. Set the safety stops so the bar can just touch your chest and go no lower. Lower for 2–3 s, press to failure, then hook the bar. No partials.",
-    "Cable crossover fly": "Pulleys at shoulder height. Step forward so the arms are pulled back into a deep chest stretch.",
     "Lat pulldown": "One grip, slightly wider than shoulders. Let the bar pull your arms fully straight at the top.",
     "Chest-supported low row": "Plate-loaded row with chest pad. Let the shoulders reach forward at the start of each rep.",
     "Straight-arm cable pulldown": "Rope or bar on the high pulley, arms almost straight, hips back; start with arms overhead.",
@@ -189,7 +192,7 @@
     "Calf raise": "Knees straight, pause 2 s in the bottom stretch. Partials in the bottom half (Kassiano 2023).",
     "Plate-loaded ab crunch": "Harco abdominal crunch machine.",
     "Smith machine bench press": "Flat bench under the Smith bar; bar touches the lower chest, elbows about 45° from the body. Set the safety stops so the bar can just touch your chest and go no lower, so failing alone is safe. Stop at technical failure; no partials.",
-    "Pectoral fly": "Pec-fly machine, setting 5. Let the arms open into a full stretch.",
+    "Pectoral fly": "Pec-fly machine, setting 5, back flat on the pad. Let the arms open into a full chest stretch without shoulder pain.",
     "Pull-ups": "Max clean bodyweight reps. Above 12 reps, add weight.",
     "Seated cable row": "Let the shoulders reach forward at the start of each rep.",
     "Cable face pull": "Rope at face height, pull to the forehead, elbows high.",

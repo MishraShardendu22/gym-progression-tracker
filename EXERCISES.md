@@ -12,7 +12,6 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Canonical name | Other names | Equipment | Load basis | Scheduled |
 |---|---|---|---|---|
 | Incline Smith machine press | Incline Smith press, incline bench; from 2026-12-28 also a plain "incline press" | Smith machine + adjustable bench at about 30° | total | Mon |
-| Cable crossover fly | Cable fly | Dual cable crossover | per hand | Mon |
 | Lat pulldown | Grip-named rows before 2026-12-11; combo sets before 2026-12-21 | Lat pulldown / row machine | machine stack | Mon |
 | Chest-supported low row | Low row | Plate-loaded low row with chest pad | total | Mon |
 | Straight-arm cable pulldown | Straight-arm pulldown | Cable crossover, high pulley | machine stack | Mon, Fri |
@@ -29,7 +28,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Calf raise | – | Leg press / calf machine, setting 5 | machine stack | Thu, Sun |
 | Plate-loaded ab crunch | Ab crunch machine | Plate-loaded abdominal crunch machine | total | Thu |
 | Smith machine bench press | Bench, bench press, Smith bench | Smith machine + flat bench | total | Fri |
-| Pectoral fly | Rear-delt fly (label on rows before 2026-12-08 only) | Pec fly machine, setting 5 | machine stack | Fri |
+| Pectoral fly | Pec fly, pec deck; rear-delt fly (label on rows before 2026-12-08 only) | Pec fly machine, setting 5 | machine stack | Mon, Fri |
 | Pull-ups | Weighted pull-ups (added weight) | Pull-up bar on the cable crossover | bodyweight / added weight | Fri |
 | Seated cable row | Seated row | Lat pulldown / row machine | machine stack | Fri |
 | Cable face pull | Face pull | Cable crossover, rope | machine stack | Sat |

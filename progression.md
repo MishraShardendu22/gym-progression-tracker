@@ -469,3 +469,7 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Reverse wrist curl: 7.5 kg × 10 each wrist, one working set; load basis unspecified. Exactly 10 reps; hold the load next exposure.
 - Seated cable row, skipping, shadowboxing and warm-up were not reported; no completion inferred.
 
+
+## Confirmed update: 2026-12-26 (Monday chest fly)
+- **Mon:** Pectoral fly (pec-fly machine, setting 5) replaces the cable crossover fly (user confirmed). Reason: more stable for 1 set to failure and already tracked on Fridays. The cable fly was never logged, so there is no history to carry over.
+- Machine incline chest press not added: the incline Smith machine press on Monday already covers it.
