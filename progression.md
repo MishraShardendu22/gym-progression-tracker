@@ -533,3 +533,7 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 ## Confirmed update: 2026-12-27 (calves)
 - **Sun:** standing Smith calf raise replaces the seated one, so it is now on Thu and Sun, 1 set each (user confirmed). Standing trains both calf muscles (Kinoshita 2023, PMID 38156065).
 - The seated calf raise record moved to `archive/`. Its logged set stays in `workout-log.csv`.
+
+## Confirmed update: 2026-12-27 (rear delts)
+- **Sat:** rear-delt fly replaces the cable face pull, so it is now on Tue and Sat, 1 set each (user confirmed). It loads the rear delts more directly and is easier to progress.
+- The face pull record moved to `archive/`. Its logged set stays in `workout-log.csv`.

@@ -6,7 +6,7 @@
     "wednesday": "Rest day: no gym, no skipping, no boxing, no wrist curls, no neck work",
     "thursday": "Legs A: Smith machine squat, Conventional deadlift, Seated leg curl, Leg extension, Smith calf raise, Tibialis raise, Plate-loaded ab crunch, neck isometrics",
     "friday": "Chest + Back B: Smith bench, Pectoral fly, Pull-ups, Seated cable row, Straight-arm cable pulldown",
-    "saturday": "Shoulders + Arms B: Cable lateral raise, Cable face pull, Overhead cable triceps extension, Machine preacher curl",
+    "saturday": "Shoulders + Arms B: Cable lateral raise, Rear-delt fly, Overhead cable triceps extension, Machine preacher curl",
     "sunday": "Legs B: Angled leg press, Romanian deadlift (barbell), Leg extension, Hip adduction, Hip abduction, Smith calf raise, Plate-loaded ab crunch, neck isometrics",
     "every_day": "Every day except Wednesday: 3 min easy skipping warm-up, lifting, skipping (6×1 min week of 21 Dec, 6×2 min from 28 Dec, 7–8×3 min from 4 Jan; half on legs days), shadowboxing 2 rounds, bag work 2 rounds (no bag: shadowboxing 3–4 rounds), then wrist curl (Mon/Thu/Sat) or reverse wrist curl (Tue/Fri/Sun), 1 set to failure."
   },
@@ -376,17 +376,6 @@
       ],
       "status": "2026-12-26: 33.75 kg machine stack × 8; user identified the pictured machine movement as preacher curl."
     },
-    "cable_face_pull": {
-      "latest_sets": [
-        {
-          "load_kg": 20,
-          "reps": 15,
-          "date": "2026-12-26",
-          "load_basis": "machine stack"
-        }
-      ],
-      "status": "2026-12-26: 20 kg machine stack × 15; new qualifying load PR."
-    },
     "smith_calf_raise": {
       "latest_sets": [
         {
@@ -493,7 +482,6 @@
         "item": "Dual cable crossover with pull-up bar",
         "exercises": [
           "Cable lateral raise",
-          "Cable face pull",
           "Overhead cable triceps extension",
           "Straight-arm cable pulldown",
           "Pull-ups"

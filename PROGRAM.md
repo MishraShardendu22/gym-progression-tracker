@@ -22,7 +22,7 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 | **Wed** | **Rest** | Nothing |
 | **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Smith calf raise · Tibialis raise · Plate-loaded ab crunch |
 | **Fri** | Chest + Back B | Smith bench · Pectoral fly · Pull-ups · Seated cable row · Straight-arm cable pulldown |
-| **Sat** | Shoulders + Arms B | Cable lateral raise · Cable face pull · Overhead cable triceps extension · Machine preacher curl |
+| **Sat** | Shoulders + Arms B | Cable lateral raise · Rear-delt fly · Overhead cable triceps extension · Machine preacher curl |
 | **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Hip abduction · Smith calf raise · Plate-loaded ab crunch |
 
 ## Every training day (Mon, Tue, Thu–Sun), in this order
@@ -47,7 +47,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Chest | Smith incline, Smith bench, pec fly ×2 | Presses for load; flies with a deep stretch. Incline covers the upper chest. |
 | Back | Lat pulldown, pull-ups, chest-supported low row, seated cable row, straight-arm pulldown | Vertical and horizontal pulls. The chest pad on the low row removes lower-back fatigue, so the set ends when the back fails. The straight-arm pulldown trains the lats at full stretch without biceps limiting it. |
 | Upper traps | Smith shrug (Mon) | Only direct work for the upper traps. Monday is furthest from Thursday's heavy deadlift, which also loads them. |
-| Side and rear delts | Cable lateral raise ×2, rear-delt fly, face pull | Cable and dumbbell lateral raises grow the side delts about equally (Larsen 2025). Front delts already get work from every press. |
+| Side and rear delts | Cable lateral raise ×2, rear-delt fly ×2 | Cable and dumbbell lateral raises grow the side delts about equally (Larsen 2025). Front delts already get work from every press. |
 | Biceps | Incline DB curl (Tue), machine preacher curl (Sat) | Incline curls grew the biceps more; preacher curls grew the brachialis and brachioradialis more (2026 MRI study, PMID 42829982). |
 | Triceps | Overhead cable triceps extension ×2 | Overhead extensions grew the triceps about 40% more than pushdowns (Maeo 2023). |
 | Quads | Smith squat, angled leg press, leg extension ×2 | Deep squats grow quads, glutes and adductors more than half squats (Kubo 2019). Leg extension isolates the quads. |
@@ -71,7 +71,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Pec fly machine | Pectoral fly; rear-delt fly (reversed) | 5 / not recorded |
 | Adjustable bench + dumbbells (up to ~30 kg) | Incline DB curl | – |
 | Life Fitness biceps curl / triceps extension machine | Machine preacher curl | not recorded |
-| Dual cable crossover with pull-up bar | Cable lateral raise, overhead triceps extension, face pull, straight-arm pulldown, pull-ups | – |
+| Dual cable crossover with pull-up bar | Cable lateral raise, overhead triceps extension, straight-arm pulldown, pull-ups | – |
 | Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
 | Plate-loaded low row (chest pad) | Chest-supported low row | – |
 | Smith machine | Smith machine squat, Smith bench, Smith incline, Smith calf raise, Smith shrug | – |

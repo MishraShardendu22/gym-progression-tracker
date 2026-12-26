@@ -181,5 +181,16 @@
       }
     ],
     "status": "2026-12-26: 50 kg total × 10; new qualifying load PR."
+  },
+  "cable_face_pull": {
+    "latest_sets": [
+      {
+        "load_kg": 20,
+        "reps": 15,
+        "date": "2026-12-26",
+        "load_basis": "machine stack"
+      }
+    ],
+    "status": "2026-12-26: 20 kg machine stack × 15; new qualifying load PR."
   }
 }

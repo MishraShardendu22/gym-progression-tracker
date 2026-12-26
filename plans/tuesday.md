@@ -21,7 +21,7 @@
 
 - **Shoulder press:** Combined press machine, setting 5.
 - **Cable lateral raise:** One arm at a time, low pulley, cable passing behind your back.
-- **Rear-delt fly:** Pec-fly machine reversed.
+- **Rear-delt fly:** Pec-fly machine reversed, chest on the pad. Palms facing each other (more rear-delt activity than palms down, Schoenfeld 2013).
 - **Incline dumbbell curl:** Bench at 45–60°, arms hanging behind the body.
 - **Overhead cable triceps extension:** Rope, facing away from the pulley, elbows next to your head. Grows triceps more than pushdowns (Maeo 2023).
 

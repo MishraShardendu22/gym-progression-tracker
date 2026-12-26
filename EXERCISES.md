@@ -18,7 +18,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-27
 | Smith shrug | Shrug, Smith machine shrug | Smith machine | total | Mon |
 | Shoulder press | – | Combined press machine, setting 5 | machine stack | Tue |
 | Cable lateral raise | Lateral raise | Cable crossover, low pulley | per hand | Tue, Sat |
-| Rear-delt fly | – | Pec fly machine, reversed | machine stack | Tue |
+| Rear-delt fly | – | Pec fly machine, reversed | machine stack | Tue, Sat |
 | Incline dumbbell curl | Incline curl | Adjustable bench + dumbbells | per dumbbell | Tue |
 | Overhead cable triceps extension | Overhead triceps extension, overhead cable extension | Cable crossover, rope | machine stack | Tue, Sat |
 | Smith machine squat | Smith squat | Smith machine | total | Thu |
@@ -33,7 +33,6 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-27
 | Pectoral fly | Pec fly, pec deck; rear-delt fly (label on rows before 2026-12-08 only) | Pec fly machine, setting 5 | machine stack | Mon, Fri |
 | Pull-ups | Weighted pull-ups (added weight) | Pull-up bar on the cable crossover | bodyweight / added weight | Fri |
 | Seated cable row | Seated row | Lat pulldown / row machine | machine stack | Fri |
-| Cable face pull | Face pull | Cable crossover, rope | machine stack | Sat |
 | Machine preacher curl | Preacher, preacher curl | Life Fitness biceps curl / triceps extension machine | machine stack | Sat |
 | Angled leg press | Leg press | Plate-loaded angled leg press | total | Sun |
 | Hip adduction | Adductor, hip adductor | Hip adductor / abductor machine | machine stack | Sun |

@@ -82,7 +82,7 @@
       "name": "Shoulders + Arms B",
       "exercises": [
         "Cable lateral raise",
-        "Cable face pull",
+        "Rear-delt fly",
         "Overhead cable triceps extension",
         "Machine preacher curl"
       ],
@@ -154,7 +154,6 @@
     "smith squat": "Smith machine squat",
     "leg curl": "Seated leg curl",
     "low row": "Chest-supported low row",
-    "face pull": "Cable face pull",
     "adductor": "Hip adduction",
     "hip adductor": "Hip adduction",
     "pec fly": "Pectoral fly",
@@ -211,7 +210,7 @@
     "Straight-arm cable pulldown": "Rope or bar on the high pulley, arms almost straight, hips back; start with arms overhead.",
     "Shoulder press": "Combined press machine, setting 5.",
     "Cable lateral raise": "One arm at a time, low pulley, cable passing behind your back.",
-    "Rear-delt fly": "Pec-fly machine reversed.",
+    "Rear-delt fly": "Pec-fly machine reversed, chest on the pad. Palms facing each other (more rear-delt activity than palms down, Schoenfeld 2013).",
     "Incline dumbbell curl": "Bench at 45–60°, arms hanging behind the body.",
     "Overhead cable triceps extension": "Rope, facing away from the pulley, elbows next to your head. Grows triceps more than pushdowns (Maeo 2023).",
     "Smith machine squat": "As deep as you can with a flat back. Stop at technical failure; no partials.",
@@ -225,7 +224,6 @@
     "Pectoral fly": "Pec-fly machine, setting 5, back flat on the pad. Let the arms open into a full chest stretch without shoulder pain.",
     "Pull-ups": "Max clean bodyweight reps. Above 12 reps, add weight.",
     "Seated cable row": "Let the shoulders reach forward at the start of each rep.",
-    "Cable face pull": "Rope at face height, pull to the forehead, elbows high.",
     "Angled leg press": "Plate-loaded. Lower until the knees are deep, without the lower back lifting off the pad.",
     "Hip adduction": "Adductor/abductor machine, legs squeezing in. Open as wide as is comfortable.",
     "Hip abduction": "Same machine as hip adduction, pads on the outside of the knees, legs pushing out. Start with the knees together, push as wide as you can, lower in 2–3 s without letting the weights slam.",
