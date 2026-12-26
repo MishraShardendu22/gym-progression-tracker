@@ -6,7 +6,7 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Smith machine squat | – | 30 kg × 10, 45 kg × 1, 24 Dec | **30 kg** (last time was heavy singles; this load is for 10+ reps) | 1 |
+| Smith machine squat | – | 30 kg × 10, 45 kg × 1, 24 Dec | **30 kg** (same: aim for 10+) | 1 |
 | Conventional deadlift | – | 50 kg × 2, 25 Dec | **42.5 kg** (last time was heavy singles; this load is for 3–6 reps, stop 1 short of failure) | 1 |
 | Seated leg curl | – | 80 kg × 15, 24 Dec | **83.75 kg** (+3.75: you got 15 reps) | 1 |
 | Leg extension | – | 55 kg × 17, 24 Dec | **58.75 kg** (+3.75: you got 17 reps) | 1 |

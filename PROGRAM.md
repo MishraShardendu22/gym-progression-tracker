@@ -5,7 +5,7 @@ Program version 2026-12-24. **Week starts Monday.** Time zone Asia/Kolkata. Mach
 Six training days, **Wednesday is the only rest day**. Every muscle is trained twice a week, and muscles that work together are never trained on back-to-back days in a way that tires the next session.
 
 ## Method (every exercise)
-- **1 working set per exercise,** except lat pulldown (Mon) and pull-ups (Fri): 2 sets, 2–3 min rest between them. A 2nd set is optional if the first went badly.
+- **1 working set per exercise,** except lat pulldown (Mon) and pull-ups (Fri): 2 sets, 2–3 min rest between them. If a set went badly, one more is fine; the best set counts for the next load.
 - **Load:** the heaviest load that allows 10+ clean reps.
 - **Lowering:** each rep goes down in 2–3 s, with a short pause in the stretch.
 - **Failure and partials:** go to failure, then keep doing half reps in the stretched half of the movement until you can't move the weight. This is called lengthened partials. Training at long muscle lengths grows muscle at least as well as full range alone (Wolf 2023 meta-analysis; Pedrosa 2022 leg extension; Kassiano 2023 calves).

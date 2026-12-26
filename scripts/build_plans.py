@@ -90,7 +90,10 @@ def next_load(ex: str, sets: list[dict]) -> str:
     loaded = [(num(r["load_kg"]), int(num(r["reps"]) or 0), r["load_basis"]) for r in sets if num(r["load_kg"]) is not None and r["reps"]]
     if not loaded:
         return "Max clean reps"
-    top = max(l for l, _, _ in loaded)
+    # The user sometimes repeats a set that went badly. Judge the heaviest set that
+    # reached a good rep count, so a bad set never sets the next load.
+    good = [l for l, r, _ in loaded if r >= (HEAVY[ex][0] if ex in HEAVY else 8)]
+    top = max(good or [l for l, _, _ in loaded])
     basis = next(b for l, _, b in loaded if l == top)
     reps_at_top = max(r for l, r, _ in loaded if l == top)
     step = STEP.get(basis, 2.5)

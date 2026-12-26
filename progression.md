@@ -541,3 +541,8 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 ## Confirmed update: 2026-12-27 (back)
 - **Mon and Fri:** straight-arm cable pulldown removed (user confirmed). Its logged set stays in `workout-log.csv`; its last performance moved to `archive/`.
 - **Second working sets instead:** lat pulldown (Mon) and pull-ups (Fri) are now 2 sets each, 2–3 min rest. Weekly back volume stays at 6 sets.
+
+## Confirmed update: 2026-12-27 (occasional extra sets)
+- The plan stays at 1 set per exercise (lat pulldown and pull-ups 2). The user sometimes adds one more set when the first felt bad and reports it to ChatGPT.
+- Every set is logged. The best set decides the next load and PRs, and the extra set doesn't change the plan.
+- `scripts/build_plans.py` fixed: a bad heavy set followed by a good lighter one no longer cuts the next load.
