@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "weekly_schedule": {
-    "monday": "Chest + Back A: Incline Smith machine press, Pectoral fly, Lat pulldown, Chest-supported low row, Straight-arm cable pulldown",
+    "monday": "Chest + Back A: Smith incline, Pectoral fly, Lat pulldown, Chest-supported low row, Straight-arm cable pulldown",
     "tuesday": "Shoulders + Arms A: Shoulder press, Cable lateral raise, Rear-delt fly, Incline dumbbell curl, Overhead cable triceps extension",
     "wednesday": "Rest day: no gym, no skipping, no boxing, no wrist curls, no neck work",
     "thursday": "Legs A: Smith machine squat, Conventional deadlift, Seated leg curl, Leg extension, Calf raise, Plate-loaded ab crunch, neck isometrics",
-    "friday": "Chest + Back B: Smith machine bench press, Pectoral fly, Pull-ups, Seated cable row, Straight-arm cable pulldown",
+    "friday": "Chest + Back B: Smith bench, Pectoral fly, Pull-ups, Seated cable row, Straight-arm cable pulldown",
     "saturday": "Shoulders + Arms B: Cable lateral raise, Cable face pull, Bayesian cable curl, EZ-bar skull crusher, Preacher curl",
     "sunday": "Legs B: Angled leg press, Romanian deadlift (barbell), Leg extension, Hip adduction, Calf raise, Decline sit-up, neck isometrics",
     "every_day": "Every day except Wednesday: seated knee raises warm-up, lifting, skipping (6×1 min week of 21 Dec, 6×2 min from 28 Dec, 7–8×3 min from 4 Jan; half on legs days), shadowboxing 3–4 rounds, then wrist curl (Mon/Thu/Sat) or reverse wrist curl (Tue/Fri/Sun), 1 set to failure."
@@ -124,12 +124,13 @@
       "machine_setting": null,
       "latest_sets": [
         {
-          "load_kg": 60,
-          "reps": 6,
-          "date": "2026-12-14"
+          "load_kg": 63.75,
+          "reps": 9,
+          "date": "2026-12-25",
+          "load_basis": "machine stack"
         }
       ],
-      "status": "2026-12-14: 60 kg x 6, one reported set. Machine setting unknown."
+      "status": "2026-12-25: 63.75 kg × 9, one working set; below the 10-rep load-PR threshold."
     },
     "pectoral_fly": {
       "machine_setting": 5,
@@ -275,13 +276,19 @@
     "deadlift": {
       "latest_sets": [
         {
+          "load_kg": 50,
+          "reps": 2,
+          "date": "2026-12-25",
+          "load_basis": "total"
+        },
+        {
           "load_kg": 80,
           "reps": null,
           "date": "2026-12-23",
           "load_basis": "unspecified"
         }
       ],
-      "status": "2026-12-23: Conventional deadlift 80 kg, user-reported PR; reps not reported."
+      "status": "2026-12-25: conventional deadlift 50 kg × 2, additional set below the prescribed 3–6-rep range. 2026-12-23: user-reported 80 kg PR, reps not reported."
     },
     "weighted_pull_ups": {
       "added_load_kg": 12.5,
@@ -433,16 +440,22 @@
       ],
       "status": "2026-12-24: 7.5 kg total × 5. User described this as abdominal oblique crunch; catalogue canonical name used. Failure status not reported."
     },
-    "smith_machine_bench_press": {
+    "smith_bench": {
       "latest_sets": [
         {
           "load_kg": 35,
           "reps": 9,
           "date": "2026-12-25",
           "load_basis": "total"
+        },
+        {
+          "load_kg": 40,
+          "reps": 9,
+          "date": "2026-12-25",
+          "load_basis": "total"
         }
       ],
-      "status": "2026-12-25: 35 kg × 9, one working set; below the 10-rep load-PR threshold. Previous user-reported 35 kg PR had unspecified reps."
+      "status": "2026-12-25: Smith bench 35 kg × 9 and 40 kg × 9; both below the 10-rep load-PR threshold."
     },
     "angled_leg_press": {
       "latest_sets": [
@@ -657,5 +670,10 @@
     "timezone": "Asia/Kolkata",
     "note": "Daily workout message, every day; on Wednesday it says rest day and previews Thursday."
   },
-  "program_version": "2026-12-21"
+  "program_version": "2026-12-21",
+  "latest_bodyweight": {
+    "weight_kg": 52.2,
+    "date": "2026-12-25",
+    "source": "user-reported"
+  }
 }

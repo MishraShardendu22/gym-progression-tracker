@@ -17,11 +17,11 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 
 | Day | Session | Exercises (1 set each) |
 |---|---|---|
-| **Mon** | Chest + Back A | Incline Smith machine press · Pectoral fly · Lat pulldown · Chest-supported low row · Straight-arm cable pulldown |
+| **Mon** | Chest + Back A | Smith incline · Pectoral fly · Lat pulldown · Chest-supported low row · Straight-arm cable pulldown |
 | **Tue** | Shoulders + Arms A | Shoulder press · Cable lateral raise · Rear-delt fly · Incline dumbbell curl · Overhead cable triceps extension |
 | **Wed** | **Rest** | Nothing |
 | **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Calf raise · Plate-loaded ab crunch |
-| **Fri** | Chest + Back B | Smith machine bench press · Pectoral fly · Pull-ups · Seated cable row · Straight-arm cable pulldown |
+| **Fri** | Chest + Back B | Smith bench · Pectoral fly · Pull-ups · Seated cable row · Straight-arm cable pulldown |
 | **Sat** | Shoulders + Arms B | Cable lateral raise · Cable face pull · Bayesian cable curl · EZ-bar skull crusher · Preacher curl |
 | **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Calf raise · Decline sit-up |
 
@@ -43,7 +43,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 
 | Muscle | Exercises | Reason |
 |---|---|---|
-| Chest | Incline Smith machine press, Smith machine bench press, pec fly ×2 | Presses for load; flies with a deep stretch. Incline covers the upper chest. |
+| Chest | Smith incline, Smith bench, pec fly ×2 | Presses for load; flies with a deep stretch. Incline covers the upper chest. |
 | Back | Lat pulldown, pull-ups, chest-supported low row, seated cable row, straight-arm pulldown | Vertical and horizontal pulls. The chest pad on the low row removes lower-back fatigue, so the set ends when the back fails. The straight-arm pulldown trains the lats at full stretch without biceps limiting it. |
 | Side and rear delts | Cable lateral raise ×2, rear-delt fly, face pull | Cable and dumbbell lateral raises grow the side delts about equally (Larsen 2025). Front delts already get work from every press. |
 | Biceps | Incline DB curl, Bayesian cable curl, preacher curl | Incline curls grew the biceps more; preacher curls grew the brachialis and brachioradialis more (2026 MRI study, PMID 42829982). |
@@ -69,7 +69,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Dual cable crossover with pull-up bar | Cable lateral raise, overhead triceps extension, Bayesian curl, face pull, straight-arm pulldown, pull-ups | – |
 | Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
 | Plate-loaded low row (chest pad) | Chest-supported low row | – |
-| Smith machine | Smith machine squat, Smith machine bench press, incline Smith machine press | – |
+| Smith machine | Smith machine squat, Smith bench, incline Smith machine press | – |
 | Barbells, EZ-curl bars | Conventional deadlift, barbell RDL, EZ-bar skull crusher | – |
 | Leg extension / leg curl combo | Leg extension, seated leg curl | not recorded |
 | Plate-loaded angled leg press | Angled leg press | – |

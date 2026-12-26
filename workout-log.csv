@@ -354,7 +354,7 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-20,Sunday,Smith machine squat,,working,1,30,unspecified,,,User-reported PR; reps not reported. Date from the user's chat screenshot (52.4 kg body weight = 20 Dec).
 2026-12-20,Sunday,Plate-loaded ab crunch,,working,1,6.25,total,,,User-reported PR; reps not reported. Date from the user's chat screenshot (52.4 kg body weight = 20 Dec).
 2026-12-20,Sunday,Conventional deadlift,,working,1,80,unspecified,,,User-reported PR; reps not reported. Date from the user's chat screenshot (52.4 kg body weight = 20 Dec).
-2026-12-20,Sunday,Smith machine bench press,,working,1,35,unspecified,,,User-reported PR; reps not reported. Date from the user's chat screenshot (52.4 kg body weight = 20 Dec).
+2026-12-20,Sunday,Smith bench,,working,1,35,unspecified,,,User-reported PR; reps not reported. Date from the user's chat screenshot (52.4 kg body weight = 20 Dec).
 2026-12-20,Sunday,Angled leg press,,working,1,55,total,,,User-reported PR; reps not reported. Date from the user's chat screenshot (52.4 kg body weight = 20 Dec).
 2026-12-20,Sunday,Overhead cable triceps extension,,working,1,15,machine stack,,,User-reported PR; reps not reported. Same day as the other reported lifts (user confirmed 2026-12-25).
 2026-12-21,Monday,Seated knee raises,,warm-up,1,bodyweight,bodyweight,46,,
@@ -382,7 +382,7 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-23,Wednesday,Smith machine squat,,working,1,30,unspecified,,,User-reported PR; reps not reported. Date confirmed by the user on 2026-12-25.
 2026-12-23,Wednesday,Plate-loaded ab crunch,,working,1,6.25,total,,,User-reported PR; reps not reported. Date confirmed by the user on 2026-12-25.
 2026-12-23,Wednesday,Conventional deadlift,,working,1,80,unspecified,,,User-reported PR; reps not reported. Date confirmed by the user on 2026-12-25.
-2026-12-23,Wednesday,Smith machine bench press,,working,1,35,unspecified,,,User-reported PR; reps not reported. Date confirmed by the user on 2026-12-25.
+2026-12-23,Wednesday,Smith bench,,working,1,35,unspecified,,,User-reported PR; reps not reported. Date confirmed by the user on 2026-12-25.
 2026-12-23,Wednesday,Angled leg press,,working,1,55,total,,,User-reported PR; reps not reported. Date confirmed by the user on 2026-12-25.
 2026-12-23,Wednesday,Overhead cable triceps extension,,working,1,15,machine stack,,,User-reported PR; reps not reported. Date confirmed by the user on 2026-12-25.
 2026-12-24,Thursday,Smith machine squat,,working,1,30,total,10,,
@@ -394,8 +394,11 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-24,Thursday,Seated leg curl,,working,1,80,machine stack,15,,
 2026-12-24,Thursday,Plate-loaded ab crunch,,working,1,7.5,total,5,,User described the movement as abdominal oblique crunch; catalogue canonical name used.
 2026-12-24,Thursday,Leg extension,,working,1,55,machine stack,17,,
-2026-12-25,Friday,Smith machine bench press,,working,1,35,total,9,,
+2026-12-25,Friday,Smith bench,,working,1,35,total,9,,
 2026-12-25,Friday,Pectoral fly,5,working,1,48.75,machine stack,9,,
 2026-12-25,Friday,Pull-ups,,working,1,,bodyweight,9,,
 2026-12-25,Friday,Straight-arm cable pulldown,,working,1,17.6,machine stack,8,,"User described this as straight-arm cable row; canonical exercise name used."
 2026-12-25,Friday,Reverse wrist curl,,working,1,7.5,unspecified,10,,"10 reps each wrist."
+2026-12-25,Friday,Smith bench,,working,2,40,total,9,,
+2026-12-25,Friday,Seated cable row,,working,1,63.75,machine stack,9,,
+2026-12-25,Friday,Conventional deadlift,,working,1,50,total,2,,User-reported additional lift; below the prescribed 3–6-rep target.
