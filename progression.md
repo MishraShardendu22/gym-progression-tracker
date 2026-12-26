@@ -520,3 +520,6 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Bayesian cable curl is off the schedule. Its log rows and PR stay.
 - "Preacher curl" is now called "Machine preacher curl". The one logged set (2026-12-26, 33.75 kg × 8) was already on this machine. The dumbbell version was never logged.
 - The older "Biceps curl" rows (setting 5, up to 45 kg) stay separate: it is not confirmed that they were on this machine.
+
+## Confirmed update: 2026-12-27 (upper traps)
+- **Mon:** Smith shrug added at the end of lifting, 1 set (user said they can do shrugs on the Smith machine). It fills the last light spot in the back work.

@@ -24,7 +24,8 @@
         "Pectoral fly",
         "Lat pulldown",
         "Chest-supported low row",
-        "Straight-arm cable pulldown"
+        "Straight-arm cable pulldown",
+        "Smith shrug"
       ],
       "daily_block": true,
       "neck": false,
@@ -189,6 +190,11 @@
     "conventional deadlift": "Conventional deadlift",
     "conventional": "Conventional deadlift",
     "dl": "Conventional deadlift",
+    "shrug": "Smith shrug",
+    "shrugs": "Smith shrug",
+    "smith shrugs": "Smith shrug",
+    "smith machine shrug": "Smith shrug",
+    "smith machine shrugs": "Smith shrug",
     "preacher": "Machine preacher curl",
     "preacher curl": "Machine preacher curl",
     "preacher curls": "Machine preacher curl",
@@ -234,6 +240,7 @@
     "Hip adduction": "Adductor/abductor machine, legs squeezing in. Open as wide as is comfortable.",
     "Hip abduction": "Same machine as hip adduction, pads on the outside of the knees, legs pushing out. Start with the knees together, push as wide as you can, lower in 2–3 s without letting the weights slam.",
     "Decline sit-up": "Harco decline bench; hold a plate on the chest once you pass 20 reps.",
+    "Smith shrug": "Smith bar at mid-thigh, hands just outside the legs, arms straight. Lift the shoulders straight up towards the ears, hold 1 s, lower in 2–3 s until you feel the traps stretch. No rolling the shoulders, no bending the elbows.",
     "Machine preacher curl": "Life Fitness biceps / triceps machine, on the biceps curl side. Set the seat so the backs of your upper arms lie flat on the pad and your elbows line up with the machine's pivot. Lower in 2–3 s until the arms are almost straight, no bouncing at the bottom.",
     "Romanian deadlift (barbell)": "Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials."
   },
