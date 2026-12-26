@@ -14,7 +14,6 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-27
 | Smith incline | Incline Smith machine press, Incline Smith press, incline bench; from 2026-12-28 also a plain "incline press" | Smith machine + adjustable bench at about 30° | total | Mon |
 | Lat pulldown | Grip-named rows before 2026-12-11; combo sets before 2026-12-21 | Lat pulldown / row machine | machine stack | Mon |
 | Chest-supported low row | Low row | Plate-loaded low row with chest pad | total | Mon |
-| Straight-arm cable pulldown | Straight-arm pulldown | Cable crossover, high pulley | machine stack | Mon, Fri |
 | Smith shrug | Shrug, Smith machine shrug | Smith machine | total | Mon |
 | Shoulder press | – | Combined press machine, setting 5 | machine stack | Tue |
 | Cable lateral raise | Lateral raise | Cable crossover, low pulley | per hand | Tue, Sat |

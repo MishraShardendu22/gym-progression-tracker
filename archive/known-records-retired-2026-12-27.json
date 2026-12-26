@@ -192,5 +192,16 @@
       }
     ],
     "status": "2026-12-26: 20 kg machine stack × 15; new qualifying load PR."
+  },
+  "straight_arm_cable_pulldown": {
+    "latest_sets": [
+      {
+        "load_kg": 17.6,
+        "reps": 8,
+        "date": "2026-12-25",
+        "load_basis": "machine stack"
+      }
+    ],
+    "status": "2026-12-25: 17.6 kg × 8, one working set. User called this straight-arm cable row; canonical name used. Below the 10-rep load-PR threshold."
   }
 }

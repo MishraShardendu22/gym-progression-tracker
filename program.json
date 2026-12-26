@@ -24,7 +24,6 @@
         "Pectoral fly",
         "Lat pulldown",
         "Chest-supported low row",
-        "Straight-arm cable pulldown",
         "Smith shrug"
       ],
       "daily_block": true,
@@ -71,8 +70,7 @@
         "Smith bench",
         "Pectoral fly",
         "Pull-ups",
-        "Seated cable row",
-        "Straight-arm cable pulldown"
+        "Seated cable row"
       ],
       "daily_block": true,
       "neck": false,
@@ -160,7 +158,6 @@
     "pec deck": "Pectoral fly",
     "pec dec": "Pectoral fly",
     "pec deck fly": "Pectoral fly",
-    "straight-arm pulldown": "Straight-arm cable pulldown",
     "ab crunch machine": "Plate-loaded ab crunch",
     "abdominal oblique crunch": "Plate-loaded ab crunch",
     "ab oblique crunch": "Plate-loaded ab crunch",
@@ -207,7 +204,6 @@
     "Smith incline": "Bench at about 30° under the Smith bar, lined up so the bar comes down to your upper chest. Set the safety stops so the bar can just touch your chest and go no lower. Lower for 2–3 s, press to failure, then hook the bar. No partials.",
     "Lat pulldown": "One grip, slightly wider than shoulders. Let the bar pull your arms fully straight at the top.",
     "Chest-supported low row": "Plate-loaded row with chest pad. Let the shoulders reach forward at the start of each rep.",
-    "Straight-arm cable pulldown": "Rope or bar on the high pulley, arms almost straight, hips back; start with arms overhead.",
     "Shoulder press": "Combined press machine, setting 5.",
     "Cable lateral raise": "One arm at a time, low pulley, cable passing behind your back.",
     "Rear-delt fly": "Pec-fly machine reversed, chest on the pad. Palms facing each other (more rear-delt activity than palms down, Schoenfeld 2013).",
@@ -231,7 +227,10 @@
     "Machine preacher curl": "Life Fitness biceps / triceps machine, on the biceps curl side. Set the seat so the backs of your upper arms lie flat on the pad and your elbows line up with the machine's pivot. Lower in 2–3 s until the arms are almost straight, no bouncing at the bottom.",
     "Romanian deadlift (barbell)": "Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials."
   },
-  "extra_sets": {},
+  "extra_sets": {
+    "Lat pulldown": 2,
+    "Pull-ups": 2
+  },
   "latest_review": "reviews/2026-12-21.md",
   "program_start": "2026-12-21"
 }

@@ -5,7 +5,7 @@ Program version 2026-12-24. **Week starts Monday.** Time zone Asia/Kolkata. Mach
 Six training days, **Wednesday is the only rest day**. Every muscle is trained twice a week, and muscles that work together are never trained on back-to-back days in a way that tires the next session.
 
 ## Method (every exercise)
-- **1 working set per exercise.** A 2nd set is optional if the first went badly.
+- **1 working set per exercise,** except lat pulldown (Mon) and pull-ups (Fri): 2 sets, 2–3 min rest between them. A 2nd set is optional if the first went badly.
 - **Load:** the heaviest load that allows 10+ clean reps.
 - **Lowering:** each rep goes down in 2–3 s, with a short pause in the stretch.
 - **Failure and partials:** go to failure, then keep doing half reps in the stretched half of the movement until you can't move the weight. This is called lengthened partials. Training at long muscle lengths grows muscle at least as well as full range alone (Wolf 2023 meta-analysis; Pedrosa 2022 leg extension; Kassiano 2023 calves).
@@ -15,13 +15,13 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 
 ## Weekly split
 
-| Day | Session | Exercises (1 set each) |
+| Day | Session | Exercises (1 set each unless ×2) |
 |---|---|---|
-| **Mon** | Chest + Back A | Smith incline · Pectoral fly · Lat pulldown · Chest-supported low row · Straight-arm cable pulldown · Smith shrug |
+| **Mon** | Chest + Back A | Smith incline · Pectoral fly · Lat pulldown ×2 · Chest-supported low row · Smith shrug |
 | **Tue** | Shoulders + Arms A | Shoulder press · Cable lateral raise · Rear-delt fly · Incline dumbbell curl · Overhead cable triceps extension |
 | **Wed** | **Rest** | Nothing |
 | **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Smith calf raise · Tibialis raise · Plate-loaded ab crunch |
-| **Fri** | Chest + Back B | Smith bench · Pectoral fly · Pull-ups · Seated cable row · Straight-arm cable pulldown |
+| **Fri** | Chest + Back B | Smith bench · Pectoral fly · Pull-ups ×2 · Seated cable row |
 | **Sat** | Shoulders + Arms B | Cable lateral raise · Rear-delt fly · Overhead cable triceps extension · Machine preacher curl |
 | **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Hip abduction · Smith calf raise · Plate-loaded ab crunch |
 
@@ -45,7 +45,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Muscle | Exercises | Reason |
 |---|---|---|
 | Chest | Smith incline, Smith bench, pec fly ×2 | Presses for load; flies with a deep stretch. Incline covers the upper chest. |
-| Back | Lat pulldown, pull-ups, chest-supported low row, seated cable row, straight-arm pulldown | Vertical and horizontal pulls. The chest pad on the low row removes lower-back fatigue, so the set ends when the back fails. The straight-arm pulldown trains the lats at full stretch without biceps limiting it. |
+| Back | Lat pulldown (2 sets), pull-ups (2 sets), chest-supported low row, seated cable row | Vertical and horizontal pulls. The chest pad on the low row removes lower-back fatigue, so the set ends when the back fails. 6 back sets a week. |
 | Upper traps | Smith shrug (Mon) | Only direct work for the upper traps. Monday is furthest from Thursday's heavy deadlift, which also loads them. |
 | Side and rear delts | Cable lateral raise ×2, rear-delt fly ×2 | Cable and dumbbell lateral raises grow the side delts about equally (Larsen 2025). Front delts already get work from every press. |
 | Biceps | Incline DB curl (Tue), machine preacher curl (Sat) | Incline curls grew the biceps more; preacher curls grew the brachialis and brachioradialis more (2026 MRI study, PMID 42829982). |
@@ -71,7 +71,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Pec fly machine | Pectoral fly; rear-delt fly (reversed) | 5 / not recorded |
 | Adjustable bench + dumbbells (up to ~30 kg) | Incline DB curl | – |
 | Life Fitness biceps curl / triceps extension machine | Machine preacher curl | not recorded |
-| Dual cable crossover with pull-up bar | Cable lateral raise, overhead triceps extension, straight-arm pulldown, pull-ups | – |
+| Dual cable crossover with pull-up bar | Cable lateral raise, overhead triceps extension, pull-ups | – |
 | Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
 | Plate-loaded low row (chest pad) | Chest-supported low row | – |
 | Smith machine | Smith machine squat, Smith bench, Smith incline, Smith calf raise, Smith shrug | – |

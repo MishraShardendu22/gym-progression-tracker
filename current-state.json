@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "weekly_schedule": {
-    "monday": "Chest + Back A: Smith incline, Pectoral fly, Lat pulldown, Chest-supported low row, Straight-arm cable pulldown, Smith shrug",
+    "monday": "Chest + Back A: Smith incline, Pectoral fly, Lat pulldown (2 sets), Chest-supported low row, Smith shrug",
     "tuesday": "Shoulders + Arms A: Shoulder press, Cable lateral raise, Rear-delt fly, Incline dumbbell curl, Overhead cable triceps extension",
     "wednesday": "Rest day: no gym, no skipping, no boxing, no wrist curls, no neck work",
     "thursday": "Legs A: Smith machine squat, Conventional deadlift, Seated leg curl, Leg extension, Smith calf raise, Tibialis raise, Plate-loaded ab crunch, neck isometrics",
-    "friday": "Chest + Back B: Smith bench, Pectoral fly, Pull-ups, Seated cable row, Straight-arm cable pulldown",
+    "friday": "Chest + Back B: Smith bench, Pectoral fly, Pull-ups (2 sets), Seated cable row",
     "saturday": "Shoulders + Arms B: Cable lateral raise, Rear-delt fly, Overhead cable triceps extension, Machine preacher curl",
     "sunday": "Legs B: Angled leg press, Romanian deadlift (barbell), Leg extension, Hip adduction, Hip abduction, Smith calf raise, Plate-loaded ab crunch, neck isometrics",
     "every_day": "Every day except Wednesday: 3 min easy skipping warm-up, lifting, skipping (6×1 min week of 21 Dec, 6×2 min from 28 Dec, 7–8×3 min from 4 Jan; half on legs days), shadowboxing 2 rounds, bag work 2 rounds (no bag: shadowboxing 3–4 rounds), then wrist curl (Mon/Thu/Sat) or reverse wrist curl (Tue/Fri/Sun), 1 set to failure."
@@ -18,14 +18,14 @@
       "days": [
         "Monday"
       ],
-      "working_sets": 1,
+      "working_sets": 2,
       "note": "One grip from 2026-12-21. Older rows are combo sets (very-wide → wide → close)."
     },
     "pull_ups": {
       "days": [
         "Friday"
       ],
-      "working_sets": 1,
+      "working_sets": 2,
       "effort": "maximum clean bodyweight reps; add weight above 12"
     },
     "neck": {
@@ -321,17 +321,6 @@
       ],
       "status": "2026-12-24: 55 kg machine stack × 17. Machine setting and failure status not reported."
     },
-    "straight_arm_cable_pulldown": {
-      "latest_sets": [
-        {
-          "load_kg": 17.6,
-          "reps": 8,
-          "date": "2026-12-25",
-          "load_basis": "machine stack"
-        }
-      ],
-      "status": "2026-12-25: 17.6 kg × 8, one working set. User called this straight-arm cable row; canonical name used. Below the 10-rep load-PR threshold."
-    },
     "smith_incline": {
       "latest_sets": [
         {
@@ -483,7 +472,6 @@
         "exercises": [
           "Cable lateral raise",
           "Overhead cable triceps extension",
-          "Straight-arm cable pulldown",
           "Pull-ups"
         ]
       },
@@ -555,13 +543,13 @@
     "instruction": "See PROGRAM.md for the current equipment table."
   },
   "training_method": {
-    "working_sets": "1 per exercise to failure, then lengthened partials; optional 2nd set",
+    "working_sets": "1 per exercise to failure, then lengthened partials; lat pulldown and pull-ups 2 sets, 2–3 min rest; optional 2nd set on the rest",
     "rep_rule": "Heaviest practical load allowing at least 10 clean reps, then continue to failure. 10 is a floor, not a cap.",
     "failure_definition": "Next clean concentric rep impossible, then half reps in the stretched half until the weight won't move. Smith squat, barbell RDL and neck stop at technical failure.",
     "next_session_load_rule": "Above 10 at failure: smallest practical increase. Below 10: hold or reduce. Exactly 10: hold unless trend supports increase.",
     "warm_up": "Easy skipping, 3 min, until warm.",
     "exercise_order": "Follow PROGRAM.md: warm-up, lifting, skipping, shadowboxing, bag work, forearms; neck isometrics on Thursday and Sunday.",
-    "lat_pulldown": "1 set, one grip slightly wider than the shoulders, one row in the log.",
+    "lat_pulldown": "2 sets, one grip slightly wider than the shoulders, one row per set in the log.",
     "tempo": "Lower each rep in 2–3 s with a short pause in the stretch."
   },
   "canonical_documents": {

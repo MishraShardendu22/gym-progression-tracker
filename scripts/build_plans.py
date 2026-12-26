@@ -195,7 +195,7 @@ def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -
     lines += [
         f"**1. Warm-up:** easy skipping. {detail.get('Easy skipping', '')}".rstrip(),
         "",
-        "**2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, "
+        "**2. Lifting.** One set per exercise (a 2nd is optional), or 2 where the Sets column says 2, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, "
         "lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. "
         "Squat and RDL stop at technical failure and the conventional deadlift 1 rep before failure, no partials.",
         "",

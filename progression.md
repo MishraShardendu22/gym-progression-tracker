@@ -537,3 +537,7 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 ## Confirmed update: 2026-12-27 (rear delts)
 - **Sat:** rear-delt fly replaces the cable face pull, so it is now on Tue and Sat, 1 set each (user confirmed). It loads the rear delts more directly and is easier to progress.
 - The face pull record moved to `archive/`. Its logged set stays in `workout-log.csv`.
+
+## Confirmed update: 2026-12-27 (back)
+- **Mon and Fri:** straight-arm cable pulldown removed (user confirmed). Its logged set stays in `workout-log.csv`; its last performance moved to `archive/`.
+- **Second working sets instead:** lat pulldown (Mon) and pull-ups (Fri) are now 2 sets each, 2–3 min rest. Weekly back volume stays at 6 sets.
