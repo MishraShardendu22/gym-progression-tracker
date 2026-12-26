@@ -170,5 +170,16 @@
       }
     ],
     "status": "2026-12-26: 10 kg × 10; load basis unspecified."
+  },
+  "seated_smith_calf_raise": {
+    "latest_sets": [
+      {
+        "load_kg": 50,
+        "reps": 10,
+        "date": "2026-12-26",
+        "load_basis": "total"
+      }
+    ],
+    "status": "2026-12-26: 50 kg total × 10; new qualifying load PR."
   }
 }

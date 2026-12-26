@@ -26,8 +26,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-27
 | Leg extension | – | Leg extension / leg curl combo | machine stack | Thu, Sun |
 | Conventional deadlift | Deadlift | Barbell | total | Thu |
 | Romanian deadlift (barbell) | Barbell RDL, RDL | Barbell | total | Sun |
-| Smith calf raise | Smith machine calf raise; from 2026-12-26 also a plain "calf raise" on any other day | Smith machine + stable plate or step | total | Thu |
-| Seated Smith calf raise | Seated calf raise; from 2026-12-26 also a plain "calf raise" reported on a Sunday | Smith machine + flat bench + plate or step | total | Sun |
+| Smith calf raise | Smith machine calf raise; from 2026-12-26 also a plain "calf raise" | Smith machine + stable plate or step | total | Thu, Sun |
 | Tibialis raise | Tibialis raises | Wall | bodyweight | Thu |
 | Plate-loaded ab crunch | Abdominal oblique crunch, oblique crunch, ab crunch machine | Plate-loaded abdominal crunch machine | total | Thu, Sun |
 | Smith bench | Bench, bench press, Smith machine bench press | Smith machine + flat bench | total | Fri |

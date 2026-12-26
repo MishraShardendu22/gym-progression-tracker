@@ -23,7 +23,7 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 | **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Smith calf raise · Tibialis raise · Plate-loaded ab crunch |
 | **Fri** | Chest + Back B | Smith bench · Pectoral fly · Pull-ups · Seated cable row · Straight-arm cable pulldown |
 | **Sat** | Shoulders + Arms B | Cable lateral raise · Cable face pull · Overhead cable triceps extension · Machine preacher curl |
-| **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Hip abduction · Seated Smith calf raise · Plate-loaded ab crunch |
+| **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Hip abduction · Smith calf raise · Plate-loaded ab crunch |
 
 ## Every training day (Mon, Tue, Thu–Sun), in this order
 1. **Warm-up:** easy skipping, 3 min. This is on top of the skipping rounds after lifting.
@@ -54,7 +54,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Hamstrings | Seated leg curl (Thu), barbell RDL (Sun) | Seated curls grew hamstrings more than lying curls, 14% vs 9% (Maeo 2021). Stiff-leg deadlifts mainly grew the semimembranosus, knee-flexion (Nordic) work the semitendinosus (PMID 40586278), so both stay. |
 | Glutes, adductors | Squat, leg press, conventional deadlift, RDL, hip adduction | The adductors are a large part of the thigh and only get trained hard with deep squats or the machine. |
 | Outer hips (gluteus medius, minimus) | Hip abduction | Squats, leg press and deadlifts mostly train the gluteus maximus; this is the only direct work for the side of the hip. |
-| Calves | Smith calf raise, knees straight (Thu); seated Smith calf raise, knees bent (Sun) | Straight knees stretch the gastrocnemius; bent knees shift the work to the soleus. Lengthened partials grew it more than full range (Kassiano 2023). |
+| Calves | Smith calf raise, standing, knees straight, ×2 (Thu, Sun) | Standing grew the gastrocnemius far more than seated (9–12% vs under 2%) and the soleus about the same (Kinoshita 2023), so seated is not needed. Bottom-half reps grew the medial gastrocnemius more than full range (Kassiano 2023). |
 | Shins | Tibialis raise (Thu) | Only direct work for the tibialis anterior. |
 | Abs | Plate-loaded ab crunch (abdominal oblique crunch) ×2: Thu, Sun | User feels this machine hits the abs hardest, and it can be loaded in small steps. It is the only ab exercise. |
 
@@ -74,7 +74,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Dual cable crossover with pull-up bar | Cable lateral raise, overhead triceps extension, face pull, straight-arm pulldown, pull-ups | – |
 | Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
 | Plate-loaded low row (chest pad) | Chest-supported low row | – |
-| Smith machine | Smith machine squat, Smith bench, Smith incline, Smith calf raise, seated Smith calf raise, Smith shrug | – |
+| Smith machine | Smith machine squat, Smith bench, Smith incline, Smith calf raise, Smith shrug | – |
 | Barbells | Conventional deadlift, barbell RDL | – |
 | Leg extension / leg curl combo | Leg extension, seated leg curl | not recorded |
 | Plate-loaded angled leg press | Angled leg press | – |

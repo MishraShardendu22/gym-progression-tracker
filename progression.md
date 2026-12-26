@@ -529,3 +529,7 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Their PRs and last performances moved to `archive/personal-records-retired-2026-12-27.csv` and `archive/known-records-retired-2026-12-27.json`. `workout-log.csv` and `sessions/` are unchanged.
 - `program.json` keeps a few old-name aliases only so that past log rows still group correctly.
 - Stale notes fixed in `current-state.json`: neck days, exercise order and the old lat pulldown combo.
+
+## Confirmed update: 2026-12-27 (calves)
+- **Sun:** standing Smith calf raise replaces the seated one, so it is now on Thu and Sun, 1 set each (user confirmed). Standing trains both calf muscles (Kinoshita 2023, PMID 38156065).
+- The seated calf raise record moved to `archive/`. Its logged set stays in `workout-log.csv`.
