@@ -6,15 +6,15 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Smith machine bench press | – | 35 kg × 9, 25 Dec | **35 kg** (same: aim for 10+) | 1 |
+| Smith bench | – | 35 kg × 9, 40 kg × 9, 25 Dec | **40 kg** (same: aim for 10+) | 1 |
 | Pectoral fly | 5 | 48.75 kg × 9, 25 Dec | **48.75 kg** (same: aim for 10+) | 1 |
 | Pull-ups | – | BW × 9, 25 Dec | **max clean reps** (best 9) | 1 |
-| Seated cable row | – | 60 kg × 6, 14 Dec | **56.25 kg** (−3.75: only 6 reps last time) | 1 |
+| Seated cable row | – | 63.75 kg × 9, 25 Dec | **63.75 kg** (same: aim for 10+) | 1 |
 | Straight-arm cable pulldown | – | 17.6 kg × 8, 25 Dec | **17.6 kg** (same: aim for 10+) | 1 |
 
 **How to do them**
 
-- **Smith machine bench press:** Flat bench under the Smith bar; bar touches the lower chest, elbows about 45° from the body. Set the safety stops so the bar can just touch your chest and go no lower, so failing alone is safe. Stop at technical failure; no partials.
+- **Smith bench:** Flat bench under the Smith bar; bar touches the lower chest, elbows about 45° from the body. Set the safety stops so the bar can just touch your chest and go no lower, so failing alone is safe. Stop at technical failure; no partials.
 - **Pectoral fly:** Pec-fly machine, setting 5, back flat on the pad. Let the arms open into a full chest stretch without shoulder pain.
 - **Pull-ups:** Max clean bodyweight reps. Above 12 reps, add weight.
 - **Seated cable row:** Let the shoulders reach forward at the start of each rep.
