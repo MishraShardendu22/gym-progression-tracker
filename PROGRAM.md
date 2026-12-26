@@ -23,7 +23,7 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 | **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Smith calf raise · Plate-loaded ab crunch |
 | **Fri** | Chest + Back B | Smith bench · Pectoral fly · Pull-ups · Seated cable row · Straight-arm cable pulldown |
 | **Sat** | Shoulders + Arms B | Cable lateral raise · Cable face pull · Bayesian cable curl · Overhead cable triceps extension · Preacher curl |
-| **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Smith calf raise · Decline sit-up |
+| **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Hip abduction · Smith calf raise · Decline sit-up |
 
 ## Every training day (Mon, Tue, Thu–Sun), in this order
 1. **Warm-up:** seated knee raises, 3–5 min, not to failure.
@@ -51,6 +51,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Quads | Smith squat, angled leg press, leg extension ×2 | Deep squats grow quads, glutes and adductors more than half squats (Kubo 2019). Leg extension isolates the quads. |
 | Hamstrings | Seated leg curl (Thu), barbell RDL (Sun) | Seated curls grew hamstrings more than lying curls, 14% vs 9% (Maeo 2021). Stiff-leg deadlifts mainly grew the semimembranosus, knee-flexion (Nordic) work the semitendinosus (PMID 40586278), so both stay. |
 | Glutes, adductors | Squat, leg press, conventional deadlift, RDL, hip adduction | The adductors are a large part of the thigh and only get trained hard with deep squats or the machine. |
+| Outer hips (gluteus medius, minimus) | Hip abduction | Squats, leg press and deadlifts mostly train the gluteus maximus; this is the only direct work for the side of the hip. |
 | Calves | Smith calf raise, knees straight, ×2 | Straight knees stretch the gastrocnemius. Lengthened partials grew it more than full range (Kassiano 2023). |
 | Abs | Daily knee raises, ab crunch machine, decline sit-up | — |
 
@@ -74,7 +75,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Leg extension / leg curl combo | Leg extension, seated leg curl | not recorded |
 | Plate-loaded angled leg press | Angled leg press | – |
 | Leg press / calf machine | Not scheduled since 2026-12-26 (was calf raise) | 5 |
-| Hip adductor / abductor machine | Hip adduction | – |
+| Hip adductor / abductor machine | Hip adduction, hip abduction | – |
 | Plate-loaded abdominal crunch machine | Plate-loaded ab crunch | – |
 | Decline sit-up bench | Decline sit-up | – |
 | Also available, not scheduled | 45° back extension, single cable column, sandbags, Swiss balls | – |

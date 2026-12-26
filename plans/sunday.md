@@ -10,6 +10,7 @@
 | Romanian deadlift (barbell) | – | 40 kg × 13, 12 Dec | **42.5 kg** (+2.5: you got 13 reps) | 1 |
 | Leg extension | – | 55 kg × 17, 24 Dec | **58.75 kg** (+3.75: you got 17 reps) | 1 |
 | Hip adduction | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Hip abduction | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Smith calf raise | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Decline sit-up | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 
@@ -19,6 +20,7 @@
 - **Romanian deadlift (barbell):** Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials.
 - **Leg extension:** Lean back if the seat allows. Partials go in the bottom (bent-knee) half.
 - **Hip adduction:** Adductor/abductor machine, legs squeezing in. Open as wide as is comfortable.
+- **Hip abduction:** Same machine as hip adduction, pads on the outside of the knees, legs pushing out. Start with the knees together, push as wide as you can, lower in 2–3 s without letting the weights slam.
 - **Smith calf raise:** Smith bar on the upper back, balls of the feet on a stable plate or step so the heels can drop below it. Knees straight, pause 2 s in the bottom stretch. Safety stops just below the lowest bar position. Partials in the bottom half (Kassiano 2023).
 - **Decline sit-up:** Harco decline bench; hold a plate on the chest once you pass 20 reps.
 

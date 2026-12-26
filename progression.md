@@ -481,3 +481,7 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - **Thu and Sun:** Smith calf raise replaces the calf raise on the leg press / calf machine (user: "ill do these only on smith machines").
 - New exercise, new load basis (total, not machine stack). The old "Calf raise" history stays as logged and its loads do not carry over.
 - From now on, log a plain "calf raise" as "Smith calf raise".
+
+## Confirmed update: 2026-12-26 (hip abduction)
+- **Sun:** Hip abduction added right after hip adduction, 1 set, on the same Life Fitness hip adductor / abductor machine (user sent a photo of it). Fills the gap for the gluteus medius and minimus.
+- Not the same as the old side-lying or standing side leg raise; their history does not carry over.

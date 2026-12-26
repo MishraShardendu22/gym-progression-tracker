@@ -96,6 +96,7 @@
         "Romanian deadlift (barbell)",
         "Leg extension",
         "Hip adduction",
+        "Hip abduction",
         "Smith calf raise",
         "Decline sit-up"
       ],
@@ -116,6 +117,10 @@
     "Calf raise": "5"
   },
   "aliases": {
+    "abductor": "Hip abduction",
+    "hip abductor": "Hip abduction",
+    "abductor machine": "Hip abduction",
+    "hip abductor machine": "Hip abduction",
     "smith machine calf raise": "Smith calf raise",
     "smith calf raises": "Smith calf raise",
     "smith machine calf raises": "Smith calf raise",
@@ -207,6 +212,7 @@
     "Bayesian cable curl": "Low pulley behind you, step forward so the arm is pulled behind the body.",
     "Angled leg press": "Plate-loaded. Lower until the knees are deep, without the lower back lifting off the pad.",
     "Hip adduction": "Adductor/abductor machine, legs squeezing in. Open as wide as is comfortable.",
+    "Hip abduction": "Same machine as hip adduction, pads on the outside of the knees, legs pushing out. Start with the knees together, push as wide as you can, lower in 2–3 s without letting the weights slam.",
     "Decline sit-up": "Harco decline bench; hold a plate on the chest once you pass 20 reps.",
     "Preacher curl": "One dumbbell at a time, upper arm flat on the back of the incline bench (or a preacher bench). Lower until the arm is almost straight, no bouncing at the bottom. Report the weight per dumbbell.",
     "Romanian deadlift (barbell)": "Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials."

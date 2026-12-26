@@ -36,6 +36,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Preacher curl | Preacher | Dumbbell + incline bench | per dumbbell | Sat |
 | Angled leg press | Leg press | Plate-loaded angled leg press | total | Sun |
 | Hip adduction | Adductor, hip adductor | Hip adductor / abductor machine | machine stack | Sun |
+| Hip abduction | Abductor, hip abductor | Hip adductor / abductor machine | machine stack | Sun |
 | Decline sit-up | – | Decline sit-up bench | bodyweight | Sun |
 | Seated knee raises | – | Bodyweight | bodyweight | Every day except Wed: warm-up, not to failure |
 | Skipping | – | Skipping rope | bodyweight | Every day except Wed: rounds × minutes |
