@@ -28,7 +28,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Smith calf raise | Smith machine calf raise; from 2026-12-26 also a plain "calf raise" on any other day | Smith machine + stable plate or step | total | Thu |
 | Seated Smith calf raise | Seated calf raise; from 2026-12-26 also a plain "calf raise" reported on a Sunday | Smith machine + flat bench + plate or step | total | Sun |
 | Tibialis raise | Tibialis raises | Wall | bodyweight | Thu |
-| Plate-loaded ab crunch | Ab crunch machine | Plate-loaded abdominal crunch machine | total | Thu |
+| Plate-loaded ab crunch | Abdominal oblique crunch, oblique crunch, ab crunch machine | Plate-loaded abdominal crunch machine | total | Thu, Sun |
 | Smith bench | Bench, bench press, Smith machine bench press | Smith machine + flat bench | total | Fri |
 | Pectoral fly | Pec fly, pec deck; rear-delt fly (label on rows before 2026-12-08 only) | Pec fly machine, setting 5 | machine stack | Mon, Fri |
 | Pull-ups | Weighted pull-ups (added weight) | Pull-up bar on the cable crossover | bodyweight / added weight | Fri |
@@ -39,7 +39,6 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Angled leg press | Leg press | Plate-loaded angled leg press | total | Sun |
 | Hip adduction | Adductor, hip adductor | Hip adductor / abductor machine | machine stack | Sun |
 | Hip abduction | Abductor, hip abductor | Hip adductor / abductor machine | machine stack | Sun |
-| Decline sit-up | – | Decline sit-up bench | bodyweight | Sun |
 | Seated knee raises | – | Bodyweight | bodyweight | Every day except Wed: warm-up, not to failure |
 | Skipping | – | Skipping rope | bodyweight | Every day except Wed: rounds × minutes |
 | Shadowboxing | – | None | bodyweight | Every day except Wed: rounds × minutes |
@@ -61,6 +60,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Biceps curl | – |
 | Triceps | – |
 | Abdominal crunch | Abdominal machine |
+| Decline sit-up | – |
 | Back extension | – |
 | Standing side leg raise | Leg side raise, Leg side exercise |
 | Farmer's carry | – |

@@ -99,7 +99,7 @@
         "Hip adduction",
         "Hip abduction",
         "Seated Smith calf raise",
-        "Decline sit-up"
+        "Plate-loaded ab crunch"
       ],
       "daily_block": true,
       "neck": true,
@@ -170,6 +170,10 @@
     "straight-arm pulldown": "Straight-arm cable pulldown",
     "bayesian curl": "Bayesian cable curl",
     "ab crunch machine": "Plate-loaded ab crunch",
+    "abdominal oblique crunch": "Plate-loaded ab crunch",
+    "ab oblique crunch": "Plate-loaded ab crunch",
+    "oblique crunch": "Plate-loaded ab crunch",
+    "plate-loaded abdominal oblique crunch": "Plate-loaded ab crunch",
     "incline db press": "Incline dumbbell press",
     "incline smith press": "Smith incline",
     "smith incline press": "Smith incline",

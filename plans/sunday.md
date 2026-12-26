@@ -12,7 +12,7 @@
 | Hip adduction | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Hip abduction | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Seated Smith calf raise | – | 50 kg × 10, 26 Dec | **50 kg** (same: aim for 10+) | 1 |
-| Decline sit-up | – | no log yet | max clean reps | 1 |
+| Plate-loaded ab crunch | – | 7.5 kg × 5, 24 Dec | **5 kg** (−2.5: only 5 reps last time) | 1 |
 
 **How to do them**
 
@@ -22,7 +22,7 @@
 - **Hip adduction:** Adductor/abductor machine, legs squeezing in. Open as wide as is comfortable.
 - **Hip abduction:** Same machine as hip adduction, pads on the outside of the knees, legs pushing out. Start with the knees together, push as wide as you can, lower in 2–3 s without letting the weights slam.
 - **Seated Smith calf raise:** Sit on a flat bench, knees bent at 90°, balls of the feet on a stable plate or step. Smith bar with a pad or folded towel across the lower thighs, just above the knees. Pause 2 s in the bottom stretch. Set the safety stops just below the lowest bar position. Bent knees move the work to the soleus.
-- **Decline sit-up:** Harco decline bench; hold a plate on the chest once you pass 20 reps.
+- **Plate-loaded ab crunch:** Harco abdominal crunch machine.
 
 **3. Skipping.** After lifting, 1 min rest between rounds. Week of 21 Dec: 6 × 1 min. From 28 Dec: 6 × 2 min. From 4 Jan: 7–8 × 3 min. On legs days (Thu, Sun) do half.
 

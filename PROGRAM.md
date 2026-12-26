@@ -23,7 +23,7 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 | **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Smith calf raise · Tibialis raise · Plate-loaded ab crunch |
 | **Fri** | Chest + Back B | Smith bench · Pectoral fly · Pull-ups · Seated cable row · Straight-arm cable pulldown |
 | **Sat** | Shoulders + Arms B | Cable lateral raise · Cable face pull · Bayesian cable curl · Overhead cable triceps extension · Preacher curl |
-| **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Hip abduction · Seated Smith calf raise · Decline sit-up |
+| **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Hip abduction · Seated Smith calf raise · Plate-loaded ab crunch |
 
 ## Every training day (Mon, Tue, Thu–Sun), in this order
 1. **Warm-up:** seated knee raises, 3–5 min, not to failure.
@@ -55,7 +55,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Outer hips (gluteus medius, minimus) | Hip abduction | Squats, leg press and deadlifts mostly train the gluteus maximus; this is the only direct work for the side of the hip. |
 | Calves | Smith calf raise, knees straight (Thu); seated Smith calf raise, knees bent (Sun) | Straight knees stretch the gastrocnemius; bent knees shift the work to the soleus. Lengthened partials grew it more than full range (Kassiano 2023). |
 | Shins | Tibialis raise (Thu) | Only direct work for the tibialis anterior. |
-| Abs | Daily knee raises, ab crunch machine, decline sit-up | — |
+| Abs | Plate-loaded ab crunch (abdominal oblique crunch) ×2: Thu, Sun | User feels this machine hits the abs hardest, and it can be loaded in small steps. Knee raises are only the warm-up. |
 
 ## Why this order
 - **Arms (Tue, Sat) are always followed by rest or legs,** so biceps and triceps are fresh for chest and back days.
@@ -79,7 +79,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Leg press / calf machine | Not scheduled since 2026-12-26 (was calf raise) | 5 |
 | Hip adductor / abductor machine | Hip adduction, hip abduction | – |
 | Plate-loaded abdominal crunch machine | Plate-loaded ab crunch | – |
-| Decline sit-up bench | Decline sit-up | – |
+| Decline sit-up bench | Not scheduled since 2026-12-27 (was decline sit-up) | – |
 | Also available, not scheduled | 45° back extension, single cable column, sandbags, Swiss balls | – |
 
-Old exercises no longer scheduled are kept in the log and on the site: flat chest press, dumbbell RDL, wide-stance leg press, calf raise (machine), back extension, abdominal crunch (old machine), biceps curl and triceps (old machine), incline chest press, incline dumbbell press, cable crossover fly and EZ-bar skull crusher (never logged), standing side leg raise and farmer's carry.
+Old exercises no longer scheduled are kept in the log and on the site: flat chest press, dumbbell RDL, wide-stance leg press, calf raise (machine), back extension, abdominal crunch (old machine), biceps curl and triceps (old machine), incline chest press, incline dumbbell press, cable crossover fly and EZ-bar skull crusher (never logged), decline sit-up (never logged), standing side leg raise and farmer's carry.

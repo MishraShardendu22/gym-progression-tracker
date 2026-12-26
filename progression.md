@@ -506,3 +506,7 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Seated Smith calf raise: 50 kg total × 10; new qualifying load PR.
 - Also reported: squat 20 kg × 8, equipment/load basis unconfirmed; hip-machine sets 40 kg × 8 and 30 kg × 8, movement identity not distinguishable from the supplied photos. These are retained in the session note but not assigned canonical CSV exercise rows.
 - Decline sit-up was not performed. Single-arm overhead triceps extension at 5 kg was reported without reps, so it remains unlogged. Skipping, shadowboxing, bag work, warm-up and wrist curls were not reported.
+
+## Confirmed update: 2026-12-27 (abs)
+- **Sun:** Plate-loaded ab crunch (the user's "abdominal oblique crunch") replaces the decline sit-up. It is now the only ab exercise, on Thu and Sun, 1 set each. The decline sit-up was never logged.
+- Seated knee raises stay as the daily warm-up, not as ab training.
