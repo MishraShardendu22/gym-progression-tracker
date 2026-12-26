@@ -10,7 +10,7 @@
 | Romanian deadlift (barbell) | – | 40 kg × 13, 12 Dec | **42.5 kg** (+2.5: you got 13 reps) | 1 |
 | Leg extension | – | 55 kg × 17, 24 Dec | **58.75 kg** (+3.75: you got 17 reps) | 1 |
 | Hip adduction | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
-| Calf raise | 5 | 40 kg × 10, 50 kg × 11, 24 Dec | **53.75 kg** (+3.75: you got 11 reps) | 1 |
+| Smith calf raise | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Decline sit-up | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 
 **How to do them**
@@ -19,7 +19,7 @@
 - **Romanian deadlift (barbell):** Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials.
 - **Leg extension:** Lean back if the seat allows. Partials go in the bottom (bent-knee) half.
 - **Hip adduction:** Adductor/abductor machine, legs squeezing in. Open as wide as is comfortable.
-- **Calf raise:** Knees straight, pause 2 s in the bottom stretch. Partials in the bottom half (Kassiano 2023).
+- **Smith calf raise:** Smith bar on the upper back, balls of the feet on a stable plate or step so the heels can drop below it. Knees straight, pause 2 s in the bottom stretch. Safety stops just below the lowest bar position. Partials in the bottom half (Kassiano 2023).
 - **Decline sit-up:** Harco decline bench; hold a plate on the chest once you pass 20 reps.
 
 **3. Skipping.** After lifting, 1 min rest between rounds. Week of 21 Dec: 6 × 1 min. From 28 Dec: 6 × 2 min. From 4 Jan: 7–8 × 3 min. On legs days (Thu, Sun) do half.

@@ -20,10 +20,10 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 | **Mon** | Chest + Back A | Smith incline · Pectoral fly · Lat pulldown · Chest-supported low row · Straight-arm cable pulldown |
 | **Tue** | Shoulders + Arms A | Shoulder press · Cable lateral raise · Rear-delt fly · Incline dumbbell curl · Overhead cable triceps extension |
 | **Wed** | **Rest** | Nothing |
-| **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Calf raise · Plate-loaded ab crunch |
+| **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Smith calf raise · Plate-loaded ab crunch |
 | **Fri** | Chest + Back B | Smith bench · Pectoral fly · Pull-ups · Seated cable row · Straight-arm cable pulldown |
 | **Sat** | Shoulders + Arms B | Cable lateral raise · Cable face pull · Bayesian cable curl · Overhead cable triceps extension · Preacher curl |
-| **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Calf raise · Decline sit-up |
+| **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Smith calf raise · Decline sit-up |
 
 ## Every training day (Mon, Tue, Thu–Sun), in this order
 1. **Warm-up:** seated knee raises, 3–5 min, not to failure.
@@ -51,7 +51,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Quads | Smith squat, angled leg press, leg extension ×2 | Deep squats grow quads, glutes and adductors more than half squats (Kubo 2019). Leg extension isolates the quads. |
 | Hamstrings | Seated leg curl (Thu), barbell RDL (Sun) | Seated curls grew hamstrings more than lying curls, 14% vs 9% (Maeo 2021). Stiff-leg deadlifts mainly grew the semimembranosus, knee-flexion (Nordic) work the semitendinosus (PMID 40586278), so both stay. |
 | Glutes, adductors | Squat, leg press, conventional deadlift, RDL, hip adduction | The adductors are a large part of the thigh and only get trained hard with deep squats or the machine. |
-| Calves | Calf raise, knees straight, ×2 | Straight knees stretch the gastrocnemius. Lengthened partials grew it more than full range (Kassiano 2023). |
+| Calves | Smith calf raise, knees straight, ×2 | Straight knees stretch the gastrocnemius. Lengthened partials grew it more than full range (Kassiano 2023). |
 | Abs | Daily knee raises, ab crunch machine, decline sit-up | — |
 
 ## Why this order
@@ -69,14 +69,14 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Dual cable crossover with pull-up bar | Cable lateral raise, overhead triceps extension, Bayesian curl, face pull, straight-arm pulldown, pull-ups | – |
 | Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
 | Plate-loaded low row (chest pad) | Chest-supported low row | – |
-| Smith machine | Smith machine squat, Smith bench, incline Smith machine press | – |
+| Smith machine | Smith machine squat, Smith bench, Smith incline, Smith calf raise | – |
 | Barbells, EZ-curl bars | Conventional deadlift, barbell RDL | – |
 | Leg extension / leg curl combo | Leg extension, seated leg curl | not recorded |
 | Plate-loaded angled leg press | Angled leg press | – |
-| Leg press / calf machine | Calf raise | 5 |
+| Leg press / calf machine | Not scheduled since 2026-12-26 (was calf raise) | 5 |
 | Hip adductor / abductor machine | Hip adduction | – |
 | Plate-loaded abdominal crunch machine | Plate-loaded ab crunch | – |
 | Decline sit-up bench | Decline sit-up | – |
 | Also available, not scheduled | 45° back extension, single cable column, sandbags, Swiss balls | – |
 
-Old exercises no longer scheduled are kept in the log and on the site: flat chest press, dumbbell RDL, wide-stance leg press, back extension, abdominal crunch (old machine), biceps curl and triceps (old machine), incline chest press, incline dumbbell press, cable crossover fly and EZ-bar skull crusher (never logged), standing side leg raise and farmer's carry.
+Old exercises no longer scheduled are kept in the log and on the site: flat chest press, dumbbell RDL, wide-stance leg press, calf raise (machine), back extension, abdominal crunch (old machine), biceps curl and triceps (old machine), incline chest press, incline dumbbell press, cable crossover fly and EZ-bar skull crusher (never logged), standing side leg raise and farmer's carry.

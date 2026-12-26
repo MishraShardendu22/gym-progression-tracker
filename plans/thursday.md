@@ -10,7 +10,7 @@
 | Conventional deadlift | – | 50 kg × 2, 25 Dec | **42.5 kg** (last time was heavy singles; this load is for 3–6 reps, stop 1 short of failure) | 1 |
 | Seated leg curl | – | 80 kg × 15, 24 Dec | **83.75 kg** (+3.75: you got 15 reps) | 1 |
 | Leg extension | – | 55 kg × 17, 24 Dec | **58.75 kg** (+3.75: you got 17 reps) | 1 |
-| Calf raise | 5 | 40 kg × 10, 50 kg × 11, 24 Dec | **53.75 kg** (+3.75: you got 11 reps) | 1 |
+| Smith calf raise | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Plate-loaded ab crunch | – | 7.5 kg × 5, 24 Dec | **5 kg** (−2.5: only 5 reps last time) | 1 |
 
 **How to do them**
@@ -19,7 +19,7 @@
 - **Conventional deadlift:** Bar over mid-foot, flat back, push the floor away. 1 heavy set of 3–6 reps, stop 1 rep before failure; no partials. Use straps only when grip fails before your back and legs.
 - **Seated leg curl:** Leg extension / leg curl combo machine in curl mode. Seated beats lying for hamstring growth (Maeo 2021).
 - **Leg extension:** Lean back if the seat allows. Partials go in the bottom (bent-knee) half.
-- **Calf raise:** Knees straight, pause 2 s in the bottom stretch. Partials in the bottom half (Kassiano 2023).
+- **Smith calf raise:** Smith bar on the upper back, balls of the feet on a stable plate or step so the heels can drop below it. Knees straight, pause 2 s in the bottom stretch. Safety stops just below the lowest bar position. Partials in the bottom half (Kassiano 2023).
 - **Plate-loaded ab crunch:** Harco abdominal crunch machine.
 
 **3. Skipping.** After lifting, 1 min rest between rounds. Week of 21 Dec: 6 × 1 min. From 28 Dec: 6 × 2 min. From 4 Jan: 7–8 × 3 min. On legs days (Thu, Sun) do half.

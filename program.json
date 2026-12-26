@@ -56,7 +56,7 @@
         "Conventional deadlift",
         "Seated leg curl",
         "Leg extension",
-        "Calf raise",
+        "Smith calf raise",
         "Plate-loaded ab crunch"
       ],
       "daily_block": true,
@@ -96,7 +96,7 @@
         "Romanian deadlift (barbell)",
         "Leg extension",
         "Hip adduction",
-        "Calf raise",
+        "Smith calf raise",
         "Decline sit-up"
       ],
       "daily_block": true,
@@ -116,6 +116,10 @@
     "Calf raise": "5"
   },
   "aliases": {
+    "smith machine calf raise": "Smith calf raise",
+    "smith calf raises": "Smith calf raise",
+    "smith machine calf raises": "Smith calf raise",
+    "calf raise smith": "Smith calf raise",
     "chest press": "Flat chest press",
     "incline press": "Incline chest press",
     "seated row": "Seated cable row",
@@ -193,7 +197,7 @@
     "Seated leg curl": "Leg extension / leg curl combo machine in curl mode. Seated beats lying for hamstring growth (Maeo 2021).",
     "Leg extension": "Lean back if the seat allows. Partials go in the bottom (bent-knee) half.",
     "Conventional deadlift": "Bar over mid-foot, flat back, push the floor away. 1 heavy set of 3–6 reps, stop 1 rep before failure; no partials. Use straps only when grip fails before your back and legs.",
-    "Calf raise": "Knees straight, pause 2 s in the bottom stretch. Partials in the bottom half (Kassiano 2023).",
+    "Smith calf raise": "Smith bar on the upper back, balls of the feet on a stable plate or step so the heels can drop below it. Knees straight, pause 2 s in the bottom stretch. Safety stops just below the lowest bar position. Partials in the bottom half (Kassiano 2023).",
     "Plate-loaded ab crunch": "Harco abdominal crunch machine.",
     "Smith bench": "Flat bench under the Smith bar; bar touches the lower chest, elbows about 45° from the body. Set the safety stops so the bar can just touch your chest and go no lower, so failing alone is safe. Stop at technical failure; no partials.",
     "Pectoral fly": "Pec-fly machine, setting 5, back flat on the pad. Let the arms open into a full chest stretch without shoulder pain.",

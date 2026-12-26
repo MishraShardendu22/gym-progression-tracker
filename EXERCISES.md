@@ -25,7 +25,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Leg extension | – | Leg extension / leg curl combo | machine stack | Thu, Sun |
 | Conventional deadlift | Deadlift | Barbell | total | Thu |
 | Romanian deadlift (barbell) | Barbell RDL, RDL | Barbell | total | Sun |
-| Calf raise | – | Leg press / calf machine, setting 5 | machine stack | Thu, Sun |
+| Smith calf raise | Smith machine calf raise; from 2026-12-26 also a plain "calf raise" | Smith machine + stable plate or step | total | Thu, Sun |
 | Plate-loaded ab crunch | Ab crunch machine | Plate-loaded abdominal crunch machine | total | Thu |
 | Smith bench | Bench, bench press, Smith machine bench press | Smith machine + flat bench | total | Fri |
 | Pectoral fly | Pec fly, pec deck; rear-delt fly (label on rows before 2026-12-08 only) | Pec fly machine, setting 5 | machine stack | Mon, Fri |
@@ -52,6 +52,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Hammer curl | – |
 | Dumbbell Romanian deadlift | Romanian deadlift (before 2026-12-21) |
 | Wide-stance leg press | – |
+| Calf raise | Leg press / calf machine, setting 5; machine stack (before 2026-12-26) |
 | Incline chest press | Incline press |
 | Biceps curl | – |
 | Triceps | – |

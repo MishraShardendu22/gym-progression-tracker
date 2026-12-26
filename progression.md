@@ -476,3 +476,8 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 
 ## Confirmed update: 2026-12-26 (Saturday triceps)
 - **Sat:** Overhead cable triceps extension replaces the EZ-bar skull crusher (user confirmed), so the same triceps lift is done on Tue and Sat. Reason: it trains the long head at full stretch on both days, and one lift is easier to progress. The skull crusher was never logged, so there is no history to carry over.
+
+## Confirmed update: 2026-12-26 (calf raises on the Smith machine)
+- **Thu and Sun:** Smith calf raise replaces the calf raise on the leg press / calf machine (user: "ill do these only on smith machines").
+- New exercise, new load basis (total, not machine stack). The old "Calf raise" history stays as logged and its loads do not carry over.
+- From now on, log a plain "calf raise" as "Smith calf raise".
