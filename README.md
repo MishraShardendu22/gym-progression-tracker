@@ -5,7 +5,7 @@ The source of truth for the user's training: the program, every logged set, curr
 | File | What it holds |
 |---|---|
 | [`instruction.md`](instruction.md) | Standing training rules: 1 set to failure + lengthened partials, load rule, PR rule, logging rules |
-| [`PROGRAM.md`](PROGRAM.md) | The 6-day split (week starts Monday, Wednesday rest), daily warm-up, skipping, boxing, forearms, neck work, equipment, and the evidence behind each exercise |
+| [`PROGRAM.md`](PROGRAM.md) | The 6-day split (week starts Monday, Wednesday rest), daily warm-up, skipping, boxing and bag work, forearms, neck work, equipment, and the evidence behind each exercise |
 | [`plans/`](plans) | **Ready-to-send workout for each weekday.** Generated; never edit by hand |
 | [`program.json`](program.json) | The split in machine-readable form, used to build `plans/` |
 | [`agent.md`](agent.md) | Workflow for any AI agent: read, coach, log, validate, commit |

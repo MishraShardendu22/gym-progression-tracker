@@ -25,7 +25,9 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Leg extension | – | Leg extension / leg curl combo | machine stack | Thu, Sun |
 | Conventional deadlift | Deadlift | Barbell | total | Thu |
 | Romanian deadlift (barbell) | Barbell RDL, RDL | Barbell | total | Sun |
-| Smith calf raise | Smith machine calf raise; from 2026-12-26 also a plain "calf raise" | Smith machine + stable plate or step | total | Thu, Sun |
+| Smith calf raise | Smith machine calf raise; from 2026-12-26 also a plain "calf raise" on any other day | Smith machine + stable plate or step | total | Thu |
+| Seated Smith calf raise | Seated calf raise; from 2026-12-26 also a plain "calf raise" reported on a Sunday | Smith machine + flat bench + plate or step | total | Sun |
+| Tibialis raise | Tibialis raises | Wall | bodyweight | Thu |
 | Plate-loaded ab crunch | Ab crunch machine | Plate-loaded abdominal crunch machine | total | Thu |
 | Smith bench | Bench, bench press, Smith machine bench press | Smith machine + flat bench | total | Fri |
 | Pectoral fly | Pec fly, pec deck; rear-delt fly (label on rows before 2026-12-08 only) | Pec fly machine, setting 5 | machine stack | Mon, Fri |
@@ -41,6 +43,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Seated knee raises | – | Bodyweight | bodyweight | Every day except Wed: warm-up, not to failure |
 | Skipping | – | Skipping rope | bodyweight | Every day except Wed: rounds × minutes |
 | Shadowboxing | – | None | bodyweight | Every day except Wed: rounds × minutes |
+| Bag work | Punching bag, heavy bag | Bag, wraps, gloves | bodyweight | Every day except Wed: rounds × minutes |
 | Wrist curl | – | Dumbbell | unspecified until confirmed | Mon, Thu, Sat: 1 set to failure |
 | Reverse wrist curl | – | Dumbbell | unspecified until confirmed | Tue, Fri, Sun: 1 set to failure |
 | Neck isometric (front/back/left/right) | – | None | – | Thu, Sun: 2 × 10-second holds per direction |

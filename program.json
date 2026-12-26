@@ -57,6 +57,7 @@
         "Seated leg curl",
         "Leg extension",
         "Smith calf raise",
+        "Tibialis raise",
         "Plate-loaded ab crunch"
       ],
       "daily_block": true,
@@ -97,7 +98,7 @@
         "Leg extension",
         "Hip adduction",
         "Hip abduction",
-        "Smith calf raise",
+        "Seated Smith calf raise",
         "Decline sit-up"
       ],
       "daily_block": true,
@@ -109,6 +110,7 @@
     "Seated knee raises",
     "Skipping",
     "Shadowboxing",
+    "Bag work",
     "Wrist curl"
   ],
   "machine_settings": {
@@ -122,6 +124,16 @@
     "abductor machine": "Hip abduction",
     "hip abductor machine": "Hip abduction",
     "smith machine calf raise": "Smith calf raise",
+    "standing calf raise": "Smith calf raise",
+    "seated calf raise": "Seated Smith calf raise",
+    "seated calf raises": "Seated Smith calf raise",
+    "seated smith calf": "Seated Smith calf raise",
+    "tibialis raises": "Tibialis raise",
+    "tib raise": "Tibialis raise",
+    "punching bag": "Bag work",
+    "heavy bag": "Bag work",
+    "bag": "Bag work",
+    "boxing bag": "Bag work",
     "smith calf raises": "Smith calf raise",
     "smith machine calf raises": "Smith calf raise",
     "calf raise smith": "Smith calf raise",
@@ -185,7 +197,8 @@
   "daily_block_detail": {
     "Seated knee raises": "First thing: 3–5 min of easy reps until you feel warm. Not to failure.",
     "Skipping": "After lifting, 1 min rest between rounds. Week of 21 Dec: 6 × 1 min. From 28 Dec: 6 × 2 min. From 4 Jan: 7–8 × 3 min. On legs days (Thu, Sun) do half.",
-    "Shadowboxing": "After skipping: 3–4 rounds × 2–3 min, 1 min rest. Follow the Fight your way Fit beginner playlist in order: week 1 stance and footwork, week 2 jab and cross, week 3 hooks and uppercuts, week 4 defence.",
+    "Shadowboxing": "After skipping: 2 rounds × 2–3 min, 1 min rest, as the technique warm-up for the bag (no bag that day: 3–4 rounds). Follow the Fight your way Fit beginner playlist in order: week 1 stance and footwork, week 2 jab and cross, week 3 hooks and uppercuts, week 4 defence.",
+    "Bag work": "After shadowboxing: 2 rounds × 2–3 min, 1 min rest. Wraps and gloves on. First few weeks: light punches and light kicks so wrists and shins adapt. Legs days (Thu, Sun): mostly punches, easy on kicks.",
     "Wrist curl": "Last thing: 1 set to failure. Wrist curl on Mon, Thu, Sat; reverse wrist curl on Tue, Fri, Sun."
   },
   "exercise_cues": {
@@ -203,6 +216,8 @@
     "Leg extension": "Lean back if the seat allows. Partials go in the bottom (bent-knee) half.",
     "Conventional deadlift": "Bar over mid-foot, flat back, push the floor away. 1 heavy set of 3–6 reps, stop 1 rep before failure; no partials. Use straps only when grip fails before your back and legs.",
     "Smith calf raise": "Smith bar on the upper back, balls of the feet on a stable plate or step so the heels can drop below it. Knees straight, pause 2 s in the bottom stretch. Safety stops just below the lowest bar position. Partials in the bottom half (Kassiano 2023).",
+    "Tibialis raise": "Back against a wall, heels about 30 cm forward, legs straight. Lift the toes as high as you can, lower in 2–3 s. Step the feet further out to make it harder.",
+    "Seated Smith calf raise": "Sit on a flat bench, knees bent at 90°, balls of the feet on a stable plate or step. Smith bar with a pad or folded towel across the lower thighs, just above the knees. Pause 2 s in the bottom stretch. Set the safety stops just below the lowest bar position. Bent knees move the work to the soleus.",
     "Plate-loaded ab crunch": "Harco abdominal crunch machine.",
     "Smith bench": "Flat bench under the Smith bar; bar touches the lower chest, elbows about 45° from the body. Set the safety stops so the bar can just touch your chest and go no lower, so failing alone is safe. Stop at technical failure; no partials.",
     "Pectoral fly": "Pec-fly machine, setting 5, back flat on the pad. Let the arms open into a full chest stretch without shoulder pain.",

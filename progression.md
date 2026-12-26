@@ -485,3 +485,8 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 ## Confirmed update: 2026-12-26 (hip abduction)
 - **Sun:** Hip abduction added right after hip adduction, 1 set, on the same Life Fitness hip adductor / abductor machine (user sent a photo of it). Fills the gap for the gluteus medius and minimus.
 - Not the same as the old side-lying or standing side leg raise; their history does not carry over.
+
+## Confirmed update: 2026-12-26 (soleus, shins and bag work)
+- **Sun:** Seated Smith calf raise (knees bent, soleus) replaces the standing Smith calf raise. **Thu** keeps the standing one.
+- **Thu:** Tibialis raise added after the calf raise, 1 set, bodyweight.
+- **Every training day:** bag work, 2 rounds after 2 rounds of shadowboxing, so total boxing time stays the same. No bag that day: 3–4 shadowboxing rounds as before.

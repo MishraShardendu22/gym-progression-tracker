@@ -22,9 +22,11 @@
 
 **3. Skipping.** After lifting, 1 min rest between rounds. Week of 21 Dec: 6 × 1 min. From 28 Dec: 6 × 2 min. From 4 Jan: 7–8 × 3 min. On legs days (Thu, Sun) do half.
 
-**4. Shadowboxing.** After skipping: 3–4 rounds × 2–3 min, 1 min rest. Follow the Fight your way Fit beginner playlist in order: week 1 stance and footwork, week 2 jab and cross, week 3 hooks and uppercuts, week 4 defence.
+**4. Shadowboxing.** After skipping: 2 rounds × 2–3 min, 1 min rest, as the technique warm-up for the bag (no bag that day: 3–4 rounds). Follow the Fight your way Fit beginner playlist in order: week 1 stance and footwork, week 2 jab and cross, week 3 hooks and uppercuts, week 4 defence.
 
-**5. Wrist curl:** 1 set to failure.
+**5. Bag work.** After shadowboxing: 2 rounds × 2–3 min, 1 min rest. Wraps and gloves on. First few weeks: light punches and light kicks so wrists and shins adapt. Legs days (Thu, Sun): mostly punches, easy on kicks.
+
+**6. Wrist curl:** 1 set to failure.
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|

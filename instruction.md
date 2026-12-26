@@ -33,8 +33,9 @@ One grip (slightly wider than the shoulders), 1 set, one row in the log. The old
 1. Warm-up: seated knee raises, 3–5 min, not to failure.
 2. Lifting from PROGRAM.md.
 3. Skipping: week of 21 Dec 6 × 1 min; from 28 Dec 6 × 2 min; from 4 Jan 7–8 × 3 min; 1 min rest between rounds; half on legs days (Thu, Sun).
-4. Shadowboxing: 3–4 rounds × 2–3 min.
-5. Forearms, 1 set to failure: wrist curl on Mon/Thu/Sat, reverse wrist curl on Tue/Fri/Sun.
+4. Shadowboxing: 2 rounds × 2–3 min (3–4 rounds if there is no bag that day).
+5. Bag work: 2 rounds × 2–3 min; easy on kicks on legs days (Thu, Sun).
+6. Forearms, 1 set to failure: wrist curl on Mon/Thu/Sat, reverse wrist curl on Tue/Fri/Sun.
 
 ## 5. Neck work
 - Thursday and Sunday only: four-direction isometric holds (front, back, left, right), 2 rounds of 10 seconds per direction.

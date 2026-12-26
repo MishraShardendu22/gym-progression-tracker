@@ -30,8 +30,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 IST = timezone(timedelta(hours=5, minutes=30))
-BODYWEIGHT_EX = {"Pull-ups", "Seated knee raises", "Decline sit-up"}
-NOT_LIFTS = {"Seated knee raises", "Skipping", "Shadowboxing"}
+BODYWEIGHT_EX = {"Pull-ups", "Seated knee raises", "Decline sit-up", "Tibialis raise"}
+NOT_LIFTS = {"Seated knee raises", "Skipping", "Shadowboxing", "Bag work"}
 STEP_KCAL = 200
 
 

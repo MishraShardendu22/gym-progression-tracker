@@ -28,7 +28,7 @@ BASIS_LABEL = {
     "per hand": "kg each hand",
     "per leg": "kg per leg",
 }
-BODYWEIGHT = {"Pull-ups", "Seated knee raises", "Decline sit-up"}
+BODYWEIGHT = {"Pull-ups", "Seated knee raises", "Decline sit-up", "Tibialis raise"}
 FOREARM = {"Wrist curl", "Reverse wrist curl"}
 
 
@@ -131,6 +131,8 @@ def load_without_reps(ex: str, rows: list[dict], sets: list[dict]) -> str:
 def exercise_row(ex: str, log: dict[str, list[dict]], settings: dict[str, str], daily: bool = False) -> str:
     rows = log.get(ex, [])
     setting = settings.get(ex, "–")
+    if not rows and ex in BODYWEIGHT:
+        return f"| {ex} | {setting} | no log yet | max clean reps | {SETS.get(ex, 1)} |"
     if not rows:
         return f"| {ex} | {setting} | no log yet | pick a load for 10+ reps, report what you used | {SETS.get(ex, 1)} |"
     date, sets = last_session(rows)
@@ -218,7 +220,9 @@ def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -
             "",
             f"**4. Shadowboxing.** {detail.get('Shadowboxing', '')}".rstrip(),
             "",
-            f"**5. {forearm}:** 1 set to failure.",
+            f"**5. Bag work.** {detail.get('Bag work', '')}".rstrip(),
+            "",
+            f"**6. {forearm}:** 1 set to failure.",
             "",
             "| Exercise | Setting | Last session | Today | Sets |",
             "|---|---|---|---|---|",

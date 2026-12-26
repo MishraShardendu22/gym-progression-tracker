@@ -20,10 +20,10 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 | **Mon** | Chest + Back A | Smith incline · Pectoral fly · Lat pulldown · Chest-supported low row · Straight-arm cable pulldown |
 | **Tue** | Shoulders + Arms A | Shoulder press · Cable lateral raise · Rear-delt fly · Incline dumbbell curl · Overhead cable triceps extension |
 | **Wed** | **Rest** | Nothing |
-| **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Smith calf raise · Plate-loaded ab crunch |
+| **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Smith calf raise · Tibialis raise · Plate-loaded ab crunch |
 | **Fri** | Chest + Back B | Smith bench · Pectoral fly · Pull-ups · Seated cable row · Straight-arm cable pulldown |
 | **Sat** | Shoulders + Arms B | Cable lateral raise · Cable face pull · Bayesian cable curl · Overhead cable triceps extension · Preacher curl |
-| **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Hip abduction · Smith calf raise · Decline sit-up |
+| **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Hip abduction · Seated Smith calf raise · Decline sit-up |
 
 ## Every training day (Mon, Tue, Thu–Sun), in this order
 1. **Warm-up:** seated knee raises, 3–5 min, not to failure.
@@ -33,8 +33,9 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
    - From 28 Dec: 6 × 2 min.
    - From 4 Jan: 7–8 × 3 min.
    - On legs days (Thu, Sun), do half.
-4. **Shadowboxing:** 3–4 rounds × 2–3 min, following the Fight your way Fit beginner playlist. Week 1 stance and footwork, week 2 jab and cross, week 3 hooks and uppercuts, week 4 defence.
-5. **Forearms:** 1 set to failure. Wrist curl on Mon, Thu and Sat; reverse wrist curl on Tue, Fri and Sun.
+4. **Shadowboxing:** 2 rounds × 2–3 min (3–4 rounds if there is no bag that day), following the Fight your way Fit beginner playlist. Week 1 stance and footwork, week 2 jab and cross, week 3 hooks and uppercuts, week 4 defence.
+5. **Bag work:** 2 rounds × 2–3 min, 1 min rest. Wraps and gloves on. First few weeks: light punches and light kicks so wrists and shins adapt. Legs days (Thu, Sun): mostly punches, easy on kicks.
+6. **Forearms:** 1 set to failure. Wrist curl on Mon, Thu and Sat; reverse wrist curl on Tue, Fri and Sun.
 
 **Neck isometrics** on Thu and Sun: front, back, left and right, 2 rounds of 10-second holds per direction. Stop if it hurts.
 
@@ -52,7 +53,8 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Hamstrings | Seated leg curl (Thu), barbell RDL (Sun) | Seated curls grew hamstrings more than lying curls, 14% vs 9% (Maeo 2021). Stiff-leg deadlifts mainly grew the semimembranosus, knee-flexion (Nordic) work the semitendinosus (PMID 40586278), so both stay. |
 | Glutes, adductors | Squat, leg press, conventional deadlift, RDL, hip adduction | The adductors are a large part of the thigh and only get trained hard with deep squats or the machine. |
 | Outer hips (gluteus medius, minimus) | Hip abduction | Squats, leg press and deadlifts mostly train the gluteus maximus; this is the only direct work for the side of the hip. |
-| Calves | Smith calf raise, knees straight, ×2 | Straight knees stretch the gastrocnemius. Lengthened partials grew it more than full range (Kassiano 2023). |
+| Calves | Smith calf raise, knees straight (Thu); seated Smith calf raise, knees bent (Sun) | Straight knees stretch the gastrocnemius; bent knees shift the work to the soleus. Lengthened partials grew it more than full range (Kassiano 2023). |
+| Shins | Tibialis raise (Thu) | Only direct work for the tibialis anterior. |
 | Abs | Daily knee raises, ab crunch machine, decline sit-up | — |
 
 ## Why this order
@@ -70,7 +72,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Dual cable crossover with pull-up bar | Cable lateral raise, overhead triceps extension, Bayesian curl, face pull, straight-arm pulldown, pull-ups | – |
 | Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
 | Plate-loaded low row (chest pad) | Chest-supported low row | – |
-| Smith machine | Smith machine squat, Smith bench, Smith incline, Smith calf raise | – |
+| Smith machine | Smith machine squat, Smith bench, Smith incline, Smith calf raise, seated Smith calf raise | – |
 | Barbells, EZ-curl bars | Conventional deadlift, barbell RDL | – |
 | Leg extension / leg curl combo | Leg extension, seated leg curl | not recorded |
 | Plate-loaded angled leg press | Angled leg press | – |
