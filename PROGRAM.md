@@ -22,7 +22,7 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 | **Wed** | **Rest** | Nothing |
 | **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Calf raise · Plate-loaded ab crunch |
 | **Fri** | Chest + Back B | Smith bench · Pectoral fly · Pull-ups · Seated cable row · Straight-arm cable pulldown |
-| **Sat** | Shoulders + Arms B | Cable lateral raise · Cable face pull · Bayesian cable curl · EZ-bar skull crusher · Preacher curl |
+| **Sat** | Shoulders + Arms B | Cable lateral raise · Cable face pull · Bayesian cable curl · Overhead cable triceps extension · Preacher curl |
 | **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Calf raise · Decline sit-up |
 
 ## Every training day (Mon, Tue, Thu–Sun), in this order
@@ -47,7 +47,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Back | Lat pulldown, pull-ups, chest-supported low row, seated cable row, straight-arm pulldown | Vertical and horizontal pulls. The chest pad on the low row removes lower-back fatigue, so the set ends when the back fails. The straight-arm pulldown trains the lats at full stretch without biceps limiting it. |
 | Side and rear delts | Cable lateral raise ×2, rear-delt fly, face pull | Cable and dumbbell lateral raises grow the side delts about equally (Larsen 2025). Front delts already get work from every press. |
 | Biceps | Incline DB curl, Bayesian cable curl, preacher curl | Incline curls grew the biceps more; preacher curls grew the brachialis and brachioradialis more (2026 MRI study, PMID 42829982). |
-| Triceps | Overhead cable extension, EZ-bar skull crusher (behind the head) | Overhead extensions grew the triceps about 40% more than pushdowns (Maeo 2023). |
+| Triceps | Overhead cable triceps extension ×2 | Overhead extensions grew the triceps about 40% more than pushdowns (Maeo 2023). |
 | Quads | Smith squat, angled leg press, leg extension ×2 | Deep squats grow quads, glutes and adductors more than half squats (Kubo 2019). Leg extension isolates the quads. |
 | Hamstrings | Seated leg curl (Thu), barbell RDL (Sun) | Seated curls grew hamstrings more than lying curls, 14% vs 9% (Maeo 2021). Stiff-leg deadlifts mainly grew the semimembranosus, knee-flexion (Nordic) work the semitendinosus (PMID 40586278), so both stay. |
 | Glutes, adductors | Squat, leg press, conventional deadlift, RDL, hip adduction | The adductors are a large part of the thigh and only get trained hard with deep squats or the machine. |
@@ -70,7 +70,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
 | Plate-loaded low row (chest pad) | Chest-supported low row | – |
 | Smith machine | Smith machine squat, Smith bench, incline Smith machine press | – |
-| Barbells, EZ-curl bars | Conventional deadlift, barbell RDL, EZ-bar skull crusher | – |
+| Barbells, EZ-curl bars | Conventional deadlift, barbell RDL | – |
 | Leg extension / leg curl combo | Leg extension, seated leg curl | not recorded |
 | Plate-loaded angled leg press | Angled leg press | – |
 | Leg press / calf machine | Calf raise | 5 |
@@ -79,4 +79,4 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Decline sit-up bench | Decline sit-up | – |
 | Also available, not scheduled | 45° back extension, single cable column, sandbags, Swiss balls | – |
 
-Old exercises no longer scheduled are kept in the log and on the site: flat chest press, dumbbell RDL, wide-stance leg press, back extension, abdominal crunch (old machine), biceps curl and triceps (old machine), incline chest press, incline dumbbell press and cable crossover fly (never logged), standing side leg raise and farmer's carry.
+Old exercises no longer scheduled are kept in the log and on the site: flat chest press, dumbbell RDL, wide-stance leg press, back extension, abdominal crunch (old machine), biceps curl and triceps (old machine), incline chest press, incline dumbbell press, cable crossover fly and EZ-bar skull crusher (never logged), standing side leg raise and farmer's carry.

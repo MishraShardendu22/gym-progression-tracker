@@ -9,7 +9,7 @@
 | Cable lateral raise | – | 2.5 kg × 8, 2.5 kg × 15, 22 Dec | **5 kg each hand** (+2.5: you got 15 reps) | 1 |
 | Cable face pull | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Bayesian cable curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
-| EZ-bar skull crusher | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Overhead cable triceps extension | – | 15 kg × ?, 23 Dec | **16.25 kg** (+3.75: you got 20 reps) | 1 |
 | Preacher curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 
 **How to do them**
@@ -17,7 +17,7 @@
 - **Cable lateral raise:** One arm at a time, low pulley, cable passing behind your back.
 - **Cable face pull:** Rope at face height, pull to the forehead, elbows high.
 - **Bayesian cable curl:** Low pulley behind you, step forward so the arm is pulled behind the body.
-- **EZ-bar skull crusher:** Lower the bar behind the head, not to the forehead.
+- **Overhead cable triceps extension:** Rope, facing away from the pulley, elbows next to your head. Grows triceps more than pushdowns (Maeo 2023).
 - **Preacher curl:** One dumbbell at a time, upper arm flat on the back of the incline bench (or a preacher bench). Lower until the arm is almost straight, no bouncing at the bottom. Report the weight per dumbbell.
 
 **3. Skipping.** After lifting, 1 min rest between rounds. Week of 21 Dec: 6 × 1 min. From 28 Dec: 6 × 2 min. From 4 Jan: 7–8 × 3 min. On legs days (Thu, Sun) do half.
