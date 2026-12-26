@@ -210,21 +210,15 @@
       "status": "2026-12-24: setting 5, 40 kg × 10 and 50 kg × 11. Existing 52.5 kg benchmark retained."
     },
     "cable_lateral_raise": {
-      "load_kg_per_hand": 2.5,
       "latest_sets": [
         {
           "load_kg_per_hand": 2.5,
-          "reps": 8,
-          "date": "2026-12-22"
-        },
-        {
-          "load_kg_per_hand": 2.5,
-          "reps": 15,
-          "date": "2026-12-22"
+          "reps": 10,
+          "date": "2026-12-26",
+          "load_basis": "per hand"
         }
       ],
-      "equipment": "Cable machine",
-      "status": "2026-12-22: two working sets at 2.5 kg per hand × 8 and × 15. First set reported without assistance; existing 5 kg per hand benchmark retained."
+      "status": "2026-12-26: 2.5 kg per hand × 10."
     },
     "dumbbell_romanian_deadlift": {
       "load_kg_per_dumbbell": 17.5,
@@ -389,33 +383,29 @@
       "latest_sets": [
         {
           "load_kg_per_dumbbell": 7.5,
-          "reps": 10,
-          "date": "2026-12-22"
-        },
-        {
-          "load_kg_per_dumbbell": 10,
-          "reps": 5,
-          "date": "2026-12-22"
+          "reps": 9,
+          "date": "2026-12-26",
+          "load_basis": "per dumbbell"
         }
       ],
-      "status": "2026-12-22: 7.5 kg per dumbbell × 10 and 10 kg per dumbbell × 5, two working sets."
+      "status": "2026-12-26: 7.5 kg per dumbbell × 9."
     },
     "overhead_cable_triceps_extension": {
       "latest_sets": [
         {
-          "load_kg": 10,
+          "load_kg": 12.5,
           "reps": 12,
-          "date": "2026-12-22",
+          "date": "2026-12-26",
           "load_basis": "machine stack"
         },
         {
-          "load_kg": 12.5,
-          "reps": 20,
-          "date": "2026-12-22",
+          "load_kg": 10,
+          "reps": 15,
+          "date": "2026-12-26",
           "load_basis": "machine stack"
         }
       ],
-      "status": "2026-12-22: 10 kg machine stack × 12 and 12.5 kg × 20, two working sets. New qualifying load PR: 12.5 kg × 20. 2026-12-23: 15 kg user-reported PR, reps not reported."
+      "status": "2026-12-26: 12.5 kg × 12 and 10 kg × 15, machine stack. Existing 12.5 kg × 20 performance remains higher."
     },
     "reverse_wrist_curl": {
       "latest_sets": [
@@ -506,6 +496,112 @@
         }
       ],
       "status": "2026-12-25: 17.6 kg × 8, one working set. User called this straight-arm cable row; canonical name used. Below the 10-rep load-PR threshold."
+    },
+    "smith_incline": {
+      "latest_sets": [
+        {
+          "load_kg": 40,
+          "reps": 10,
+          "date": "2026-12-26",
+          "load_basis": "total"
+        }
+      ],
+      "status": "2026-12-26: 40 kg total × 10; new qualifying load PR."
+    },
+    "chest_supported_low_row": {
+      "latest_sets": [
+        {
+          "load_kg": 45,
+          "reps": 10,
+          "date": "2026-12-26",
+          "load_basis": "total"
+        }
+      ],
+      "status": "2026-12-26: 45 kg total × 10; new qualifying load PR."
+    },
+    "tibialis_raise": {
+      "latest_sets": [
+        {
+          "load": "bodyweight",
+          "reps": 10,
+          "date": "2026-12-26",
+          "load_basis": "bodyweight"
+        }
+      ],
+      "status": "2026-12-26: bodyweight × 10."
+    },
+    "seated_smith_calf_raise": {
+      "latest_sets": [
+        {
+          "load_kg": 50,
+          "reps": 10,
+          "date": "2026-12-26",
+          "load_basis": "total"
+        }
+      ],
+      "status": "2026-12-26: 50 kg total × 10; new qualifying load PR."
+    },
+    "preacher_curl": {
+      "latest_sets": [
+        {
+          "load_kg": 33.75,
+          "reps": 8,
+          "date": "2026-12-26",
+          "load_basis": "machine stack"
+        }
+      ],
+      "status": "2026-12-26: 33.75 kg machine stack × 8; user identified the pictured machine movement as preacher curl."
+    },
+    "cable_face_pull": {
+      "latest_sets": [
+        {
+          "load_kg": 20,
+          "reps": 15,
+          "date": "2026-12-26",
+          "load_basis": "machine stack"
+        }
+      ],
+      "status": "2026-12-26: 20 kg machine stack × 15; new qualifying load PR."
+    },
+    "bayesian_cable_curl": {
+      "latest_sets": [
+        {
+          "load_kg_per_hand": 7.5,
+          "reps": 15,
+          "date": "2026-12-26",
+          "load_basis": "per hand"
+        }
+      ],
+      "status": "2026-12-26: 7.5 kg per hand × 15; new qualifying load PR."
+    },
+    "hammer_curl": {
+      "latest_sets": [
+        {
+          "load_kg": 10,
+          "reps": 10,
+          "date": "2026-12-26",
+          "load_basis": "unspecified"
+        }
+      ],
+      "status": "2026-12-26: 10 kg × 10; load basis unspecified."
+    },
+    "smith_calf_raise": {
+      "latest_sets": [
+        {
+          "load_kg": 50,
+          "reps": 12,
+          "date": "2026-12-26",
+          "load_basis": "total",
+          "notes": "bottom-half reps"
+        },
+        {
+          "load_kg": 50,
+          "reps": 14,
+          "date": "2026-12-26",
+          "load_basis": "total"
+        }
+      ],
+      "status": "2026-12-26: Smith calf raise 50 kg total × 12 (bottom-half reps) and × 14."
     }
   },
   "data_quality_notes": [
@@ -549,7 +645,7 @@
   "daily_coaching_protocol": [
     "Follow agent.md. Week starts Monday. Wednesday is a complete rest day. Every other day: knee-raise warm-up, lifting, skipping, shadowboxing, bag work, forearms. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-25.md",
+  "latest_session_reference": "sessions/2026-12-26.md",
   "week_start_day": "Monday",
   "active_phase": {
     "name": "Chest+Back / Shoulders+Arms / Legs ×2, 1 set to failure + lengthened partials, Wednesday rest",
@@ -670,7 +766,7 @@
     "timezone": "Asia/Kolkata",
     "note": "Daily workout message, every day; on Wednesday it says rest day and previews Thursday."
   },
-  "program_version": "2026-12-21",
+  "program_version": "2026-12-24",
   "latest_bodyweight": {
     "weight_kg": 52.2,
     "date": "2026-12-25",

@@ -402,3 +402,17 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-25,Friday,Smith bench,,working,2,40,total,9,,
 2026-12-25,Friday,Seated cable row,,working,1,63.75,machine stack,9,,
 2026-12-25,Friday,Conventional deadlift,,working,1,50,total,2,,User-reported additional lift; below the prescribed 3–6-rep target.
+2026-12-26,Saturday,Smith incline,,working,1,40,total,10,0,
+2026-12-26,Saturday,Chest-supported low row,,working,1,45,total,10,0,
+2026-12-26,Saturday,Tibialis raise,,working,1,,bodyweight,10,0,Load not applicable.
+2026-12-26,Saturday,Seated Smith calf raise,,working,1,50,total,10,0,
+2026-12-26,Saturday,Preacher curl,,working,1,33.75,machine stack,8,0,User identified this as preacher curl on the pictured machine; machine label in photo appears to read Triceps Extension.
+2026-12-26,Saturday,Cable face pull,,working,1,20,machine stack,15,0,
+2026-12-26,Saturday,Cable lateral raise,,working,1,2.5,per hand,10,0,
+2026-12-26,Saturday,Overhead cable triceps extension,,working,1,12.5,machine stack,12,0,
+2026-12-26,Saturday,Overhead cable triceps extension,,working,2,10,machine stack,15,0,
+2026-12-26,Saturday,Incline dumbbell curl,,working,1,7.5,per dumbbell,9,0,
+2026-12-26,Saturday,Bayesian cable curl,,working,1,7.5,per hand,15,0,
+2026-12-26,Saturday,Hammer curl,,working,1,10,unspecified,10,0,Load basis not stated.
+2026-12-26,Saturday,Smith calf raise,,working,1,50,total,12,0,Bottom-half reps.
+2026-12-26,Saturday,Smith calf raise,,working,2,50,total,14,0,User explicitly identified Smith machine.

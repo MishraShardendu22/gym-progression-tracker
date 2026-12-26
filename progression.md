@@ -490,3 +490,19 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - **Sun:** Seated Smith calf raise (knees bent, soleus) replaces the standing Smith calf raise. **Thu** keeps the standing one.
 - **Thu:** Tibialis raise added after the calf raise, 1 set, bodyweight.
 - **Every training day:** bag work, 2 rounds after 2 rounds of shadowboxing, so total boxing time stays the same. No bag that day: 3–4 shadowboxing rounds as before.
+
+## Confirmed update: 2026-12-26 Saturday
+- Smith incline: 40 kg total × 10; new qualifying load PR.
+- Chest-supported low row: 45 kg total × 10; new qualifying load PR.
+- Cable lateral raise: 2.5 kg per hand × 10.
+- Cable face pull: 20 kg machine stack × 15; new qualifying load PR.
+- Bayesian cable curl: 7.5 kg per hand × 15; new qualifying load PR.
+- Incline dumbbell curl: 7.5 kg per dumbbell × 9.
+- Preacher curl: 33.75 kg machine stack × 8, recorded as user-identified movement on the pictured machine; photo label appears to read Triceps Extension.
+- Overhead cable triceps extension: 12.5 kg × 12 and 10 kg × 15, machine stack.
+- Hammer curl: 10 kg × 10, load basis unspecified; additional, non-scheduled exercise.
+- Tibialis raise: bodyweight × 10.
+- Smith calf raise: 50 kg total × 12 bottom-half reps, then 50 kg × 14.
+- Seated Smith calf raise: 50 kg total × 10; new qualifying load PR.
+- Also reported: squat 20 kg × 8, equipment/load basis unconfirmed; hip-machine sets 40 kg × 8 and 30 kg × 8, movement identity not distinguishable from the supplied photos. These are retained in the session note but not assigned canonical CSV exercise rows.
+- Decline sit-up was not performed. Single-arm overhead triceps extension at 5 kg was reported without reps, so it remains unlogged. Skipping, shadowboxing, bag work, warm-up and wrist curls were not reported.

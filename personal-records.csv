@@ -24,3 +24,8 @@ conventional_deadlift,load_pr,80,kg,,2026-12-20,,User-reported PR; reps not repo
 smith_bench,load_pr,35,kg,,2026-12-20,,User-reported PR; reps not reported.
 angled_leg_press,load_pr,55,kg,,2026-12-20,,User-reported PR; reps not reported.
 overhead_cable_triceps_extension,load_pr,15,kg,,2026-12-20,,User-reported PR; reps not reported. Best with reps: 12.5 kg x 20 (2026-12-22).
+smith_incline,load_pr,40,kg,10,2026-12-26,,New qualifying load PR: 40 kg total × 10.
+chest_supported_low_row,load_pr,45,kg,10,2026-12-26,,New qualifying load PR: 45 kg total × 10.
+seated_smith_calf_raise,load_pr,50,kg,10,2026-12-26,,New qualifying load PR: 50 kg total × 10.
+cable_face_pull,load_pr,20,kg,15,2026-12-26,,New qualifying load PR: 20 kg machine stack × 15.
+bayesian_cable_curl,load_pr,7.5,kg_per_hand,15,2026-12-26,,New qualifying load PR: 7.5 kg per hand × 15.
