@@ -546,3 +546,7 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - The plan stays at 1 set per exercise (lat pulldown and pull-ups 2). The user sometimes adds one more set when the first felt bad and reports it to ChatGPT.
 - Every set is logged. The best set decides the next load and PRs, and the extra set doesn't change the plan.
 - `scripts/build_plans.py` fixed: a bad heavy set followed by a good lighter one no longer cuts the next load.
+
+## Confirmed update: 2026-12-27 (daily plan format)
+- Each exercise in `plans/` now shows sets, weight, last session, correct form and common mistakes (user request). Text lives in `program.json` under `exercise_cues` and `exercise_mistakes`.
+- Exercises, sets and target weights are unchanged.

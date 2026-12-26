@@ -180,6 +180,19 @@ def review_note(day: str, program: dict) -> list[str]:
     return [f"**Weekly review, {ran:%a %d %b}** ([{path}]({path})):", "", summary, ""]
 
 
+def exercise_block(title: str, row: str, form: str | None, mistakes: list[str] | None) -> list[str]:
+    """One exercise as a phone-friendly block: sets and load, form, common mistakes."""
+    _, setting, last, target, sets = [c.strip() for c in row.strip("|").split("|")]
+    out = [f"### {title}", f"- **Sets:** {sets}", f"- **Weight:** {target}", f"- **Last time:** {last}"]
+    if setting != "–":
+        out.append(f"- **Machine setting:** {setting}")
+    if form:
+        out.append(f"- **Form:** {form}")
+    if mistakes:
+        out += ["- **Common mistakes:**"] + [f"  - {m}" for m in mistakes]
+    return out
+
+
 def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -> str:
     title = day.capitalize()
     if not plan["exercises"]:
@@ -192,23 +205,19 @@ def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -
         )
     settings = program["machine_settings"]
     cues = program.get("exercise_cues", {})
+    mistakes = program.get("exercise_mistakes", {})
     detail = program.get("daily_block_detail", {})
     lines = [f"# {title}: {plan['name']}", ""]
     lines += review_note(day, program)
     lines += [
         f"**1. Warm-up:** easy skipping. {detail.get('Easy skipping', '')}".rstrip(),
         "",
-        "**2. Lifting.** One set per exercise (a 2nd is optional), or 2 where the Sets column says 2, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, "
+        "**2. Lifting.** One set per exercise (a 2nd is optional), or 2 where it says 2 sets, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, "
         "lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. "
         "Squat and RDL stop at technical failure and the conventional deadlift 1 rep before failure, no partials.",
-        "",
-        "| Exercise | Setting | Last session | Today | Sets |",
-        "|---|---|---|---|---|",
     ]
-    lines += [exercise_row(e, log, settings) for e in plan["exercises"]]
-    shown = [e for e in plan["exercises"] if cues.get(e)]
-    if shown:
-        lines += ["", "**How to do them**", ""] + [f"- **{e}:** {cues[e]}" for e in shown]
+    for i, e in enumerate(plan["exercises"], 1):
+        lines += ["", *exercise_block(f"{i}. {e}", exercise_row(e, log, settings), cues.get(e), mistakes.get(e))]
     if plan["daily_block"]:
         forearm = plan.get("forearm", "Wrist curl")
         lines += [
@@ -219,11 +228,9 @@ def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -
             "",
             f"**5. Bag work.** {detail.get('Bag work', '')}".rstrip(),
             "",
-            f"**6. {forearm}:** 1 set to failure.",
+            "**6. Forearms.**",
             "",
-            "| Exercise | Setting | Last session | Today | Sets |",
-            "|---|---|---|---|---|",
-            exercise_row(forearm, log, settings, daily=True),
+            *exercise_block(forearm, exercise_row(forearm, log, settings, daily=True), cues.get(forearm), mistakes.get(forearm)),
         ]
     if plan["neck"]:
         lines += ["", "**Neck isometrics:** front, back, left, right. 2 rounds of 10-second holds each. Stop if it hurts."]

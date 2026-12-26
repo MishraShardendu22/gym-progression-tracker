@@ -23,7 +23,7 @@ If the repository can't be read, say so. Never claim to have read a file you did
 
 1. Get today's weekday in Asia/Kolkata.
 2. Open `plans/<weekday>.md` (lowercase, for example `plans/monday.md`).
-3. Send its content to the user exactly as written. Do not change loads, add exercises, or reword it.
+3. Send its content to the user exactly as written. Do not change loads, add exercises, shorten or reword it. Every exercise must keep its sets, weight, last time, form and common mistakes.
 
 The day after the weekly review (normally Tuesday) the plan starts with the review summary (see WEEKLY-REVIEW.md); send it as part of the plan.
 

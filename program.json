@@ -201,36 +201,205 @@
     "Wrist curl": "Last thing: 1 set to failure. Wrist curl on Mon, Thu, Sat; reverse wrist curl on Tue, Fri, Sun."
   },
   "exercise_cues": {
-    "Smith incline": "Bench at about 30° under the Smith bar, lined up so the bar comes down to your upper chest. Set the safety stops so the bar can just touch your chest and go no lower. Lower for 2–3 s, press to failure, then hook the bar. No partials.",
-    "Lat pulldown": "One grip, slightly wider than shoulders. Let the bar pull your arms fully straight at the top.",
-    "Chest-supported low row": "Plate-loaded row with chest pad. Let the shoulders reach forward at the start of each rep.",
-    "Shoulder press": "Combined press machine, setting 5.",
-    "Cable lateral raise": "One arm at a time, low pulley, cable passing behind your back.",
-    "Rear-delt fly": "Pec-fly machine reversed, chest on the pad. Palms facing each other (more rear-delt activity than palms down, Schoenfeld 2013).",
-    "Incline dumbbell curl": "Bench at 45–60°, arms hanging behind the body.",
-    "Overhead cable triceps extension": "Rope, facing away from the pulley, elbows next to your head. Grows triceps more than pushdowns (Maeo 2023).",
-    "Smith machine squat": "As deep as you can with a flat back. Stop at technical failure; no partials.",
-    "Seated leg curl": "Leg extension / leg curl combo machine in curl mode. Seated beats lying for hamstring growth (Maeo 2021).",
-    "Leg extension": "Lean back if the seat allows. Partials go in the bottom (bent-knee) half.",
-    "Conventional deadlift": "Bar over mid-foot, flat back, push the floor away. 1 heavy set of 3–6 reps, stop 1 rep before failure; no partials. Use straps only when grip fails before your back and legs.",
-    "Smith calf raise": "Smith bar on the upper back, balls of the feet on a stable plate or step so the heels can drop below it. Knees straight, pause 2 s in the bottom stretch. Safety stops just below the lowest bar position. Partials in the bottom half (Kassiano 2023).",
-    "Tibialis raise": "Back against a wall, heels about 30 cm forward, legs straight. Lift the toes as high as you can, lower in 2–3 s. Step the feet further out to make it harder.",
-    "Plate-loaded ab crunch": "Harco abdominal crunch machine.",
-    "Smith bench": "Flat bench under the Smith bar; bar touches the lower chest, elbows about 45° from the body. Set the safety stops so the bar can just touch your chest and go no lower, so failing alone is safe. Stop at technical failure; no partials.",
-    "Pectoral fly": "Pec-fly machine, setting 5, back flat on the pad. Let the arms open into a full chest stretch without shoulder pain.",
-    "Pull-ups": "Max clean bodyweight reps. Above 12 reps, add weight.",
-    "Seated cable row": "Let the shoulders reach forward at the start of each rep.",
-    "Angled leg press": "Plate-loaded. Lower until the knees are deep, without the lower back lifting off the pad.",
-    "Hip adduction": "Adductor/abductor machine, legs squeezing in. Open as wide as is comfortable.",
-    "Hip abduction": "Same machine as hip adduction, pads on the outside of the knees, legs pushing out. Start with the knees together, push as wide as you can, lower in 2–3 s without letting the weights slam.",
-    "Smith shrug": "Smith bar at mid-thigh, hands just outside the legs, arms straight. Lift the shoulders straight up towards the ears, hold 1 s, lower in 2–3 s until you feel the traps stretch. No rolling the shoulders, no bending the elbows.",
-    "Machine preacher curl": "Life Fitness biceps / triceps machine, on the biceps curl side. Set the seat so the backs of your upper arms lie flat on the pad and your elbows line up with the machine's pivot. Lower in 2–3 s until the arms are almost straight, no bouncing at the bottom.",
-    "Romanian deadlift (barbell)": "Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials."
+    "Smith incline": "Bench at about 30°, set so the bar comes down to your upper chest. Shoulder blades pulled back and down, feet flat. Lower for 2–3 s to a light touch, press up, then hook the bar. Safety stops: the bar can just touch your chest and go no lower. No partials.",
+    "Smith bench": "Flat bench, bar touching the lower chest, elbows about 45° from the body. Shoulder blades pulled back and down, feet flat. Lower for 2–3 s, press up. Safety stops: the bar can just touch your chest and go no lower. Stop at technical failure; no partials.",
+    "Pectoral fly": "Seat setting 5, handles at mid-chest height, back flat on the pad, elbows slightly bent. Open into a full chest stretch without shoulder pain, then bring the handles together with your chest.",
+    "Lat pulldown": "One grip, slightly wider than your shoulders, thighs locked under the pad. Arms fully straight at the top. Pull your elbows down towards your ribs until the bar reaches your upper chest.",
+    "Chest-supported low row": "Chest stays on the pad. Let your shoulders reach forward at the start, then pull with your elbows close to your body and squeeze your shoulder blades.",
+    "Seated cable row": "Sit tall, knees slightly bent. Let your shoulders reach forward at the start, then pull the handle to your belly with your elbows close to your body.",
+    "Pull-ups": "Hands slightly wider than your shoulders. Start from arms fully straight, pull your elbows down until your chin passes the bar, lower in 2–3 s. Above 12 reps, add weight.",
+    "Smith shrug": "Bar at mid-thigh, hands just outside the legs, arms straight. Lift your shoulders straight up towards your ears, hold 1 s, lower in 2–3 s until the traps stretch.",
+    "Shoulder press": "Setting 5, back flat on the pad, elbows slightly in front of your body. Lower the handles to about ear or chin height, press up without slamming the elbows straight.",
+    "Cable lateral raise": "One arm at a time, low pulley, cable passing behind your back. Elbow slightly bent. Lead with the elbow, out to the side, up to shoulder height. Lower in 2–3 s.",
+    "Rear-delt fly": "Pec-fly machine reversed, chest on the pad, handles at shoulder height. Palms facing each other (more rear-delt activity than palms down, Schoenfeld 2013). Sweep your arms out and back, elbows slightly bent.",
+    "Incline dumbbell curl": "Bench at 45–60°, back on the pad, arms hanging straight down behind your body. Curl with your palms turning up, lower in 2–3 s until the arms are straight.",
+    "Overhead cable triceps extension": "Rope, facing away from the pulley, elbows next to your head. Bend until the hands are behind your head, then straighten your arms fully. Grows triceps more than pushdowns (Maeo 2023).",
+    "Machine preacher curl": "Life Fitness biceps / triceps machine, on the biceps curl side. Set the seat so the backs of your upper arms lie flat on the pad and your elbows line up with the machine's pivot. Lower in 2–3 s until the arms are almost straight.",
+    "Smith machine squat": "Bar on the upper back, not the neck. Feet shoulder-width and slightly in front of the bar, toes slightly out. Breathe in, tighten your abs, go as deep as you can with a flat back, push through the whole foot. Safety stops just below your lowest position. Stop at technical failure; no partials.",
+    "Conventional deadlift": "Bar over mid-foot, shins close to it. Hinge down, back flat, arms straight. Breathe in, tighten your abs, pull the slack out of the bar, then push the floor away. Bar stays against your legs. Stand tall, lower under control. 1 set of 3–6 reps, stop 1 rep before failure; no partials. Straps only when your grip fails first.",
+    "Romanian deadlift (barbell)": "Start standing, knees slightly bent. Push your hips straight back, bar sliding down your thighs, back flat. Stop when the hamstrings are fully stretched, usually just below the knee, then drive the hips forward. Stop at technical failure; no partials.",
+    "Seated leg curl": "Leg extension / leg curl combo machine in curl mode. Knees lined up with the machine's pivot, thigh pad tight. Sit tall or lean slightly forward for more hamstring stretch. Curl all the way down, return in 2–3 s until the legs are almost straight. Seated beats lying for growth (Maeo 2021).",
+    "Leg extension": "Knees lined up with the machine's pivot, pad just above the ankles. Lean back as far as the seat allows: that stretches the front of the thigh more. Straighten fully, hold 1 s, lower in 2–3 s to a deep bend. Partials go in the bottom (bent-knee) half.",
+    "Angled leg press": "Feet shoulder-width in the middle of the plate, back and hips flat on the pad. Lower until your knees are deeply bent, push through the whole foot, stop just before the knees lock.",
+    "Hip adduction": "Adductor / abductor machine, pads on the inside of your knees. Sit tall, open as wide as is comfortable, squeeze your legs together, open again in 2–3 s.",
+    "Hip abduction": "Same machine, pads on the outside of your knees. Start with the knees together, push out as wide as you can, hold 1 s, return in 2–3 s.",
+    "Smith calf raise": "Bar on the upper back, balls of the feet on a stable plate or step so your heels can drop below it. Knees straight. Pause 2 s in the bottom stretch, rise as high as you can. Safety stops just below the lowest bar position. Partials in the bottom half (Kassiano 2023).",
+    "Tibialis raise": "Back against a wall, heels about 30 cm forward, legs straight. Lift your toes as high as you can, hold 1 s, lower in 2–3 s. Step your feet further out to make it harder.",
+    "Plate-loaded ab crunch": "Harco abdominal crunch machine. Breathe out and curl your ribs towards your hips, hold 1 s, return in 2–3 s until your abs stretch.",
+    "Wrist curl": "Last thing. Forearms on your thighs or a bench, palms up, wrists over the edge. Let the dumbbell roll to your fingers, then curl it up. 1 set to failure.",
+    "Reverse wrist curl": "Last thing. Forearms on your thighs or a bench, palms down, wrists over the edge. Lift the back of your hands as high as you can, lower in 2–3 s. 1 set to failure."
   },
   "extra_sets": {
     "Lat pulldown": 2,
     "Pull-ups": 2
   },
   "latest_review": "reviews/2026-12-21.md",
-  "program_start": "2026-12-21"
+  "program_start": "2026-12-21",
+  "exercise_mistakes": {
+    "Smith incline": [
+      "Bench too steep: the front of the shoulders takes over.",
+      "Bouncing the bar off the chest.",
+      "Elbows straight out to the sides: hard on the shoulders. Keep them about 45–60° from your body.",
+      "Starting without setting the safety stops."
+    ],
+    "Smith bench": [
+      "Bar coming down to the neck or collarbones.",
+      "Shoulders rolling forward at the top.",
+      "Bouncing the bar, or lifting your hips off the bench.",
+      "Wrists bent back: keep them stacked over the elbows."
+    ],
+    "Pectoral fly": [
+      "Bending and straightening the elbows, which turns it into a press.",
+      "Shoulders rolling forward as the handles meet.",
+      "Letting the weight yank your arms back.",
+      "Too heavy, so you only do the middle of the movement."
+    ],
+    "Lat pulldown": [
+      "Leaning far back and swinging the weight down.",
+      "Pulling the bar behind the neck.",
+      "Stopping short at the top, which skips the lat stretch.",
+      "Pulling with the hands and biceps: think \"elbows down\"."
+    ],
+    "Chest-supported low row": [
+      "Chest coming off the pad to heave the weight.",
+      "Shrugging your shoulders up to your ears.",
+      "Cutting the stretch short at the front.",
+      "Jerking the first part of the rep."
+    ],
+    "Seated cable row": [
+      "Rounding your lower back when you reach forward: only the shoulders move.",
+      "Rocking your body back to move the weight.",
+      "Shrugging your shoulders up.",
+      "Letting the weight pull you forward fast."
+    ],
+    "Pull-ups": [
+      "Kicking or swinging to get up.",
+      "Half reps: not going down to straight arms.",
+      "Reaching with your chin instead of pulling higher.",
+      "Dropping fast from the top."
+    ],
+    "Smith shrug": [
+      "Rolling the shoulders in circles.",
+      "Bending the elbows to pull the bar up.",
+      "Bouncing short reps with too much weight.",
+      "Pushing your head forward: keep looking straight ahead."
+    ],
+    "Shoulder press": [
+      "Arching your lower back off the pad: the weight is too heavy.",
+      "Elbows pushed far back behind your body.",
+      "Half reps that stop well above the ears.",
+      "Shrugging your shoulders into your neck."
+    ],
+    "Cable lateral raise": [
+      "Swinging your body to start the rep.",
+      "Lifting with the hand higher than the elbow.",
+      "Shrugging, so the traps do the work.",
+      "Letting the cable pull your arm down fast."
+    ],
+    "Rear-delt fly": [
+      "Squeezing the shoulder blades hard together, so the upper back takes over.",
+      "Chest coming off the pad.",
+      "Bending the elbows and turning it into a row.",
+      "Too heavy, with short jerky reps."
+    ],
+    "Incline dumbbell curl": [
+      "Elbows drifting forward: that removes the stretch.",
+      "Swinging the dumbbells or lifting your back off the bench.",
+      "Not straightening your arms at the bottom.",
+      "Bending your wrists to finish the rep."
+    ],
+    "Overhead cable triceps extension": [
+      "Elbows flaring out wide or moving up and down.",
+      "Arching your lower back: tighten your abs and stagger your feet.",
+      "Short reps that skip the deep stretch.",
+      "Pushing with your whole body."
+    ],
+    "Machine preacher curl": [
+      "Dropping or bouncing the weight at the bottom: that strains the biceps tendon.",
+      "Upper arms or elbows lifting off the pad.",
+      "Leaning back to pull the weight up.",
+      "Stopping halfway down."
+    ],
+    "Smith machine squat": [
+      "Lower back rounding at the bottom: go only as deep as your back stays flat.",
+      "Knees caving in: push them out over your toes.",
+      "Heels lifting off the floor.",
+      "Cutting the depth to use more weight.",
+      "Forgetting the safety stops."
+    ],
+    "Conventional deadlift": [
+      "Rounded back: end the set the moment it starts to round.",
+      "Jerking the bar off the floor: tighten up first, then push.",
+      "Bar drifting away from your legs, which loads the lower back.",
+      "Hips shooting up before the bar moves.",
+      "Leaning back at the top: just stand straight.",
+      "Grinding out a last ugly rep. Sharp pain, or pain or numbness down a leg: stop the session."
+    ],
+    "Romanian deadlift (barbell)": [
+      "Rounded back: you went too low or too heavy.",
+      "Squatting it down by bending the knees more and more.",
+      "Bar drifting away from your legs.",
+      "Chasing the floor instead of the hamstring stretch.",
+      "Leaning back at the top."
+    ],
+    "Seated leg curl": [
+      "Thighs or hips lifting off the seat.",
+      "Letting the weight snap your legs straight.",
+      "Loose thigh pad, so your knees move around.",
+      "Short reps that skip the stretched part."
+    ],
+    "Leg extension": [
+      "Kicking the weight up with a swing.",
+      "Hips lifting off the seat: hold the handles.",
+      "Dropping the weight on the way down.",
+      "Knees not lined up with the pivot, which strains the knee."
+    ],
+    "Angled leg press": [
+      "Hips and lower back rolling off the pad at the bottom: stop a little higher.",
+      "Locking your knees hard at the top.",
+      "Knees caving in.",
+      "Heels lifting off the plate.",
+      "Loading more weight and doing half reps."
+    ],
+    "Hip adduction": [
+      "Opening wider than your groin can handle: groin strain risk.",
+      "Letting the weight throw your legs open.",
+      "Rocking your body to help.",
+      "Short reps in the closed half only."
+    ],
+    "Hip abduction": [
+      "Letting the weights slam between reps.",
+      "Rocking or bouncing your body.",
+      "Pushing with your feet instead of your knees.",
+      "Too heavy, so your legs barely open."
+    ],
+    "Smith calf raise": [
+      "Bouncing out of the bottom: that strains the Achilles tendon.",
+      "Not letting the heels go below the plate.",
+      "Bending your knees to help.",
+      "Rolling onto the outside of your feet.",
+      "Standing on a plate that can slide."
+    ],
+    "Tibialis raise": [
+      "Bending your knees or hips to help.",
+      "Fast, tiny reps.",
+      "Letting your toes slap the floor."
+    ],
+    "Plate-loaded ab crunch": [
+      "Pulling with your arms or neck.",
+      "Bending only at the hips with a straight back: your abs must curl you.",
+      "Using momentum.",
+      "Letting the weight pull you back fast."
+    ],
+    "Wrist curl": [
+      "Lifting your forearms off the support.",
+      "Fast, bouncing reps.",
+      "Skipping the bottom stretch. Stop if the wrist joint itself hurts."
+    ],
+    "Reverse wrist curl": [
+      "Too heavy: this muscle is small, so go lighter than the wrist curl.",
+      "Lifting your forearms or bending the elbows.",
+      "Dropping the weight. Stop if the wrist joint itself hurts."
+    ]
+  }
 }
