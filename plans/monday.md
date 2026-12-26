@@ -1,6 +1,6 @@
 # Monday: Chest + Back A
 
-**1. Warm-up:** seated knee raises. First thing: 3–5 min of easy reps until you feel warm. Not to failure.
+**1. Warm-up:** easy skipping. First thing: 3 min at an easy pace, until you feel warm. Separate from the skipping rounds after lifting.
 
 **2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and RDL stop at technical failure and the conventional deadlift 1 rep before failure, no partials.
 

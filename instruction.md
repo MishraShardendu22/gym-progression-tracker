@@ -19,7 +19,7 @@ The newest explicit user instruction wins.
   - above 10 reps: smallest practical increase;
   - below 10: hold or reduce;
   - exactly 10: hold.
-- **Warm-up:** seated knee raises only, not to failure. No warm-up sets.
+- **Warm-up:** easy skipping only, 3 min. No warm-up sets.
 - No RIR prescriptions or 1RM estimates unless asked.
 
 ## 2. Lat pulldown
@@ -30,7 +30,7 @@ One grip (slightly wider than the shoulders), 1 set, one row in the log. The old
 - On Wednesday, say "Rest day" and preview Thursday's workout.
 
 ## 4. Every training day (all days except Wednesday)
-1. Warm-up: seated knee raises, 3–5 min, not to failure.
+1. Warm-up: easy skipping, 3 min. Log it only if the user reports it: exercise "Easy skipping", set type warm-up, never mixed with the "Skipping" rounds after lifting.
 2. Lifting from PROGRAM.md.
 3. Skipping: week of 21 Dec 6 × 1 min; from 28 Dec 6 × 2 min; from 4 Jan 7–8 × 3 min; 1 min rest between rounds; half on legs days (Thu, Sun).
 4. Shadowboxing: 2 rounds × 2–3 min (3–4 rounds if there is no bag that day).

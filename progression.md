@@ -510,3 +510,7 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 ## Confirmed update: 2026-12-27 (abs)
 - **Sun:** Plate-loaded ab crunch (the user's "abdominal oblique crunch") replaces the decline sit-up. It is now the only ab exercise, on Thu and Sun, 1 set each. The decline sit-up was never logged.
 - Seated knee raises stay as the daily warm-up, not as ab training.
+
+## Confirmed update: 2026-12-27 (warm-up)
+- Daily warm-up is now 3 min of easy skipping instead of seated knee raises (user confirmed). The plate-loaded ab crunch on Thu and Sun is the only ab exercise.
+- Seated knee raise history and records stay as logged.

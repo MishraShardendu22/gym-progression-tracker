@@ -199,7 +199,7 @@ def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -
     lines = [f"# {title}: {plan['name']}", ""]
     lines += review_note(day, program)
     lines += [
-        f"**1. Warm-up:** seated knee raises. {detail.get('Seated knee raises', '')}".rstrip(),
+        f"**1. Warm-up:** easy skipping. {detail.get('Easy skipping', '')}".rstrip(),
         "",
         "**2. Lifting.** One set per exercise (a 2nd is optional). Heaviest load you can do for 10+ clean reps, "
         "lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. "

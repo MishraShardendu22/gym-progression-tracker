@@ -10,7 +10,7 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 - **Lowering:** each rep goes down in 2–3 s, with a short pause in the stretch.
 - **Failure and partials:** go to failure, then keep doing half reps in the stretched half of the movement until you can't move the weight. This is called lengthened partials. Training at long muscle lengths grows muscle at least as well as full range alone (Wolf 2023 meta-analysis; Pedrosa 2022 leg extension; Kassiano 2023 calves).
 - **Exceptions:** Smith machine squat and barbell RDL stop at technical failure, with no partials. Conventional deadlift is 1 heavy set of 3–6 reps, stopping 1 rep before failure.
-- **Warm-up:** seated knee raises only, enough to feel warm. No warm-up sets.
+- **Warm-up:** easy skipping only, 3 min, enough to feel warm. No warm-up sets.
 - Never move a missed workout to another day.
 
 ## Weekly split
@@ -26,7 +26,7 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 | **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Hip abduction · Seated Smith calf raise · Plate-loaded ab crunch |
 
 ## Every training day (Mon, Tue, Thu–Sun), in this order
-1. **Warm-up:** seated knee raises, 3–5 min, not to failure.
+1. **Warm-up:** easy skipping, 3 min. This is on top of the skipping rounds after lifting.
 2. **Lifting** from the table above (25–35 min).
 3. **Skipping:** 1 min rest between rounds.
    - Week of 21 Dec: 6 × 1 min.
@@ -55,7 +55,7 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Outer hips (gluteus medius, minimus) | Hip abduction | Squats, leg press and deadlifts mostly train the gluteus maximus; this is the only direct work for the side of the hip. |
 | Calves | Smith calf raise, knees straight (Thu); seated Smith calf raise, knees bent (Sun) | Straight knees stretch the gastrocnemius; bent knees shift the work to the soleus. Lengthened partials grew it more than full range (Kassiano 2023). |
 | Shins | Tibialis raise (Thu) | Only direct work for the tibialis anterior. |
-| Abs | Plate-loaded ab crunch (abdominal oblique crunch) ×2: Thu, Sun | User feels this machine hits the abs hardest, and it can be loaded in small steps. Knee raises are only the warm-up. |
+| Abs | Plate-loaded ab crunch (abdominal oblique crunch) ×2: Thu, Sun | User feels this machine hits the abs hardest, and it can be loaded in small steps. It is the only ab exercise. |
 
 ## Why this order
 - **Arms (Tue, Sat) are always followed by rest or legs,** so biceps and triceps are fresh for chest and back days.

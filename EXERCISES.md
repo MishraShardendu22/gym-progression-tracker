@@ -39,7 +39,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Angled leg press | Leg press | Plate-loaded angled leg press | total | Sun |
 | Hip adduction | Adductor, hip adductor | Hip adductor / abductor machine | machine stack | Sun |
 | Hip abduction | Abductor, hip abductor | Hip adductor / abductor machine | machine stack | Sun |
-| Seated knee raises | – | Bodyweight | bodyweight | Every day except Wed: warm-up, not to failure |
+| Easy skipping | Warm-up skipping | Skipping rope | bodyweight | Every day except Wed: 3 min warm-up, before lifting |
 | Skipping | – | Skipping rope | bodyweight | Every day except Wed: rounds × minutes |
 | Shadowboxing | – | None | bodyweight | Every day except Wed: rounds × minutes |
 | Bag work | Punching bag, heavy bag | Bag, wraps, gloves | bodyweight | Every day except Wed: rounds × minutes |
@@ -64,5 +64,6 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Back extension | – |
 | Standing side leg raise | Leg side raise, Leg side exercise |
 | Farmer's carry | – |
+| Seated knee raises | Bodyweight knee raises; daily warm-up until 2026-12-26 |
 
 Pectoral fly and rear-delt fly are separate exercises on the same machine. Rows before 2026-12-08 labelled rear-delt fly are pectoral fly.

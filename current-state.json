@@ -8,7 +8,7 @@
     "friday": "Chest + Back B: Smith bench, Pectoral fly, Pull-ups, Seated cable row, Straight-arm cable pulldown",
     "saturday": "Shoulders + Arms B: Cable lateral raise, Cable face pull, Bayesian cable curl, Overhead cable triceps extension, Preacher curl",
     "sunday": "Legs B: Angled leg press, Romanian deadlift (barbell), Leg extension, Hip adduction, Hip abduction, Seated Smith calf raise, Plate-loaded ab crunch, neck isometrics",
-    "every_day": "Every day except Wednesday: seated knee raises warm-up, lifting, skipping (6×1 min week of 21 Dec, 6×2 min from 28 Dec, 7–8×3 min from 4 Jan; half on legs days), shadowboxing 2 rounds, bag work 2 rounds (no bag: shadowboxing 3–4 rounds), then wrist curl (Mon/Thu/Sat) or reverse wrist curl (Tue/Fri/Sun), 1 set to failure."
+    "every_day": "Every day except Wednesday: 3 min easy skipping warm-up, lifting, skipping (6×1 min week of 21 Dec, 6×2 min from 28 Dec, 7–8×3 min from 4 Jan; half on legs days), shadowboxing 2 rounds, bag work 2 rounds (no bag: shadowboxing 3–4 rounds), then wrist curl (Mon/Thu/Sat) or reverse wrist curl (Tue/Fri/Sun), 1 set to failure."
   },
   "fixed_exercises": {
     "default_working_sets": 1,
@@ -643,7 +643,7 @@
     "2026-12-17: cable lateral raise load was not reported; do not infer it from the previous 5 kg per hand session."
   ],
   "daily_coaching_protocol": [
-    "Follow agent.md. Week starts Monday. Wednesday is a complete rest day. Every other day: knee-raise warm-up, lifting, skipping, shadowboxing, bag work, forearms. Follow PROGRAM.md for the exact split."
+    "Follow agent.md. Week starts Monday. Wednesday is a complete rest day. Every other day: 3 min easy skipping warm-up, lifting, skipping, shadowboxing, bag work, forearms. Follow PROGRAM.md for the exact split."
   ],
   "latest_session_reference": "sessions/2026-12-26.md",
   "week_start_day": "Monday",
@@ -750,7 +750,7 @@
     "rep_rule": "Heaviest practical load allowing at least 10 clean reps, then continue to failure. 10 is a floor, not a cap.",
     "failure_definition": "Next clean concentric rep impossible, then half reps in the stretched half until the weight won't move. Smith squat, barbell RDL and neck stop at technical failure.",
     "next_session_load_rule": "Above 10 at failure: smallest practical increase. Below 10: hold or reduce. Exactly 10: hold unless trend supports increase.",
-    "warm_up": "Seated knee raises, 3–5 min, not to failure.",
+    "warm_up": "Easy skipping, 3 min, until warm.",
     "exercise_order": "Main lifts, accessories, one-pass daily block (pull-ups first on Mon and Fri); neck isometrics Tuesday and Friday only.",
     "lat_pulldown": "2 combo working sets. Each set is one continuous very-wide → wide → close sequence. Log one row per combo set: reps = combined total, grip split in notes.",
     "tempo": "Lower each rep in 2–3 s with a short pause in the stretch."
