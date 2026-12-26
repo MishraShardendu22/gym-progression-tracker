@@ -6,11 +6,11 @@
 
 | Exercise | Setting | Last session | Today | Sets |
 |---|---|---|---|---|
-| Cable lateral raise | – | 2.5 kg × 8, 2.5 kg × 15, 22 Dec | **5 kg each hand** (+2.5: you got 15 reps) | 1 |
-| Cable face pull | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
-| Bayesian cable curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
-| Overhead cable triceps extension | – | 15 kg × ?, 23 Dec | **16.25 kg** (+3.75: you got 20 reps) | 1 |
-| Preacher curl | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Cable lateral raise | – | 2.5 kg × 10, 26 Dec | **2.5 kg each hand** (same: aim for 10+) | 1 |
+| Cable face pull | – | 20 kg × 15, 26 Dec | **23.75 kg** (+3.75: you got 15 reps) | 1 |
+| Bayesian cable curl | – | 7.5 kg × 15, 26 Dec | **10 kg each hand** (+2.5: you got 15 reps) | 1 |
+| Overhead cable triceps extension | – | 12.5 kg × 12, 10 kg × 15, 26 Dec | **16.25 kg** (+3.75: you got 12 reps) | 1 |
+| Preacher curl | – | 33.75 kg × 8, 26 Dec | **33.75 kg** (same: aim for 10+) | 1 |
 
 **How to do them**
 
@@ -34,4 +34,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-25) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-26) by scripts/build_plans.py. Do not edit by hand.</sub>

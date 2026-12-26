@@ -11,7 +11,7 @@
 | Leg extension | – | 55 kg × 17, 24 Dec | **58.75 kg** (+3.75: you got 17 reps) | 1 |
 | Hip adduction | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
 | Hip abduction | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
-| Seated Smith calf raise | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
+| Seated Smith calf raise | – | 50 kg × 10, 26 Dec | **50 kg** (same: aim for 10+) | 1 |
 | Decline sit-up | – | no log yet | max clean reps | 1 |
 
 **How to do them**
@@ -40,4 +40,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-25) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-26) by scripts/build_plans.py. Do not edit by hand.</sub>

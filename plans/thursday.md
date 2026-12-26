@@ -10,8 +10,8 @@
 | Conventional deadlift | – | 50 kg × 2, 25 Dec | **42.5 kg** (last time was heavy singles; this load is for 3–6 reps, stop 1 short of failure) | 1 |
 | Seated leg curl | – | 80 kg × 15, 24 Dec | **83.75 kg** (+3.75: you got 15 reps) | 1 |
 | Leg extension | – | 55 kg × 17, 24 Dec | **58.75 kg** (+3.75: you got 17 reps) | 1 |
-| Smith calf raise | – | no log yet | pick a load for 10+ reps, report what you used | 1 |
-| Tibialis raise | – | no log yet | max clean reps | 1 |
+| Smith calf raise | – | 50 kg × 12, 50 kg × 14, 26 Dec | **52.5 kg** (+2.5: you got 14 reps) | 1 |
+| Tibialis raise | – | BW × 10, 26 Dec | **max clean reps** (best 10) | 1 |
 | Plate-loaded ab crunch | – | 7.5 kg × 5, 24 Dec | **5 kg** (−2.5: only 5 reps last time) | 1 |
 
 **How to do them**
@@ -40,4 +40,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-25) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-26) by scripts/build_plans.py. Do not edit by hand.</sub>
