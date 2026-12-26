@@ -514,3 +514,9 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 ## Confirmed update: 2026-12-27 (warm-up)
 - Daily warm-up is now 3 min of easy skipping instead of seated knee raises (user confirmed). The plate-loaded ab crunch on Thu and Sun is the only ab exercise.
 - Seated knee raise history and records stay as logged.
+
+## Confirmed update: 2026-12-27 (biceps)
+- Biceps is now two exercises only: incline dumbbell curl (Tue) and machine preacher curl (Sat). User's choice; they sent a photo of the machine (Life Fitness biceps curl / triceps extension, preacher pad).
+- Bayesian cable curl is off the schedule. Its log rows and PR stay.
+- "Preacher curl" is now called "Machine preacher curl". The one logged set (2026-12-26, 33.75 kg × 8) was already on this machine. The dumbbell version was never logged.
+- The older "Biceps curl" rows (setting 5, up to 45 kg) stay separate: it is not confirmed that they were on this machine.

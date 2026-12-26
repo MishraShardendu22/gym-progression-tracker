@@ -82,9 +82,8 @@
       "exercises": [
         "Cable lateral raise",
         "Cable face pull",
-        "Bayesian cable curl",
         "Overhead cable triceps extension",
-        "Preacher curl"
+        "Machine preacher curl"
       ],
       "daily_block": true,
       "neck": false,
@@ -190,9 +189,11 @@
     "conventional deadlift": "Conventional deadlift",
     "conventional": "Conventional deadlift",
     "dl": "Conventional deadlift",
-    "preacher": "Preacher curl",
-    "preacher curls": "Preacher curl",
-    "dumbbell preacher curl": "Preacher curl"
+    "preacher": "Machine preacher curl",
+    "preacher curl": "Machine preacher curl",
+    "preacher curls": "Machine preacher curl",
+    "preacher curl machine": "Machine preacher curl",
+    "preacher machine": "Machine preacher curl"
   },
   "alias_prefixes": {
     "lat pulldown": "Lat pulldown",
@@ -233,7 +234,7 @@
     "Hip adduction": "Adductor/abductor machine, legs squeezing in. Open as wide as is comfortable.",
     "Hip abduction": "Same machine as hip adduction, pads on the outside of the knees, legs pushing out. Start with the knees together, push as wide as you can, lower in 2–3 s without letting the weights slam.",
     "Decline sit-up": "Harco decline bench; hold a plate on the chest once you pass 20 reps.",
-    "Preacher curl": "One dumbbell at a time, upper arm flat on the back of the incline bench (or a preacher bench). Lower until the arm is almost straight, no bouncing at the bottom. Report the weight per dumbbell.",
+    "Machine preacher curl": "Life Fitness biceps / triceps machine, on the biceps curl side. Set the seat so the backs of your upper arms lie flat on the pad and your elbows line up with the machine's pivot. Lower in 2–3 s until the arms are almost straight, no bouncing at the bottom.",
     "Romanian deadlift (barbell)": "Push hips back until the hamstrings stretch, bar close to the legs. Stop at technical failure; no partials."
   },
   "extra_sets": {},

@@ -8,17 +8,15 @@
 |---|---|---|---|---|
 | Cable lateral raise | – | 2.5 kg × 10, 26 Dec | **2.5 kg each hand** (same: aim for 10+) | 1 |
 | Cable face pull | – | 20 kg × 15, 26 Dec | **23.75 kg** (+3.75: you got 15 reps) | 1 |
-| Bayesian cable curl | – | 7.5 kg × 15, 26 Dec | **10 kg each hand** (+2.5: you got 15 reps) | 1 |
 | Overhead cable triceps extension | – | 12.5 kg × 12, 10 kg × 15, 26 Dec | **16.25 kg** (+3.75: you got 12 reps) | 1 |
-| Preacher curl | – | 33.75 kg × 8, 26 Dec | **33.75 kg** (same: aim for 10+) | 1 |
+| Machine preacher curl | – | 33.75 kg × 8, 26 Dec | **33.75 kg** (same: aim for 10+) | 1 |
 
 **How to do them**
 
 - **Cable lateral raise:** One arm at a time, low pulley, cable passing behind your back.
 - **Cable face pull:** Rope at face height, pull to the forehead, elbows high.
-- **Bayesian cable curl:** Low pulley behind you, step forward so the arm is pulled behind the body.
 - **Overhead cable triceps extension:** Rope, facing away from the pulley, elbows next to your head. Grows triceps more than pushdowns (Maeo 2023).
-- **Preacher curl:** One dumbbell at a time, upper arm flat on the back of the incline bench (or a preacher bench). Lower until the arm is almost straight, no bouncing at the bottom. Report the weight per dumbbell.
+- **Machine preacher curl:** Life Fitness biceps / triceps machine, on the biceps curl side. Set the seat so the backs of your upper arms lie flat on the pad and your elbows line up with the machine's pivot. Lower in 2–3 s until the arms are almost straight, no bouncing at the bottom.
 
 **3. Skipping.** After lifting, 1 min rest between rounds. Week of 21 Dec: 6 × 1 min. From 28 Dec: 6 × 2 min. From 4 Jan: 7–8 × 3 min. On legs days (Thu, Sun) do half.
 

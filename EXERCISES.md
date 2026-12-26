@@ -34,8 +34,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Pull-ups | Weighted pull-ups (added weight) | Pull-up bar on the cable crossover | bodyweight / added weight | Fri |
 | Seated cable row | Seated row | Lat pulldown / row machine | machine stack | Fri |
 | Cable face pull | Face pull | Cable crossover, rope | machine stack | Sat |
-| Bayesian cable curl | Bayesian curl | Cable crossover, low pulley | per hand | Sat |
-| Preacher curl | Preacher | Dumbbell + incline bench | per dumbbell | Sat |
+| Machine preacher curl | Preacher, preacher curl | Life Fitness biceps curl / triceps extension machine | machine stack | Sat |
 | Angled leg press | Leg press | Plate-loaded angled leg press | total | Sun |
 | Hip adduction | Adductor, hip adductor | Hip adductor / abductor machine | machine stack | Sun |
 | Hip abduction | Abductor, hip abductor | Hip adductor / abductor machine | machine stack | Sun |
@@ -64,6 +63,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-24
 | Back extension | – |
 | Standing side leg raise | Leg side raise, Leg side exercise |
 | Farmer's carry | – |
+| Bayesian cable curl | Bayesian curl (Sat until 2026-12-26) |
 | Seated knee raises | Bodyweight knee raises; daily warm-up until 2026-12-26 |
 
 Pectoral fly and rear-delt fly are separate exercises on the same machine. Rows before 2026-12-08 labelled rear-delt fly are pectoral fly.
