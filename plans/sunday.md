@@ -6,8 +6,8 @@
 
 ### 1. Angled leg press
 - **Sets:** 1
-- **Weight:** **55 kg** (same: aim for 10+)
-- **Last time:** 40 kg × 6, 55 kg × 10, 24 Dec
+- **Weight:** **67.5 kg** (+2.5: you got 19 reps)
+- **Last time:** 65 kg × 19, 27 Dec
 - **Form:** Feet shoulder-width in the middle of the plate, back and hips flat on the pad. Lower until your knees are deeply bent, push through the whole foot, stop just before the knees lock.
 - **Common mistakes:**
   - Hips and lower back rolling off the pad at the bottom: stop a little higher.
@@ -18,8 +18,8 @@
 
 ### 2. Romanian deadlift (barbell)
 - **Sets:** 1
-- **Weight:** **42.5 kg** (+2.5: you got 13 reps)
-- **Last time:** 40 kg × 13, 12 Dec
+- **Weight:** **37.5 kg** (−2.5: only 6 reps last time)
+- **Last time:** 40 kg × 6, 27 Dec
 - **Form:** Start standing, knees slightly bent. Push your hips straight back, bar sliding down your thighs, back flat. Stop when the hamstrings are fully stretched, usually just below the knee, then drive the hips forward. Stop at technical failure; no partials.
 - **Common mistakes:**
   - Rounded back: you went too low or too heavy.
@@ -30,8 +30,8 @@
 
 ### 3. Leg extension
 - **Sets:** 1
-- **Weight:** **58.75 kg** (+3.75: you got 17 reps)
-- **Last time:** 55 kg × 17, 24 Dec
+- **Weight:** **53.75 kg** (+3.75: you got 15 reps)
+- **Last time:** 50 kg × 15, 27 Dec
 - **Form:** Knees lined up with the machine's pivot, pad just above the ankles. Lean back as far as the seat allows: that stretches the front of the thigh more. Straighten fully, hold 1 s, lower in 2–3 s to a deep bend. Partials go in the bottom (bent-knee) half.
 - **Common mistakes:**
   - Kicking the weight up with a swing.
@@ -41,8 +41,8 @@
 
 ### 4. Hip adduction
 - **Sets:** 1
-- **Weight:** pick a load for 10+ reps, report what you used
-- **Last time:** no log yet
+- **Weight:** **25 kg** (same: aim for 10+)
+- **Last time:** 25 kg × 8, 27 Dec
 - **Form:** Adductor / abductor machine, pads on the inside of your knees. Sit tall, open as wide as is comfortable, squeeze your legs together, open again in 2–3 s.
 - **Common mistakes:**
   - Opening wider than your groin can handle: groin strain risk.
@@ -52,8 +52,8 @@
 
 ### 5. Hip abduction
 - **Sets:** 1
-- **Weight:** pick a load for 10+ reps, report what you used
-- **Last time:** no log yet
+- **Weight:** **43.75 kg** (+3.75: you got 12 reps)
+- **Last time:** 40 kg × 12, 27 Dec
 - **Form:** Same machine, pads on the outside of your knees. Start with the knees together, push out as wide as you can, hold 1 s, return in 2–3 s.
 - **Common mistakes:**
   - Letting the weights slam between reps.
@@ -63,8 +63,8 @@
 
 ### 6. Smith calf raise
 - **Sets:** 1
-- **Weight:** **52.5 kg** (+2.5: you got 14 reps)
-- **Last time:** 50 kg × 12, 50 kg × 14, 26 Dec
+- **Weight:** **62.5 kg** (+2.5: you got 19 reps)
+- **Last time:** 60 kg × 19, 27 Dec
 - **Form:** Bar on the upper back, balls of the feet on a stable plate or step so your heels can drop below it. Knees straight. Pause 2 s in the bottom stretch, rise as high as you can. Safety stops just below the lowest bar position. Partials in the bottom half (Kassiano 2023).
 - **Common mistakes:**
   - Bouncing out of the bottom: that strains the Achilles tendon.
@@ -75,8 +75,8 @@
 
 ### 7. Plate-loaded ab crunch
 - **Sets:** 1
-- **Weight:** **5 kg** (−2.5: only 5 reps last time)
-- **Last time:** 7.5 kg × 5, 24 Dec
+- **Weight:** **7.5 kg** (same: aim for 10+)
+- **Last time:** 7.5 kg × 10, 27 Dec
 - **Form:** Harco abdominal crunch machine. Breathe out and curl your ribs towards your hips, hold 1 s, return in 2–3 s until your abs stretch.
 - **Common mistakes:**
   - Pulling with your arms or neck.
@@ -95,7 +95,7 @@
 ### Reverse wrist curl
 - **Sets:** 1
 - **Weight:** **7.5 kg, 1 set to failure**
-- **Last time:** 7.5 kg × 10, 25 Dec
+- **Last time:** 7.5 kg × 10, 27 Dec
 - **Form:** Last thing. Forearms on your thighs or a bench, palms down, wrists over the edge. Lift the back of your hands as high as you can, lower in 2–3 s. 1 set to failure.
 - **Common mistakes:**
   - Too heavy: this muscle is small, so go lighter than the wrist curl.
@@ -106,4 +106,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-26) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-27) by scripts/build_plans.py. Do not edit by hand.</sub>

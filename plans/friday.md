@@ -60,7 +60,7 @@
 ### Reverse wrist curl
 - **Sets:** 1
 - **Weight:** **7.5 kg, 1 set to failure**
-- **Last time:** 7.5 kg × 10, 25 Dec
+- **Last time:** 7.5 kg × 10, 27 Dec
 - **Form:** Last thing. Forearms on your thighs or a bench, palms down, wrists over the edge. Lift the back of your hands as high as you can, lower in 2–3 s. 1 set to failure.
 - **Common mistakes:**
   - Too heavy: this muscle is small, so go lighter than the wrist curl.
@@ -69,4 +69,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-26) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-27) by scripts/build_plans.py. Do not edit by hand.</sub>

@@ -31,8 +31,8 @@
 
 ### 3. Seated leg curl
 - **Sets:** 1
-- **Weight:** **83.75 kg** (+3.75: you got 15 reps)
-- **Last time:** 80 kg × 15, 24 Dec
+- **Weight:** **78.75 kg** (+3.75: you got 18 reps)
+- **Last time:** 60 kg × 10, 75 kg × 18, 27 Dec
 - **Form:** Leg extension / leg curl combo machine in curl mode. Knees lined up with the machine's pivot, thigh pad tight. Sit tall or lean slightly forward for more hamstring stretch. Curl all the way down, return in 2–3 s until the legs are almost straight. Seated beats lying for growth (Maeo 2021).
 - **Common mistakes:**
   - Thighs or hips lifting off the seat.
@@ -42,8 +42,8 @@
 
 ### 4. Leg extension
 - **Sets:** 1
-- **Weight:** **58.75 kg** (+3.75: you got 17 reps)
-- **Last time:** 55 kg × 17, 24 Dec
+- **Weight:** **53.75 kg** (+3.75: you got 15 reps)
+- **Last time:** 50 kg × 15, 27 Dec
 - **Form:** Knees lined up with the machine's pivot, pad just above the ankles. Lean back as far as the seat allows: that stretches the front of the thigh more. Straighten fully, hold 1 s, lower in 2–3 s to a deep bend. Partials go in the bottom (bent-knee) half.
 - **Common mistakes:**
   - Kicking the weight up with a swing.
@@ -53,8 +53,8 @@
 
 ### 5. Smith calf raise
 - **Sets:** 1
-- **Weight:** **52.5 kg** (+2.5: you got 14 reps)
-- **Last time:** 50 kg × 12, 50 kg × 14, 26 Dec
+- **Weight:** **62.5 kg** (+2.5: you got 19 reps)
+- **Last time:** 60 kg × 19, 27 Dec
 - **Form:** Bar on the upper back, balls of the feet on a stable plate or step so your heels can drop below it. Knees straight. Pause 2 s in the bottom stretch, rise as high as you can. Safety stops just below the lowest bar position. Partials in the bottom half (Kassiano 2023).
 - **Common mistakes:**
   - Bouncing out of the bottom: that strains the Achilles tendon.
@@ -75,8 +75,8 @@
 
 ### 7. Plate-loaded ab crunch
 - **Sets:** 1
-- **Weight:** **5 kg** (−2.5: only 5 reps last time)
-- **Last time:** 7.5 kg × 5, 24 Dec
+- **Weight:** **7.5 kg** (same: aim for 10+)
+- **Last time:** 7.5 kg × 10, 27 Dec
 - **Form:** Harco abdominal crunch machine. Breathe out and curl your ribs towards your hips, hold 1 s, return in 2–3 s until your abs stretch.
 - **Common mistakes:**
   - Pulling with your arms or neck.
@@ -106,4 +106,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-26) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-27) by scripts/build_plans.py. Do not edit by hand.</sub>
