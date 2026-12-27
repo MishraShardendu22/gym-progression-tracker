@@ -550,3 +550,17 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 ## Confirmed update: 2026-12-27 (daily plan format)
 - Each exercise in `plans/` now shows sets, weight, last session, correct form and common mistakes (user request). Text lives in `program.json` under `exercise_cues` and `exercise_mistakes`.
 - Exercises, sets and target weights are unchanged.
+
+## Confirmed update: 2026-12-27 Sunday
+- Easy skipping warm-up: 5 min; user reported difficulty with it.
+- Smith calf raise: 60 kg × 19, new qualifying load PR.
+- Seated leg curl: 60 kg × 10, then 75 kg × 18 as a separate continued set. Both sets logged; the 75 kg set was the best.
+- Romanian deadlift (barbell): 40 kg × 6; user stopped at the technical limit to avoid injury.
+- Angled leg press: 65 kg × 19, new qualifying load PR.
+- Leg extension: 50 kg × 15; previous 55 kg × 17 remains the higher-load performance.
+- Plate-loaded ab crunch: 7.5 kg × 10, new qualifying load PR.
+- Hip abduction: 40 kg × 12, new qualifying load PR.
+- Hip adduction: 25 kg × 8, below the 10-rep load-PR threshold.
+- Reverse wrist curl: 7.5 kg × 10.
+- Post-lifting skipping, shadowboxing, bag work and neck isometrics were not reported.
+

@@ -416,3 +416,14 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-26,Saturday,Hammer curl,,working,1,10,unspecified,10,0,Load basis not stated.
 2026-12-26,Saturday,Smith calf raise,,working,1,50,total,12,0,Bottom-half reps.
 2026-12-26,Saturday,Smith calf raise,,working,2,50,total,14,0,User explicitly identified Smith machine.
+2026-12-27,Sunday,Easy skipping,,warm-up,1,,bodyweight,5,,5 min; user reported they were not good at it.
+2026-12-27,Sunday,Smith calf raise,,working,1,60,total,19,,
+2026-12-27,Sunday,Seated leg curl,,working,1,60,machine stack,10,,
+2026-12-27,Sunday,Seated leg curl,,working,2,75,machine stack,18,,Continued after previous set; logged separately.
+2026-12-27,Sunday,Romanian deadlift (barbell),,working,1,40,total,6,,Stopped at technical limit; user did not want to risk injury.
+2026-12-27,Sunday,Angled leg press,,working,1,65,total,19,,
+2026-12-27,Sunday,Leg extension,,working,1,50,machine stack,15,,
+2026-12-27,Sunday,Plate-loaded ab crunch,,working,1,7.5,total,10,,
+2026-12-27,Sunday,Hip abduction,,working,1,40,machine stack,12,,
+2026-12-27,Sunday,Hip adduction,,working,1,25,machine stack,8,,
+2026-12-27,Sunday,Reverse wrist curl,,working,1,7.5,unspecified,10,,
