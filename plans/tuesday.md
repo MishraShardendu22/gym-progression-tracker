@@ -1,9 +1,9 @@
 # Tuesday: Shoulders + Arms A
 
-**Weekly review, Mon 21 Dec** ([reviews/2026-12-21.md](reviews/2026-12-21.md)):
+**Weekly review, Mon 28 Dec** ([reviews/2026-12-28.md](reviews/2026-12-28.md)):
 
-- No program changes this week: keep going.
-- Weight: 51.36 kg average, +1.34 kg vs last week (target +0.25 to +0.5 kg/week).
+- Calories: 3000 → 2800 kcal (gained more than 0.5 kg/week two weeks in a row).
+- Weight: 51.91 kg average, +0.56 kg vs last week (target +0.25 to +0.5 kg/week).
 
 **1. Warm-up:** easy skipping. First thing: 3 min at an easy pace, until you feel warm. Separate from the skipping rounds after lifting.
 

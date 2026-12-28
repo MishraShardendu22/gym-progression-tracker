@@ -564,3 +564,6 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Reverse wrist curl: 7.5 kg × 10.
 - Post-lifting skipping, shadowboxing, bag work and neck isometrics were not reported.
 
+## Weekly review: 2026-12-28
+- Calories: 3000 → 2800 kcal (gained more than 0.5 kg/week two weeks in a row).
+- Weight: 51.91 kg average, +0.56 kg vs last week (target +0.25 to +0.5 kg/week).
