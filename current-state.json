@@ -75,13 +75,18 @@
       "latest_sets": [
         {
           "load_kg": 56.25,
-          "reps": 6,
-          "grip_split": "2/2/2",
-          "combo_set": 1,
-          "date": "2026-12-14"
+          "reps": 9,
+          "date": "2026-12-28",
+          "load_basis": "machine stack"
+        },
+        {
+          "load_kg": 56.25,
+          "reps": 8,
+          "date": "2026-12-28",
+          "load_basis": "machine stack"
         }
       ],
-      "status": "2026-12-14: one combo set at 56.25 kg, 6 combined reps (very-wide 2 / wide 2 / close 2). Only one of two prescribed combo sets reported; below 10 reps."
+      "status": "2026-12-28: two single-grip sets at 56.25 kg × 9 and × 8; below the 10-rep load-PR threshold."
     },
     "seated_row": {
       "machine_setting": null,
@@ -97,15 +102,16 @@
     },
     "pectoral_fly": {
       "machine_setting": 5,
+      "load_basis": "machine stack",
       "latest_sets": [
         {
-          "load_kg": 48.75,
+          "load_kg": 52.5,
           "reps": 9,
-          "date": "2026-12-25",
+          "date": "2026-12-28",
           "load_basis": "machine stack"
         }
       ],
-      "status": "2026-12-25: setting 5, 48.75 kg × 9; below the 10-rep load-PR threshold."
+      "status": "2026-12-28: setting 5, 52.5 kg × 9; below 10 reps."
     },
     "cable_lateral_raise": {
       "latest_sets": [
@@ -322,26 +328,63 @@
       "status": "2026-12-27: leg extension 50 kg machine stack × 15."
     },
     "smith_incline": {
+      "machine_setting": "3rd tooth from seating side",
+      "latest_sets": [
+        {
+          "load_kg": 30,
+          "reps": 8,
+          "date": "2026-12-28",
+          "load_basis": "total"
+        },
+        {
+          "load_kg": 35,
+          "reps": 8,
+          "date": "2026-12-28",
+          "load_basis": "total"
+        }
+      ],
+      "status": "2026-12-28: 30 kg × 8 and 35 kg × 8, Smith bench at the third tooth from the seating side. Both below 10 reps; prior 40 kg × 10 remains the qualifying load PR."
+    },
+    "chest_supported_low_row": {
+      "load_basis": "total",
       "latest_sets": [
         {
           "load_kg": 40,
-          "reps": 10,
-          "date": "2026-12-26",
-          "load_basis": "total"
-        }
-      ],
-      "status": "2026-12-26: 40 kg total × 10; new qualifying load PR."
-    },
-    "chest_supported_low_row": {
-      "latest_sets": [
+          "reps": 5,
+          "date": "2026-12-28",
+          "load_basis": "total",
+          "load_kg_per_side": 20
+        },
         {
-          "load_kg": 45,
-          "reps": 10,
-          "date": "2026-12-26",
-          "load_basis": "total"
+          "load_kg": 60,
+          "reps": 5,
+          "date": "2026-12-28",
+          "load_basis": "total",
+          "load_kg_per_side": 30
+        },
+        {
+          "load_kg": 70,
+          "reps": 5,
+          "date": "2026-12-28",
+          "load_basis": "total",
+          "load_kg_per_side": 35
+        },
+        {
+          "load_kg": 85,
+          "reps": 5,
+          "date": "2026-12-28",
+          "load_basis": "total",
+          "load_kg_per_side": 42.5
+        },
+        {
+          "load_kg": 90,
+          "reps": 8,
+          "date": "2026-12-28",
+          "load_basis": "total",
+          "load_kg_per_side": 45
         }
       ],
-      "status": "2026-12-26: 45 kg total × 10; new qualifying load PR."
+      "status": "2026-12-28: plate-loaded low row, 20/30/35/42.5/45 kg per side for 5/5/5/5/8 reps; total loads 40/60/70/85/90 kg. Best set 90 kg total × 8, below 10 reps."
     },
     "tibialis_raise": {
       "latest_sets": [
@@ -397,6 +440,17 @@
         }
       ],
       "status": "2026-12-27: hip adduction 25 kg machine stack × 8; below the 10-rep load-PR threshold."
+    },
+    "smith_shrug": {
+      "latest_sets": [
+        {
+          "load_kg": 45,
+          "reps": 10,
+          "date": "2026-12-28",
+          "load_basis": "total"
+        }
+      ],
+      "status": "2026-12-28: Smith shrug 45 kg total × 10; failure status not separately reported."
     }
   },
   "data_quality_notes": [
@@ -440,7 +494,7 @@
   "daily_coaching_protocol": [
     "Follow agent.md. Week starts Monday. Wednesday is a complete rest day. Every other day: 3 min easy skipping warm-up, lifting, skipping, shadowboxing, bag work, forearms. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-27.md",
+  "latest_session_reference": "sessions/2026-12-28.md",
   "week_start_day": "Monday",
   "active_phase": {
     "name": "Chest+Back / Shoulders+Arms / Legs ×2, 1 set to failure + lengthened partials, Wednesday rest",

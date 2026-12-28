@@ -427,3 +427,14 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-27,Sunday,Hip abduction,,working,1,40,machine stack,12,,
 2026-12-27,Sunday,Hip adduction,,working,1,25,machine stack,8,,
 2026-12-27,Sunday,Reverse wrist curl,,working,1,7.5,unspecified,10,,
+2026-12-28,Monday,Lat pulldown,,working,1,56.25,machine stack,9,,Reported as 52.5 + 3.75 kg.
+2026-12-28,Monday,Lat pulldown,,working,2,56.25,machine stack,8,,Reported as 52.5 + 3.75 kg.
+2026-12-28,Monday,Smith incline,3rd tooth from seating side,working,1,30,total,8,,
+2026-12-28,Monday,Smith incline,3rd tooth from seating side,working,2,35,total,8,,
+2026-12-28,Monday,Pectoral fly,5,working,1,52.5,machine stack,9,,
+2026-12-28,Monday,Chest-supported low row,,working,1,40,total,5,,"20 kg per side, plate-loaded."
+2026-12-28,Monday,Chest-supported low row,,working,2,60,total,5,,"30 kg per side, plate-loaded."
+2026-12-28,Monday,Chest-supported low row,,working,3,70,total,5,,"35 kg per side, plate-loaded."
+2026-12-28,Monday,Chest-supported low row,,working,4,85,total,5,,"42.5 kg per side, plate-loaded."
+2026-12-28,Monday,Chest-supported low row,,working,5,90,total,8,,"45 kg per side, plate-loaded."
+2026-12-28,Monday,Smith shrug,,working,1,45,total,10,,

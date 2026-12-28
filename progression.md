@@ -567,3 +567,11 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 ## Weekly review: 2026-12-28
 - Calories: 3000 → 2800 kcal (gained more than 0.5 kg/week two weeks in a row).
 - Weight: 51.91 kg average, +0.56 kg vs last week (target +0.25 to +0.5 kg/week).
+
+## Confirmed update: 2026-12-28 Monday
+- Lat pulldown: 56.25 kg × 9 and × 8, two single-grip working sets; both below 10 reps.
+- Smith incline: 30 kg × 8 and 35 kg × 8; machine position recorded as third tooth from the seating side. Both below 10 reps; prior 40 kg × 10 remains the qualifying performance.
+- Pectoral fly setting 5: 52.5 kg × 9, below 10 reps.
+- Chest-supported low row: 20, 30, 35, 42.5 and 45 kg per side for 5, 5, 5, 5 and 8 reps. All reported sets retained; best set 45 kg per side × 8.
+- Smith shrug: 45 kg × 10; failure status not separately reported, so no PR inferred.
+- Warm-up, post-lifting skipping, shadowboxing, bag work and wrist curls were not reported.
