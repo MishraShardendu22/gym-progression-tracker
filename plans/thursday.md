@@ -106,4 +106,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-27) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-28) by scripts/build_plans.py. Do not edit by hand.</sub>

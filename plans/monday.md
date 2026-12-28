@@ -6,8 +6,8 @@
 
 ### 1. Smith incline
 - **Sets:** 1
-- **Weight:** **40 kg** (same: aim for 10+)
-- **Last time:** 40 kg × 10, 26 Dec
+- **Weight:** **35 kg** (same: aim for 10+)
+- **Last time:** 30 kg × 8, 35 kg × 8, 28 Dec
 - **Form:** Bench at about 30°, set so the bar comes down to your upper chest. Shoulder blades pulled back and down, feet flat. Lower for 2–3 s to a light touch, press up, then hook the bar. Safety stops: the bar can just touch your chest and go no lower. No partials.
 - **Common mistakes:**
   - Bench too steep: the front of the shoulders takes over.
@@ -17,8 +17,8 @@
 
 ### 2. Pectoral fly
 - **Sets:** 1
-- **Weight:** **48.75 kg** (same: aim for 10+)
-- **Last time:** 48.75 kg × 9, 25 Dec
+- **Weight:** **52.5 kg** (same: aim for 10+)
+- **Last time:** 52.5 kg × 9, 28 Dec
 - **Machine setting:** 5
 - **Form:** Seat setting 5, handles at mid-chest height, back flat on the pad, elbows slightly bent. Open into a full chest stretch without shoulder pain, then bring the handles together with your chest.
 - **Common mistakes:**
@@ -29,8 +29,8 @@
 
 ### 3. Lat pulldown
 - **Sets:** 2
-- **Weight:** **52.5 kg** (−3.75: only 6 reps last time)
-- **Last time:** 56.25 kg × 6 (2/2/2), 14 Dec
+- **Weight:** **56.25 kg** (same: aim for 10+)
+- **Last time:** 56.25 kg × 9, 56.25 kg × 8, 28 Dec
 - **Form:** One grip, slightly wider than your shoulders, thighs locked under the pad. Arms fully straight at the top. Pull your elbows down towards your ribs until the bar reaches your upper chest.
 - **Common mistakes:**
   - Leaning far back and swinging the weight down.
@@ -40,8 +40,8 @@
 
 ### 4. Chest-supported low row
 - **Sets:** 1
-- **Weight:** **45 kg** (same: aim for 10+)
-- **Last time:** 45 kg × 10, 26 Dec
+- **Weight:** **90 kg** (same: aim for 10+)
+- **Last time:** 40 kg × 5, 60 kg × 5, 70 kg × 5, 85 kg × 5, 90 kg × 8, 28 Dec
 - **Form:** Chest stays on the pad. Let your shoulders reach forward at the start, then pull with your elbows close to your body and squeeze your shoulder blades.
 - **Common mistakes:**
   - Chest coming off the pad to heave the weight.
@@ -51,8 +51,8 @@
 
 ### 5. Smith shrug
 - **Sets:** 1
-- **Weight:** pick a load for 10+ reps, report what you used
-- **Last time:** no log yet
+- **Weight:** **45 kg** (same: aim for 10+)
+- **Last time:** 45 kg × 10, 28 Dec
 - **Form:** Bar at mid-thigh, hands just outside the legs, arms straight. Lift your shoulders straight up towards your ears, hold 1 s, lower in 2–3 s until the traps stretch.
 - **Common mistakes:**
   - Rolling the shoulders in circles.
@@ -80,4 +80,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-27) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-28) by scripts/build_plans.py. Do not edit by hand.</sub>

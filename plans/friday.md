@@ -17,8 +17,8 @@
 
 ### 2. Pectoral fly
 - **Sets:** 1
-- **Weight:** **48.75 kg** (same: aim for 10+)
-- **Last time:** 48.75 kg × 9, 25 Dec
+- **Weight:** **52.5 kg** (same: aim for 10+)
+- **Last time:** 52.5 kg × 9, 28 Dec
 - **Machine setting:** 5
 - **Form:** Seat setting 5, handles at mid-chest height, back flat on the pad, elbows slightly bent. Open into a full chest stretch without shoulder pain, then bring the handles together with your chest.
 - **Common mistakes:**
@@ -69,4 +69,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-27) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-28) by scripts/build_plans.py. Do not edit by hand.</sub>
