@@ -62,12 +62,13 @@
       "machine_setting": 5,
       "latest_sets": [
         {
-          "load_kg": 30,
-          "reps": 9,
-          "date": "2026-12-22"
+          "load_kg": 33.75,
+          "reps": 6,
+          "date": "2026-12-29",
+          "load_basis": "machine stack"
         }
       ],
-      "status": "2026-12-22: 30 kg × 9, one working set; below the 10-rep load-PR threshold. Existing 26.25 kg × 10 load PR retained."
+      "status": "2026-12-29: 33.75 kg × 6, one working set; below the 10-rep load-PR threshold. Existing 26.25 kg × 10 load PR retained."
     },
     "lat_pulldown": {
       "machine_setting": null,
@@ -117,12 +118,12 @@
       "latest_sets": [
         {
           "load_kg_per_hand": 2.5,
-          "reps": 10,
-          "date": "2026-12-26",
+          "reps": 9,
+          "date": "2026-12-29",
           "load_basis": "per hand"
         }
       ],
-      "status": "2026-12-26: 2.5 kg per hand × 10."
+      "status": "2026-12-29: 2.5 kg per hand × 9."
     },
     "pull_ups": {
       "load": "bodyweight",
@@ -180,17 +181,13 @@
       "machine_setting": null,
       "latest_sets": [
         {
-          "load_kg": 33.75,
-          "reps": 10,
-          "date": "2026-12-22"
-        },
-        {
-          "load_kg": 37.5,
-          "reps": 5,
-          "date": "2026-12-22"
+          "load_kg": 41.25,
+          "reps": 8,
+          "date": "2026-12-29",
+          "load_basis": "machine stack"
         }
       ],
-      "status": "2026-12-22: 33.75 kg × 10 and 37.5 kg × 5, two working sets; first set matches the existing qualifying load PR. Pec-fly machine reversed; setting not reported."
+      "status": "2026-12-29: 41.25 kg × 8 (reported as 37.5 + 3.75 kg), below the 10-rep load-PR threshold. Existing 33.75 kg × 10 load PR retained."
     },
     "barbell_romanian_deadlift": {
       "total_load_kg": 40,
@@ -224,30 +221,30 @@
     "incline_dumbbell_curl": {
       "latest_sets": [
         {
-          "load_kg_per_dumbbell": 7.5,
-          "reps": 9,
-          "date": "2026-12-26",
+          "load_kg_per_dumbbell": 10,
+          "reps": 8,
+          "date": "2026-12-29",
           "load_basis": "per dumbbell"
         }
       ],
-      "status": "2026-12-26: 7.5 kg per dumbbell × 9."
+      "status": "2026-12-29: 10 kg per dumbbell × 8, below the 10-rep load-PR threshold."
     },
     "overhead_cable_triceps_extension": {
       "latest_sets": [
         {
           "load_kg": 12.5,
-          "reps": 12,
-          "date": "2026-12-26",
+          "reps": 5,
+          "date": "2026-12-29",
           "load_basis": "machine stack"
         },
         {
           "load_kg": 10,
-          "reps": 15,
-          "date": "2026-12-26",
+          "reps": 10,
+          "date": "2026-12-29",
           "load_basis": "machine stack"
         }
       ],
-      "status": "2026-12-26: 12.5 kg × 12 and 10 kg × 15, machine stack. Existing 12.5 kg × 20 performance remains higher."
+      "status": "2026-12-29: 12.5 kg × 5, then 10 kg × 10, machine stack. Existing 12.5 kg × 20 performance and user-reported 15 kg PR remain higher."
     },
     "reverse_wrist_curl": {
       "latest_sets": [
@@ -494,7 +491,7 @@
   "daily_coaching_protocol": [
     "Follow agent.md. Week starts Monday. Wednesday is a complete rest day. Every other day: 3 min easy skipping warm-up, lifting, skipping, shadowboxing, bag work, forearms. Follow PROGRAM.md for the exact split."
   ],
-  "latest_session_reference": "sessions/2026-12-28.md",
+  "latest_session_reference": "sessions/2026-12-29.md",
   "week_start_day": "Monday",
   "active_phase": {
     "name": "Chest+Back / Shoulders+Arms / Legs ×2, 1 set to failure + lengthened partials, Wednesday rest",
