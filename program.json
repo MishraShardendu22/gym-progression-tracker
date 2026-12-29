@@ -29,7 +29,7 @@
       "daily_block": true,
       "neck": false,
       "forearm": "Wrist curl",
-      "plyometric": "Explosive push-up",
+      "plyometric": "Push-up",
       "isometric": [
         "Plank",
         "Side plank"
@@ -84,7 +84,7 @@
       "daily_block": true,
       "neck": false,
       "forearm": "Reverse wrist curl",
-      "plyometric": "Explosive push-up",
+      "plyometric": "Push-up",
       "isometric": [
         "Plank",
         "Side plank"
@@ -217,7 +217,15 @@
     "planks": "Plank",
     "side planks": "Side plank",
     "wall sits": "Wall sit",
-    "box jumps": "Box jump"
+    "box jumps": "Box jump",
+    "push-ups": "Push-up",
+    "push up": "Push-up",
+    "push ups": "Push-up",
+    "pushup": "Push-up",
+    "pushups": "Push-up",
+    "normal push-up": "Push-up",
+    "normal push-ups": "Push-up",
+    "normal push ups": "Push-up"
   },
   "alias_prefixes": {
     "lat pulldown": "Lat pulldown",
@@ -491,6 +499,18 @@
         "Landing in a deep squat with knees up: the box is too high.",
         "Doing many quick reps: that trains endurance, not power.",
         "Jumping with sore shins or Achilles: skip the jumps that day."
+      ]
+    },
+    "Push-up": {
+      "heading": "Push-ups.",
+      "dose": "3 sets × 5 normal reps, 1–2 min rest. Not to failure: keep 2–3 reps in reserve so your bench stays strong.",
+      "form": "Hands slightly wider than your shoulders, body in one straight line from head to heels. Lower for about 2 s until your chest is just above the floor, elbows about 45° from your body, then push up at a normal speed. If 5 clean reps on the floor are hard, put your hands on a bench.",
+      "progress": "All 3 sets clean: add 1 rep per set next session, up to 3 × 10. At 3 × 10 on the floor, two sessions in a row, you are ready to try explosive push-ups.",
+      "mistakes": [
+        "Hips sagging or sticking up.",
+        "Half reps: not going down far enough.",
+        "Elbows straight out to the sides.",
+        "Head dropping forward."
       ]
     }
   }

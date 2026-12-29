@@ -42,7 +42,8 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-29
 | Bag work | Punching bag, heavy bag | Bag, wraps, gloves | bodyweight | Every day except Wed: rounds × minutes |
 | Wrist curl | – | Dumbbell | unspecified until confirmed | Mon, Thu, Sat: 1 set to failure |
 | Reverse wrist curl | – | Dumbbell | unspecified until confirmed | Tue, Fri, Sun: 1 set to failure |
-| Explosive push-up | Clap push-up, plyo push-up | None | bodyweight | Mon, Fri: 3 × 5, before lifting |
+| Push-up | Normal push-up | None | bodyweight | Mon, Fri: 3 × 5, before lifting |
+| Explosive push-up | Clap push-up, plyo push-up | None | bodyweight | Later, after 3 × 10 normal push-ups |
 | Box jump | Box jumps | Stable box | bodyweight / added weight | Thu: 3 × 5, before lifting |
 | Jump squat | Squat jump | None, later dumbbells | bodyweight / added weight | Sun: 3 × 5, before lifting |
 | Plank | – | None | bodyweight | Mon, Fri: 2 × 45 s, last |

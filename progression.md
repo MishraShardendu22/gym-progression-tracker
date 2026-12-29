@@ -588,3 +588,6 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Each jump, explosive push-up and hold has a next step (higher box, added weight or a harder version). The table is in PROGRAM.md, and `plans/` shows it with the last logged performance.
 - The user decided to keep the lifting as it is: 1 set per exercise (lat pulldown and pull-ups 2), heaviest load for 10+ reps. Proposals for 3 heavy sets or 5–8 reps were declined.
 - Goal stated by the user: muscle growth and strength, both.
+
+## Confirmed update: 2026-12-29 (push-ups)
+- **Mon, Fri:** normal push-ups, 3 × 5, replace the explosive ones for now: the user can't do explosive push-ups yet. Add 1 rep per set each session up to 3 × 10, then try explosive.

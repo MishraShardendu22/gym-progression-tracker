@@ -28,7 +28,7 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 ## Every training day (Mon, Tue, Thu–Sun), in this order
 1. **Warm-up:** easy skipping, 3 min. This is on top of the skipping rounds after lifting.
 2. **Plyometric** (Mon, Thu, Fri, Sun), while fresh, 3 × 5, 1–2 min rest, never to failure:
-   - Chest days (Mon, Fri): explosive push-ups.
+   - Chest days (Mon, Fri): normal push-ups for now; explosive push-ups later.
    - Legs days: box jumps on Thu, jump squats on Sun.
 3. **Lifting** from the table above (25–35 min).
 4. **Skipping:** 1 min rest between rounds.
@@ -49,7 +49,8 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 |---|---|---|
 | Box jump | 15 soft landings, two sessions in a row | Box 5–10 cm higher; at top height, 1–2 kg in each hand |
 | Jump squat | 15 high jumps, two sessions in a row | 2.5 kg dumbbell in each hand, then the next size |
-| Explosive push-up | 15 fast reps, two sessions in a row | Bench → floor → hands leave the floor → clap → feet raised |
+| Push-up (now) | 3 × 10 clean on the floor, two sessions in a row | +1 rep per set each session from 3 × 5, then explosive push-ups |
+| Explosive push-up (later) | 15 fast reps, two sessions in a row | Bench → floor → hands leave the floor → clap → feet raised |
 | Plank | 2 × 60 s | +2.5 kg plate, restart at 30 s |
 | Side plank | 2 × 45 s each side | Top leg lifted, then a light dumbbell on the hip |
 | Wall sit | 2 × 60 s | +5 kg plate, restart at 30 s |
@@ -63,7 +64,7 @@ If your calves, shins or Achilles stay sore for more than 2 days, drop the box j
 | Type | What it trains | Where |
 |---|---|---|
 | Isotonic | Muscle growth and strength | All lifting |
-| Plyometric | Explosive power and speed | Explosive push-ups (Mon, Fri), box jumps (Thu), jump squats (Sun), skipping (light, every training day) |
+| Plyometric | Explosive power and speed | Box jumps (Thu), jump squats (Sun), skipping (light, every training day); explosive push-ups later, normal push-ups (Mon, Fri) build up to them |
 | Isometric | Holding strength and stability | Plank and side plank (Mon, Fri), wall sit and neck holds (Thu, Sun) |
 
 ## Why these exercises

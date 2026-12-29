@@ -2,17 +2,18 @@
 
 **1. Warm-up:** easy skipping. First thing: 3 min at an easy pace, until you feel warm. Separate from the skipping rounds after lifting.
 
-**Plyometric.** Right after the warm-up and before lifting, while you're fresh.
+**Push-ups.** Right after the warm-up and before lifting, while you're fresh.
 
-### Explosive push-up
-- **Do:** 3 sets × 5 reps, 1–2 min rest. Not to failure: stop the set when the reps slow down.
+### Push-up
+- **Do:** 3 sets × 5 normal reps, 1–2 min rest. Not to failure: keep 2–3 reps in reserve so your bench stays strong.
 - **Last time:** no log yet
-- **Progress:** All 15 reps fast, two sessions in a row: next level. 1) hands on a bench, 2) floor, fast, 3) hands leave the floor, 4) clap, 5) clap with feet on a low step.
-- **Form:** Hands slightly wider than your shoulders, body in one straight line. Lower under control, then push up as fast as you can. Hands leaving the floor or a clap is optional: start with fast normal push-ups, or hands on a bench if 5 fast reps are hard.
+- **Progress:** All 3 sets clean: add 1 rep per set next session, up to 3 × 10. At 3 × 10 on the floor, two sessions in a row, you are ready to try explosive push-ups.
+- **Form:** Hands slightly wider than your shoulders, body in one straight line from head to heels. Lower for about 2 s until your chest is just above the floor, elbows about 45° from your body, then push up at a normal speed. If 5 clean reps on the floor are hard, put your hands on a bench.
 - **Common mistakes:**
-  - Hips sagging.
-  - Landing with locked elbows when your hands leave the floor.
-  - Turning it into a slow set to failure: this is for speed, the lifting does the rest.
+  - Hips sagging or sticking up.
+  - Half reps: not going down far enough.
+  - Elbows straight out to the sides.
+  - Head dropping forward.
 
 **2. Lifting.** One set per exercise (a 2nd is optional), or 2 where it says 2 sets, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and RDL stop at technical failure and the conventional deadlift 1 rep before failure, no partials.
 

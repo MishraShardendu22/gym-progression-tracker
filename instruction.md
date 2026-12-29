@@ -38,7 +38,7 @@ One grip (slightly wider than the shoulders), 2 sets, one row per set in the log
 6. Forearms, 1 set to failure: wrist curl on Mon/Thu/Sat, reverse wrist curl on Tue/Fri/Sun.
 
 ## 5. Plyometric, isometric and neck work
-- **Plyometric, right after the warm-up:** 3 × 5, never to failure. Mon/Fri explosive push-up; Thu box jump; Sun jump squat.
+- **Plyometric, right after the warm-up:** 3 × 5, never to failure. Mon/Fri normal push-up for now (explosive later); Thu box jump; Sun jump squat.
 - **Isometric, last:** Mon/Fri plank 2 × 45 s and side plank 2 × 30 s each side; Thu/Sun wall sit 2 × 45 s.
 - **Progression:** follow the table in PROGRAM.md (higher box, added weight, harder version). Never add more reps, sets or minutes beyond it. No PRs, not judged by the weekly review.
 - If calves, shins or Achilles stay sore for more than 2 days, drop the box jumps and jump squats first.

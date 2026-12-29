@@ -231,7 +231,8 @@ def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -
         "",
     ]
     if plan.get("plyometric"):
-        lines += ["**Plyometric.** Right after the warm-up and before lifting, while you're fresh.", "",
+        heading = program["block_detail"][plan["plyometric"]].get("heading", "Plyometric.")
+        lines += [f"**{heading}** Right after the warm-up and before lifting, while you're fresh.", "",
                   *simple_block(plan["plyometric"], program["block_detail"], log), ""]
     lines += [
         "**2. Lifting.** One set per exercise (a 2nd is optional), or 2 where it says 2 sets, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, "
