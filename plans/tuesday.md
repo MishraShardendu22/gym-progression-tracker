@@ -11,8 +11,8 @@
 
 ### 1. Shoulder press
 - **Sets:** 1
-- **Weight:** **30 kg** (same: aim for 10+)
-- **Last time:** 30 kg × 9, 22 Dec
+- **Weight:** **30 kg** (−3.75: only 6 reps last time)
+- **Last time:** 33.75 kg × 6, 29 Dec
 - **Machine setting:** 5
 - **Form:** Setting 5, back flat on the pad, elbows slightly in front of your body. Lower the handles to about ear or chin height, press up without slamming the elbows straight.
 - **Common mistakes:**
@@ -24,7 +24,7 @@
 ### 2. Cable lateral raise
 - **Sets:** 1
 - **Weight:** **2.5 kg each hand** (same: aim for 10+)
-- **Last time:** 2.5 kg × 10, 26 Dec
+- **Last time:** 2.5 kg × 9, 29 Dec
 - **Form:** One arm at a time, low pulley, cable passing behind your back. Elbow slightly bent. Lead with the elbow, out to the side, up to shoulder height. Lower in 2–3 s.
 - **Common mistakes:**
   - Swinging your body to start the rep.
@@ -34,8 +34,8 @@
 
 ### 3. Rear-delt fly
 - **Sets:** 1
-- **Weight:** **33.75 kg** (same: aim for 10+)
-- **Last time:** 33.75 kg × 10, 37.5 kg × 5, 22 Dec
+- **Weight:** **41.25 kg** (same: aim for 10+)
+- **Last time:** 41.25 kg × 8, 29 Dec
 - **Form:** Pec-fly machine reversed, chest on the pad, handles at shoulder height. Palms facing each other (more rear-delt activity than palms down, Schoenfeld 2013). Sweep your arms out and back, elbows slightly bent.
 - **Common mistakes:**
   - Squeezing the shoulder blades hard together, so the upper back takes over.
@@ -45,8 +45,8 @@
 
 ### 4. Incline dumbbell curl
 - **Sets:** 1
-- **Weight:** **7.5 kg per dumbbell** (same: aim for 10+)
-- **Last time:** 7.5 kg × 9, 26 Dec
+- **Weight:** **10 kg per dumbbell** (same: aim for 10+)
+- **Last time:** 10 kg × 8, 29 Dec
 - **Form:** Bench at 45–60°, back on the pad, arms hanging straight down behind your body. Curl with your palms turning up, lower in 2–3 s until the arms are straight.
 - **Common mistakes:**
   - Elbows drifting forward: that removes the stretch.
@@ -56,8 +56,8 @@
 
 ### 5. Overhead cable triceps extension
 - **Sets:** 1
-- **Weight:** **16.25 kg** (+3.75: you got 12 reps)
-- **Last time:** 12.5 kg × 12, 10 kg × 15, 26 Dec
+- **Weight:** **10 kg** (same: aim for 10+)
+- **Last time:** 12.5 kg × 5, 10 kg × 10, 29 Dec
 - **Form:** Rope, facing away from the pulley, elbows next to your head. Bend until the hands are behind your head, then straighten your arms fully. Grows triceps more than pushdowns (Maeo 2023).
 - **Common mistakes:**
   - Elbows flaring out wide or moving up and down.
@@ -85,4 +85,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-28) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-29) by scripts/build_plans.py. Do not edit by hand.</sub>
