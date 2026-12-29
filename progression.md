@@ -591,3 +591,11 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 
 ## Confirmed update: 2026-12-29 (push-ups)
 - **Mon, Fri:** normal push-ups, 3 × 5, replace the explosive ones for now: the user can't do explosive push-ups yet. Add 1 rep per set each session up to 3 × 10, then try explosive.
+
+## Confirmed update: 2026-12-29 Tuesday
+- Overhead cable triceps extension: 12.5 kg × 5, then 10 kg × 10, machine stack. The 10 kg set meets the 10-rep threshold but does not exceed the existing 12.5 kg × 20 performance or user-reported 15 kg PR; no PR update.
+- Cable lateral raise: 2.5 kg per hand × 9.
+- Rear-delt fly: 41.25 kg × 8 (reported as 37.5 + 3.75 kg), below 10 reps; existing 33.75 kg × 10 load PR retained.
+- Shoulder press setting 5: 33.75 kg × 6, below 10 reps; existing 26.25 kg × 10 load PR retained.
+- Incline dumbbell curl: 10 kg per dumbbell × 8, below 10 reps.
+- Warm-up, post-lifting skipping, shadowboxing, bag work and reverse wrist curl were not reported; no completion inferred.
