@@ -28,7 +28,12 @@
       ],
       "daily_block": true,
       "neck": false,
-      "forearm": "Wrist curl"
+      "forearm": "Wrist curl",
+      "plyometric": "Explosive push-up",
+      "isometric": [
+        "Plank",
+        "Side plank"
+      ]
     },
     "tuesday": {
       "name": "Shoulders + Arms A",
@@ -62,7 +67,11 @@
       ],
       "daily_block": true,
       "neck": true,
-      "forearm": "Wrist curl"
+      "forearm": "Wrist curl",
+      "plyometric": "Jump squat",
+      "isometric": [
+        "Wall sit"
+      ]
     },
     "friday": {
       "name": "Chest + Back B",
@@ -74,7 +83,12 @@
       ],
       "daily_block": true,
       "neck": false,
-      "forearm": "Reverse wrist curl"
+      "forearm": "Reverse wrist curl",
+      "plyometric": "Explosive push-up",
+      "isometric": [
+        "Plank",
+        "Side plank"
+      ]
     },
     "saturday": {
       "name": "Shoulders + Arms B",
@@ -101,7 +115,11 @@
       ],
       "daily_block": true,
       "neck": true,
-      "forearm": "Reverse wrist curl"
+      "forearm": "Reverse wrist curl",
+      "plyometric": "Jump squat",
+      "isometric": [
+        "Wall sit"
+      ]
     }
   },
   "daily_block": [
@@ -187,7 +205,19 @@
     "preacher curl": "Machine preacher curl",
     "preacher curls": "Machine preacher curl",
     "preacher curl machine": "Machine preacher curl",
-    "preacher machine": "Machine preacher curl"
+    "preacher machine": "Machine preacher curl",
+    "jump squats": "Jump squat",
+    "squat jump": "Jump squat",
+    "squat jumps": "Jump squat",
+    "clap push-up": "Explosive push-up",
+    "clap push-ups": "Explosive push-up",
+    "plyo push-up": "Explosive push-up",
+    "plyo push-ups": "Explosive push-up",
+    "explosive push-ups": "Explosive push-up",
+    "planks": "Plank",
+    "side planks": "Side plank",
+    "wall sits": "Wall sit",
+    "box jumps": "Box jump"
   },
   "alias_prefixes": {
     "lat pulldown": "Lat pulldown",
@@ -401,5 +431,51 @@
       "Lifting your forearms or bending the elbows.",
       "Dropping the weight. Stop if the wrist joint itself hurts."
     ]
+  },
+  "block_detail": {
+    "Explosive push-up": {
+      "dose": "3 sets × 5 reps, 1–2 min rest. Not to failure: stop the set when the reps slow down.",
+      "form": "Hands slightly wider than your shoulders, body in one straight line. Lower under control, then push up as fast as you can. Hands leaving the floor or a clap is optional: start with fast normal push-ups, or hands on a bench if 5 fast reps are hard.",
+      "mistakes": [
+        "Hips sagging.",
+        "Landing with locked elbows when your hands leave the floor.",
+        "Turning it into a slow set to failure: this is for speed, the lifting does the rest."
+      ]
+    },
+    "Jump squat": {
+      "dose": "3 sets × 5 reps, 1–2 min rest. Not to failure: stop the set when the jumps get lower.",
+      "form": "Bodyweight only, on the foam floor. Dip to about a half squat, jump as high as you can, land softly on the whole foot with bent knees, reset, then jump again. A box jump onto a stable box is fine instead: step down, don't jump down.",
+      "mistakes": [
+        "Landing with stiff, straight legs.",
+        "Knees caving in on landing.",
+        "Rushing the next jump before you are stable.",
+        "Jumping with sore shins or Achilles: skip the jumps that day."
+      ]
+    },
+    "Plank": {
+      "dose": "2 holds × 45 s, 30–60 s rest.",
+      "form": "Elbows under your shoulders, body straight from head to heels, abs and glutes tight. Keep breathing.",
+      "mistakes": [
+        "Hips sagging or sticking up.",
+        "Holding your breath."
+      ]
+    },
+    "Side plank": {
+      "dose": "2 holds × 30 s on each side.",
+      "form": "Elbow under your shoulder, feet stacked, hips high, body in one line.",
+      "mistakes": [
+        "Hips dropping.",
+        "Rolling your chest towards the floor."
+      ]
+    },
+    "Wall sit": {
+      "dose": "2 holds × 45 s, 60 s rest.",
+      "form": "Back flat on the wall, thighs about parallel to the floor, knees above your ankles.",
+      "mistakes": [
+        "Hands pushing on your thighs.",
+        "Sitting too high.",
+        "Holding your breath."
+      ]
+    }
   }
 }

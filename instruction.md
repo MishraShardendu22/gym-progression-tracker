@@ -1,6 +1,6 @@
 # Training Instructions
 
-Standing rules last changed 2026-12-21. Time zone Asia/Kolkata. **Week starts Monday.** Gym: see the equipment list in PROGRAM.md.
+Standing rules last changed 2026-12-29. Time zone Asia/Kolkata. **Week starts Monday.** Gym: see the equipment list in PROGRAM.md.
 
 Follow the exact split in PROGRAM.md (machine copy: program.json). Today's workout is pre-built in plans/<weekday>.md. Make no substitutions, additions or frequency changes unless the user explicitly asks.
 
@@ -37,8 +37,12 @@ One grip (slightly wider than the shoulders), 2 sets, one row per set in the log
 5. Bag work: 2 rounds × 2–3 min; easy on kicks on legs days (Thu, Sun).
 6. Forearms, 1 set to failure: wrist curl on Mon/Thu/Sat, reverse wrist curl on Tue/Fri/Sun.
 
-## 5. Neck work
-- Thursday and Sunday only: four-direction isometric holds (front, back, left, right), 2 rounds of 10 seconds per direction.
+## 5. Plyometric, isometric and neck work
+- **Plyometric, right after the warm-up:** 3 × 5, never to failure. Mon/Fri explosive push-up; Thu/Sun jump squat (box jump onto a stable box is fine).
+- **Isometric, last:** Mon/Fri plank 2 × 45 s and side plank 2 × 30 s each side; Thu/Sun wall sit 2 × 45 s.
+- These have a fixed dose: no load increase, no PRs, not judged by the weekly review.
+- If calves, shins or Achilles stay sore for more than 2 days, drop the jump squats first.
+- **Neck:** Thursday and Sunday only: four-direction isometric holds (front, back, left, right), 2 rounds of 10 seconds per direction.
 
 ## 6. Fixed constraints
 - Never move a missed workout to another day.

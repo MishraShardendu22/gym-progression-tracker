@@ -2,6 +2,16 @@
 
 **1. Warm-up:** easy skipping. First thing: 3 min at an easy pace, until you feel warm. Separate from the skipping rounds after lifting.
 
+**Plyometric.** Right after the warm-up and before lifting, while you're fresh.
+
+### Explosive push-up
+- **Do:** 3 sets × 5 reps, 1–2 min rest. Not to failure: stop the set when the reps slow down.
+- **Form:** Hands slightly wider than your shoulders, body in one straight line. Lower under control, then push up as fast as you can. Hands leaving the floor or a clap is optional: start with fast normal push-ups, or hands on a bench if 5 fast reps are hard.
+- **Common mistakes:**
+  - Hips sagging.
+  - Landing with locked elbows when your hands leave the floor.
+  - Turning it into a slow set to failure: this is for speed, the lifting does the rest.
+
 **2. Lifting.** One set per exercise (a 2nd is optional), or 2 where it says 2 sets, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and RDL stop at technical failure and the conventional deadlift 1 rep before failure, no partials.
 
 ### 1. Smith incline
@@ -78,6 +88,22 @@
   - Fast, bouncing reps.
   - Skipping the bottom stretch. Stop if the wrist joint itself hurts.
 
-When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
+**Isometric.** Last, after the forearms.
+
+### Plank
+- **Do:** 2 holds × 45 s, 30–60 s rest.
+- **Form:** Elbows under your shoulders, body straight from head to heels, abs and glutes tight. Keep breathing.
+- **Common mistakes:**
+  - Hips sagging or sticking up.
+  - Holding your breath.
+
+### Side plank
+- **Do:** 2 holds × 30 s on each side.
+- **Form:** Elbow under your shoulder, feet stacked, hips high, body in one line.
+- **Common mistakes:**
+  - Hips dropping.
+  - Rolling your chest towards the floor.
+
+When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds, plyometric reps and hold times.
 
 <sub>Built from workout-log.csv (last logged session 2026-12-28) by scripts/build_plans.py. Do not edit by hand.</sub>

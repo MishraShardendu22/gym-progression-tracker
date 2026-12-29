@@ -575,3 +575,10 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Chest-supported low row: 20, 30, 35, 42.5 and 45 kg per side for 5, 5, 5, 5 and 8 reps. All reported sets retained; best set 45 kg per side × 8.
 - Smith shrug: 45 kg × 10; failure status not separately reported, so no PR inferred.
 - Warm-up, post-lifting skipping, shadowboxing, bag work and wrist curls were not reported.
+
+## Program change: 2026-12-29 (plyometric and isometric work added)
+- The user asked for plyometric, isometric and isotonic training on 2026-12-20. A proposal was made that day, but the 2026-12-21 program left it out without saying so. This entry fixes that.
+- **Plyometric, before lifting, 3 × 5:** explosive push-ups on Mon and Fri, jump squats on Thu and Sun.
+- **Isometric, last:** plank 2 × 45 s and side plank 2 × 30 s each side on Mon and Fri; wall sit 2 × 45 s on Thu and Sun. Neck holds stay on Thu and Sun.
+- **Isotonic:** the lifting, unchanged. Tuesday, Wednesday and Saturday are unchanged.
+- First session with the new blocks: Thursday 2026-12-31.

@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "weekly_schedule": {
-    "monday": "Chest + Back A: Smith incline, Pectoral fly, Lat pulldown (2 sets), Chest-supported low row, Smith shrug",
+    "monday": "Chest + Back A: Smith incline, Pectoral fly, Lat pulldown (2 sets), Chest-supported low row, Smith shrug; explosive push-ups before lifting, plank and side plank last",
     "tuesday": "Shoulders + Arms A: Shoulder press, Cable lateral raise, Rear-delt fly, Incline dumbbell curl, Overhead cable triceps extension",
     "wednesday": "Rest day: no gym, no skipping, no boxing, no wrist curls, no neck work",
-    "thursday": "Legs A: Smith machine squat, Conventional deadlift, Seated leg curl, Leg extension, Smith calf raise, Tibialis raise, Plate-loaded ab crunch, neck isometrics",
-    "friday": "Chest + Back B: Smith bench, Pectoral fly, Pull-ups (2 sets), Seated cable row",
+    "thursday": "Legs A: Smith machine squat, Conventional deadlift, Seated leg curl, Leg extension, Smith calf raise, Tibialis raise, Plate-loaded ab crunch; jump squats before lifting, wall sit and neck isometrics last",
+    "friday": "Chest + Back B: Smith bench, Pectoral fly, Pull-ups (2 sets), Seated cable row; explosive push-ups before lifting, plank and side plank last",
     "saturday": "Shoulders + Arms B: Cable lateral raise, Rear-delt fly, Overhead cable triceps extension, Machine preacher curl",
-    "sunday": "Legs B: Angled leg press, Romanian deadlift (barbell), Leg extension, Hip adduction, Hip abduction, Smith calf raise, Plate-loaded ab crunch, neck isometrics",
+    "sunday": "Legs B: Angled leg press, Romanian deadlift (barbell), Leg extension, Hip adduction, Hip abduction, Smith calf raise, Plate-loaded ab crunch; jump squats before lifting, wall sit and neck isometrics last",
     "every_day": "Every day except Wednesday: 3 min easy skipping warm-up, lifting, skipping (6×1 min week of 21 Dec, 6×2 min from 28 Dec, 7–8×3 min from 4 Jan; half on legs days), shadowboxing 2 rounds, bag work 2 rounds (no bag: shadowboxing 3–4 rounds), then wrist curl (Mon/Thu/Sat) or reverse wrist curl (Tue/Fri/Sun), 1 set to failure."
   },
   "fixed_exercises": {
@@ -617,7 +617,7 @@
     "failure_definition": "Next clean concentric rep impossible, then half reps in the stretched half until the weight won't move. Smith squat, barbell RDL and neck stop at technical failure.",
     "next_session_load_rule": "Above 10 at failure: smallest practical increase. Below 10: hold or reduce. Exactly 10: hold unless trend supports increase.",
     "warm_up": "Easy skipping, 3 min, until warm.",
-    "exercise_order": "Follow PROGRAM.md: warm-up, lifting, skipping, shadowboxing, bag work, forearms; neck isometrics on Thursday and Sunday.",
+    "exercise_order": "Follow PROGRAM.md: warm-up, plyometric (Mon/Thu/Fri/Sun), lifting, skipping, shadowboxing, bag work, forearms, isometric holds (Mon/Thu/Fri/Sun); neck isometrics on Thursday and Sunday.",
     "lat_pulldown": "2 sets, one grip slightly wider than the shoulders, one row per set in the log.",
     "tempo": "Lower each rep in 2–3 s with a short pause in the stretch."
   },
@@ -632,7 +632,7 @@
     "timezone": "Asia/Kolkata",
     "note": "Daily workout message, every day; on Wednesday it says rest day and previews Thursday."
   },
-  "program_version": "2026-12-27",
+  "program_version": "2026-12-29",
   "latest_bodyweight": {
     "weight_kg": 52.2,
     "date": "2026-12-25",

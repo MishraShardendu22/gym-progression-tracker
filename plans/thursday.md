@@ -2,6 +2,17 @@
 
 **1. Warm-up:** easy skipping. First thing: 3 min at an easy pace, until you feel warm. Separate from the skipping rounds after lifting.
 
+**Plyometric.** Right after the warm-up and before lifting, while you're fresh.
+
+### Jump squat
+- **Do:** 3 sets × 5 reps, 1–2 min rest. Not to failure: stop the set when the jumps get lower.
+- **Form:** Bodyweight only, on the foam floor. Dip to about a half squat, jump as high as you can, land softly on the whole foot with bent knees, reset, then jump again. A box jump onto a stable box is fine instead: step down, don't jump down.
+- **Common mistakes:**
+  - Landing with stiff, straight legs.
+  - Knees caving in on landing.
+  - Rushing the next jump before you are stable.
+  - Jumping with sore shins or Achilles: skip the jumps that day.
+
 **2. Lifting.** One set per exercise (a 2nd is optional), or 2 where it says 2 sets, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and RDL stop at technical failure and the conventional deadlift 1 rep before failure, no partials.
 
 ### 1. Smith machine squat
@@ -102,8 +113,18 @@
   - Fast, bouncing reps.
   - Skipping the bottom stretch. Stop if the wrist joint itself hurts.
 
+**Isometric.** Last, after the forearms.
+
+### Wall sit
+- **Do:** 2 holds × 45 s, 60 s rest.
+- **Form:** Back flat on the wall, thighs about parallel to the floor, knees above your ankles.
+- **Common mistakes:**
+  - Hands pushing on your thighs.
+  - Sitting too high.
+  - Holding your breath.
+
 **Neck isometrics:** front, back, left, right. 2 rounds of 10-second holds each. Stop if it hurts.
 
-When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
+When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds, plyometric reps and hold times.
 
 <sub>Built from workout-log.csv (last logged session 2026-12-28) by scripts/build_plans.py. Do not edit by hand.</sub>

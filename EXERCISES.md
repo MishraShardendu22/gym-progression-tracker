@@ -1,6 +1,6 @@
 # Exercise Catalogue
 
-Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-27 (week starts Monday, Wednesday rest).
+Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-29 (week starts Monday, Wednesday rest).
 
 - Latest performance: [`current-state.json`](current-state.json).
 - PRs: [`personal-records.csv`](personal-records.csv).
@@ -42,6 +42,11 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-27
 | Bag work | Punching bag, heavy bag | Bag, wraps, gloves | bodyweight | Every day except Wed: rounds × minutes |
 | Wrist curl | – | Dumbbell | unspecified until confirmed | Mon, Thu, Sat: 1 set to failure |
 | Reverse wrist curl | – | Dumbbell | unspecified until confirmed | Tue, Fri, Sun: 1 set to failure |
+| Explosive push-up | Clap push-up, plyo push-up | None | bodyweight | Mon, Fri: 3 × 5, before lifting |
+| Jump squat | Squat jump; box jump is logged as "Box jump" | None | bodyweight | Thu, Sun: 3 × 5, before lifting |
+| Plank | – | None | bodyweight | Mon, Fri: 2 × 45 s, last |
+| Side plank | – | None | bodyweight | Mon, Fri: 2 × 30 s each side, last |
+| Wall sit | – | Wall | bodyweight | Thu, Sun: 2 × 45 s, last |
 | Neck isometric (front/back/left/right) | – | None | – | Thu, Sun: 2 × 10-second holds per direction |
 
 Only these exercises are done now. Do not schedule, suggest or log any other exercise unless the user asks for it or reports it. Older names in `workout-log.csv` and `sessions/` are past sessions and stay as logged.

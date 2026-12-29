@@ -1,6 +1,6 @@
 # Training Program
 
-Program version 2026-12-24. **Week starts Monday.** Time zone Asia/Kolkata. Machine copy: [program.json](program.json).
+Program version 2026-12-29. **Week starts Monday.** Time zone Asia/Kolkata. Machine copy: [program.json](program.json).
 
 Six training days, **Wednesday is the only rest day**. Every muscle is trained twice a week, and muscles that work together are never trained on back-to-back days in a way that tires the next session.
 
@@ -27,17 +27,33 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 
 ## Every training day (Mon, Tue, Thu–Sun), in this order
 1. **Warm-up:** easy skipping, 3 min. This is on top of the skipping rounds after lifting.
-2. **Lifting** from the table above (25–35 min).
-3. **Skipping:** 1 min rest between rounds.
+2. **Plyometric** (Mon, Thu, Fri, Sun), while fresh, 3 × 5, 1–2 min rest, never to failure:
+   - Chest days (Mon, Fri): explosive push-ups.
+   - Legs days (Thu, Sun): jump squats, or box jumps onto a stable box.
+3. **Lifting** from the table above (25–35 min).
+4. **Skipping:** 1 min rest between rounds.
    - Week of 21 Dec: 6 × 1 min.
    - From 28 Dec: 6 × 2 min.
    - From 4 Jan: 7–8 × 3 min.
    - On legs days (Thu, Sun), do half.
-4. **Shadowboxing:** 2 rounds × 2–3 min (3–4 rounds if there is no bag that day), following the Fight your way Fit beginner playlist. Week 1 stance and footwork, week 2 jab and cross, week 3 hooks and uppercuts, week 4 defence.
-5. **Bag work:** 2 rounds × 2–3 min, 1 min rest. Wraps and gloves on. First few weeks: light punches and light kicks so wrists and shins adapt. Legs days (Thu, Sun): mostly punches, easy on kicks.
-6. **Forearms:** 1 set to failure. Wrist curl on Mon, Thu and Sat; reverse wrist curl on Tue, Fri and Sun.
+5. **Shadowboxing:** 2 rounds × 2–3 min (3–4 rounds if there is no bag that day), following the Fight your way Fit beginner playlist. Week 1 stance and footwork, week 2 jab and cross, week 3 hooks and uppercuts, week 4 defence.
+6. **Bag work:** 2 rounds × 2–3 min, 1 min rest. Wraps and gloves on. First few weeks: light punches and light kicks so wrists and shins adapt. Legs days (Thu, Sun): mostly punches, easy on kicks.
+7. **Forearms:** 1 set to failure. Wrist curl on Mon, Thu and Sat; reverse wrist curl on Tue, Fri and Sun.
+8. **Isometric holds** (Mon, Thu, Fri, Sun):
+   - Chest days (Mon, Fri): plank 2 × 45 s, side plank 2 × 30 s each side.
+   - Legs days (Thu, Sun): wall sit 2 × 45 s, plus the neck holds below.
+
+If your calves, shins or Achilles stay sore for more than 2 days, drop the jump squats first and keep the skipping.
 
 **Neck isometrics** on Thu and Sun: front, back, left and right, 2 rounds of 10-second holds per direction. Stop if it hurts.
+
+## The three training types
+
+| Type | What it trains | Where |
+|---|---|---|
+| Isotonic | Muscle growth and strength | All lifting |
+| Plyometric | Explosive power and speed | Explosive push-ups (Mon, Fri), jump squats (Thu, Sun), skipping (light, every training day) |
+| Isometric | Holding strength and stability | Plank and side plank (Mon, Fri), wall sit and neck holds (Thu, Sun) |
 
 ## Why these exercises
 Every pick loads the muscle hard in its stretched position, which research links to more growth.

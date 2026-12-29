@@ -193,6 +193,13 @@ def exercise_block(title: str, row: str, form: str | None, mistakes: list[str] |
     return out
 
 
+def simple_block(name: str, detail: dict) -> list[str]:
+    """A plyometric or isometric exercise: fixed dose, no load progression."""
+    d = detail[name]
+    out = [f"### {name}", f"- **Do:** {d['dose']}", f"- **Form:** {d['form']}", "- **Common mistakes:**"]
+    return out + [f"  - {m}" for m in d["mistakes"]]
+
+
 def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -> str:
     title = day.capitalize()
     if not plan["exercises"]:
@@ -212,6 +219,11 @@ def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -
     lines += [
         f"**1. Warm-up:** easy skipping. {detail.get('Easy skipping', '')}".rstrip(),
         "",
+    ]
+    if plan.get("plyometric"):
+        lines += ["**Plyometric.** Right after the warm-up and before lifting, while you're fresh.", "",
+                  *simple_block(plan["plyometric"], program["block_detail"]), ""]
+    lines += [
         "**2. Lifting.** One set per exercise (a 2nd is optional), or 2 where it says 2 sets, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, "
         "lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. "
         "Squat and RDL stop at technical failure and the conventional deadlift 1 rep before failure, no partials.",
@@ -232,9 +244,14 @@ def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -
             "",
             *exercise_block(forearm, exercise_row(forearm, log, settings, daily=True), cues.get(forearm), mistakes.get(forearm)),
         ]
+    if plan.get("isometric"):
+        lines += ["", "**Isometric.** Last, after the forearms."]
+        for name in plan["isometric"]:
+            lines += ["", *simple_block(name, program["block_detail"])]
     if plan["neck"]:
         lines += ["", "**Neck isometrics:** front, back, left, right. 2 rounds of 10-second holds each. Stop if it hurts."]
-    lines += ["", "When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds."]
+    extra = ", plyometric reps and hold times" if plan.get("plyometric") else ""
+    lines += ["", f"When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds{extra}."]
     return "\n".join(lines) + "\n"
 
 
