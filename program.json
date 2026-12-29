@@ -68,7 +68,7 @@
       "daily_block": true,
       "neck": true,
       "forearm": "Wrist curl",
-      "plyometric": "Jump squat",
+      "plyometric": "Box jump",
       "isometric": [
         "Wall sit"
       ]
@@ -436,6 +436,7 @@
     "Explosive push-up": {
       "dose": "3 sets × 5 reps, 1–2 min rest. Not to failure: stop the set when the reps slow down.",
       "form": "Hands slightly wider than your shoulders, body in one straight line. Lower under control, then push up as fast as you can. Hands leaving the floor or a clap is optional: start with fast normal push-ups, or hands on a bench if 5 fast reps are hard.",
+      "progress": "All 15 reps fast, two sessions in a row: next level. 1) hands on a bench, 2) floor, fast, 3) hands leave the floor, 4) clap, 5) clap with feet on a low step.",
       "mistakes": [
         "Hips sagging.",
         "Landing with locked elbows when your hands leave the floor.",
@@ -444,7 +445,8 @@
     },
     "Jump squat": {
       "dose": "3 sets × 5 reps, 1–2 min rest. Not to failure: stop the set when the jumps get lower.",
-      "form": "Bodyweight only, on the foam floor. Dip to about a half squat, jump as high as you can, land softly on the whole foot with bent knees, reset, then jump again. A box jump onto a stable box is fine instead: step down, don't jump down.",
+      "form": "On the foam floor. Dip to about a half squat, jump as high as you can, land softly on the whole foot with bent knees, reset, then jump again.",
+      "progress": "All 15 jumps high with soft landings, two sessions in a row: hold a 2.5 kg dumbbell in each hand, then go up one dumbbell size at a time. If the jumps get clearly lower, go back down.",
       "mistakes": [
         "Landing with stiff, straight legs.",
         "Knees caving in on landing.",
@@ -453,8 +455,9 @@
       ]
     },
     "Plank": {
-      "dose": "2 holds × 45 s, 30–60 s rest.",
+      "dose": "2 holds × 45 s, 30–60 s rest. Longest useful hold: 60 s.",
       "form": "Elbows under your shoulders, body straight from head to heels, abs and glutes tight. Keep breathing.",
+      "progress": "Add about 5 s each session. Both holds reach 60 s with a flat back: add a 2.5 kg plate on your upper back (ask someone to place it) and restart at 30 s. Build back to 60 s, then add 2.5 kg again.",
       "mistakes": [
         "Hips sagging or sticking up.",
         "Holding your breath."
@@ -463,6 +466,7 @@
     "Side plank": {
       "dose": "2 holds × 30 s on each side.",
       "form": "Elbow under your shoulder, feet stacked, hips high, body in one line.",
+      "progress": "Add about 5 s each session. Both sides reach 45 s: lift the top leg and restart at 20 s. At 45 s again: hold a light dumbbell on your hip, 2.5 kg at a time.",
       "mistakes": [
         "Hips dropping.",
         "Rolling your chest towards the floor."
@@ -471,10 +475,22 @@
     "Wall sit": {
       "dose": "2 holds × 45 s, 60 s rest.",
       "form": "Back flat on the wall, thighs about parallel to the floor, knees above your ankles.",
+      "progress": "Add about 5 s each session. Both holds reach 60 s: put a 5 kg plate on your thighs and restart at 30 s. Build back to 60 s, then add 5 kg again.",
       "mistakes": [
         "Hands pushing on your thighs.",
         "Sitting too high.",
         "Holding your breath."
+      ]
+    },
+    "Box jump": {
+      "dose": "3 sets × 5 single jumps, 1–2 min rest. Not to failure: stop the set when the jumps get lower.",
+      "form": "Stable box that can't slide, on the foam floor. Start at a height you land on easily. Dip, swing your arms, jump as high as you can, land softly on the whole foot in a quarter squat, stand tall, step down. Reset before each jump.",
+      "progress": "All 15 landings soft and quiet, two sessions in a row: next box height up (about 5–10 cm). If you have to pull your knees to your chest to make it, the box is too high. At your top height, hold 1–2 kg in each hand and build up slowly.",
+      "mistakes": [
+        "Jumping down off the box: step down.",
+        "Landing in a deep squat with knees up: the box is too high.",
+        "Doing many quick reps: that trains endurance, not power.",
+        "Jumping with sore shins or Achilles: skip the jumps that day."
       ]
     }
   }

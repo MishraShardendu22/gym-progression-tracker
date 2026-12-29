@@ -43,7 +43,8 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-29
 | Wrist curl | – | Dumbbell | unspecified until confirmed | Mon, Thu, Sat: 1 set to failure |
 | Reverse wrist curl | – | Dumbbell | unspecified until confirmed | Tue, Fri, Sun: 1 set to failure |
 | Explosive push-up | Clap push-up, plyo push-up | None | bodyweight | Mon, Fri: 3 × 5, before lifting |
-| Jump squat | Squat jump; box jump is logged as "Box jump" | None | bodyweight | Thu, Sun: 3 × 5, before lifting |
+| Box jump | Box jumps | Stable box | bodyweight / added weight | Thu: 3 × 5, before lifting |
+| Jump squat | Squat jump | None, later dumbbells | bodyweight / added weight | Sun: 3 × 5, before lifting |
 | Plank | – | None | bodyweight | Mon, Fri: 2 × 45 s, last |
 | Side plank | – | None | bodyweight | Mon, Fri: 2 × 30 s each side, last |
 | Wall sit | – | Wall | bodyweight | Thu, Sun: 2 × 45 s, last |

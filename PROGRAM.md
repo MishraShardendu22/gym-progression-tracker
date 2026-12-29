@@ -29,7 +29,7 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 1. **Warm-up:** easy skipping, 3 min. This is on top of the skipping rounds after lifting.
 2. **Plyometric** (Mon, Thu, Fri, Sun), while fresh, 3 × 5, 1–2 min rest, never to failure:
    - Chest days (Mon, Fri): explosive push-ups.
-   - Legs days (Thu, Sun): jump squats, or box jumps onto a stable box.
+   - Legs days: box jumps on Thu, jump squats on Sun.
 3. **Lifting** from the table above (25–35 min).
 4. **Skipping:** 1 min rest between rounds.
    - Week of 21 Dec: 6 × 1 min.
@@ -43,7 +43,18 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
    - Chest days (Mon, Fri): plank 2 × 45 s, side plank 2 × 30 s each side.
    - Legs days (Thu, Sun): wall sit 2 × 45 s, plus the neck holds below.
 
-If your calves, shins or Achilles stay sore for more than 2 days, drop the jump squats first and keep the skipping.
+**Progression for jumps and holds:** more difficulty, never more and more reps or minutes. Holds: add about 5 s per session up to the limit, then the next step.
+
+| Exercise | Move up when | Next step |
+|---|---|---|
+| Box jump | 15 soft landings, two sessions in a row | Box 5–10 cm higher; at top height, 1–2 kg in each hand |
+| Jump squat | 15 high jumps, two sessions in a row | 2.5 kg dumbbell in each hand, then the next size |
+| Explosive push-up | 15 fast reps, two sessions in a row | Bench → floor → hands leave the floor → clap → feet raised |
+| Plank | 2 × 60 s | +2.5 kg plate, restart at 30 s |
+| Side plank | 2 × 45 s each side | Top leg lifted, then a light dumbbell on the hip |
+| Wall sit | 2 × 60 s | +5 kg plate, restart at 30 s |
+
+If your calves, shins or Achilles stay sore for more than 2 days, drop the box jumps and jump squats first and keep the skipping.
 
 **Neck isometrics** on Thu and Sun: front, back, left and right, 2 rounds of 10-second holds per direction. Stop if it hurts.
 
@@ -52,7 +63,7 @@ If your calves, shins or Achilles stay sore for more than 2 days, drop the jump 
 | Type | What it trains | Where |
 |---|---|---|
 | Isotonic | Muscle growth and strength | All lifting |
-| Plyometric | Explosive power and speed | Explosive push-ups (Mon, Fri), jump squats (Thu, Sun), skipping (light, every training day) |
+| Plyometric | Explosive power and speed | Explosive push-ups (Mon, Fri), box jumps (Thu), jump squats (Sun), skipping (light, every training day) |
 | Isometric | Holding strength and stability | Plank and side plank (Mon, Fri), wall sit and neck holds (Thu, Sun) |
 
 ## Why these exercises

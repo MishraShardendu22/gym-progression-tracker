@@ -11,7 +11,7 @@ When the user changes a standing rule:
 The newest explicit user instruction wins.
 
 ## 1. Goal and method
-- **Goal:** maximum muscle growth.
+- **Goal:** maximum muscle growth and strength, both (user, 2026-12-29). On 2026-12-29 the user kept the lifting method as it is: don't propose more sets or lower reps for the lifts.
 - **Every exercise:** 1 working set to failure with clean technique, then lengthened partials (half reps in the stretched half) until the weight won't move. Lat pulldown and pull-ups: 2 working sets, 2–3 min rest. For the rest, 1 set is planned; the user sometimes adds one more when the first felt bad. Log it, judge by the best set, and keep the plan at 1 set.
 - **Exceptions:** Smith machine squat and barbell RDL stop at technical failure, with no partials. Conventional deadlift: 3–6 reps, stop 1 rep before failure.
 - **Tempo:** lower each rep in 2–3 s, with a short pause in the stretch.
@@ -38,10 +38,10 @@ One grip (slightly wider than the shoulders), 2 sets, one row per set in the log
 6. Forearms, 1 set to failure: wrist curl on Mon/Thu/Sat, reverse wrist curl on Tue/Fri/Sun.
 
 ## 5. Plyometric, isometric and neck work
-- **Plyometric, right after the warm-up:** 3 × 5, never to failure. Mon/Fri explosive push-up; Thu/Sun jump squat (box jump onto a stable box is fine).
+- **Plyometric, right after the warm-up:** 3 × 5, never to failure. Mon/Fri explosive push-up; Thu box jump; Sun jump squat.
 - **Isometric, last:** Mon/Fri plank 2 × 45 s and side plank 2 × 30 s each side; Thu/Sun wall sit 2 × 45 s.
-- These have a fixed dose: no load increase, no PRs, not judged by the weekly review.
-- If calves, shins or Achilles stay sore for more than 2 days, drop the jump squats first.
+- **Progression:** follow the table in PROGRAM.md (higher box, added weight, harder version). Never add more reps, sets or minutes beyond it. No PRs, not judged by the weekly review.
+- If calves, shins or Achilles stay sore for more than 2 days, drop the box jumps and jump squats first.
 - **Neck:** Thursday and Sunday only: four-direction isometric holds (front, back, left, right), 2 rounds of 10 seconds per direction.
 
 ## 6. Fixed constraints

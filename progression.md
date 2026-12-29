@@ -582,3 +582,9 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - **Isometric, last:** plank 2 × 45 s and side plank 2 × 30 s each side on Mon and Fri; wall sit 2 × 45 s on Thu and Sun. Neck holds stay on Thu and Sun.
 - **Isotonic:** the lifting, unchanged. Tuesday, Wednesday and Saturday are unchanged.
 - First session with the new blocks: Thursday 2026-12-31.
+
+## Program change: 2026-12-29 (box jumps, and progression for jumps and holds)
+- User request: add box jumps, and make jumps and holds get harder over time. Thursday is now box jumps instead of jump squats; Sunday keeps jump squats.
+- Each jump, explosive push-up and hold has a next step (higher box, added weight or a harder version). The table is in PROGRAM.md, and `plans/` shows it with the last logged performance.
+- The user decided to keep the lifting as it is: 1 set per exercise (lat pulldown and pull-ups 2), heaviest load for 10+ reps. Proposals for 3 heavy sets or 5–8 reps were declined.
+- Goal stated by the user: muscle growth and strength, both.

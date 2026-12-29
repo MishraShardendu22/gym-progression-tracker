@@ -4,13 +4,15 @@
 
 **Plyometric.** Right after the warm-up and before lifting, while you're fresh.
 
-### Jump squat
-- **Do:** 3 sets × 5 reps, 1–2 min rest. Not to failure: stop the set when the jumps get lower.
-- **Form:** Bodyweight only, on the foam floor. Dip to about a half squat, jump as high as you can, land softly on the whole foot with bent knees, reset, then jump again. A box jump onto a stable box is fine instead: step down, don't jump down.
+### Box jump
+- **Do:** 3 sets × 5 single jumps, 1–2 min rest. Not to failure: stop the set when the jumps get lower.
+- **Last time:** no log yet
+- **Progress:** All 15 landings soft and quiet, two sessions in a row: next box height up (about 5–10 cm). If you have to pull your knees to your chest to make it, the box is too high. At your top height, hold 1–2 kg in each hand and build up slowly.
+- **Form:** Stable box that can't slide, on the foam floor. Start at a height you land on easily. Dip, swing your arms, jump as high as you can, land softly on the whole foot in a quarter squat, stand tall, step down. Reset before each jump.
 - **Common mistakes:**
-  - Landing with stiff, straight legs.
-  - Knees caving in on landing.
-  - Rushing the next jump before you are stable.
+  - Jumping down off the box: step down.
+  - Landing in a deep squat with knees up: the box is too high.
+  - Doing many quick reps: that trains endurance, not power.
   - Jumping with sore shins or Achilles: skip the jumps that day.
 
 **2. Lifting.** One set per exercise (a 2nd is optional), or 2 where it says 2 sets, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and RDL stop at technical failure and the conventional deadlift 1 rep before failure, no partials.
@@ -117,6 +119,8 @@
 
 ### Wall sit
 - **Do:** 2 holds × 45 s, 60 s rest.
+- **Last time:** no log yet
+- **Progress:** Add about 5 s each session. Both holds reach 60 s: put a 5 kg plate on your thighs and restart at 30 s. Build back to 60 s, then add 5 kg again.
 - **Form:** Back flat on the wall, thighs about parallel to the floor, knees above your ankles.
 - **Common mistakes:**
   - Hands pushing on your thighs.
@@ -125,6 +129,6 @@
 
 **Neck isometrics:** front, back, left, right. 2 rounds of 10-second holds each. Stop if it hurts.
 
-When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds, plyometric reps and hold times.
+When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds, jump and push-up reps (with box height or level) and hold times in seconds.
 
 <sub>Built from workout-log.csv (last logged session 2026-12-28) by scripts/build_plans.py. Do not edit by hand.</sub>

@@ -193,10 +193,20 @@ def exercise_block(title: str, row: str, form: str | None, mistakes: list[str] |
     return out
 
 
-def simple_block(name: str, detail: dict) -> list[str]:
-    """A plyometric or isometric exercise: fixed dose, no load progression."""
+def simple_block(name: str, detail: dict, log: dict[str, list[dict]]) -> list[str]:
+    """A plyometric or isometric exercise: dose, last time, and the rule for the next step."""
     d = detail[name]
-    out = [f"### {name}", f"- **Do:** {d['dose']}", f"- **Form:** {d['form']}", "- **Common mistakes:**"]
+    last = "no log yet"
+    if log.get(name):
+        date, sets = last_session(log[name])
+        parts = []
+        for r in sets:
+            load = num(r["load_kg"])
+            bits = [f"+{kg(load)} kg" if load else "", f"{r['reps']} reps" if r["reps"] else "", r["notes"].strip()]
+            parts.append(", ".join(b for b in bits if b) or "done")
+        last = f"{'; '.join(parts)} ({date})"
+    out = [f"### {name}", f"- **Do:** {d['dose']}", f"- **Last time:** {last}", f"- **Progress:** {d['progress']}",
+           f"- **Form:** {d['form']}", "- **Common mistakes:**"]
     return out + [f"  - {m}" for m in d["mistakes"]]
 
 
@@ -222,7 +232,7 @@ def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -
     ]
     if plan.get("plyometric"):
         lines += ["**Plyometric.** Right after the warm-up and before lifting, while you're fresh.", "",
-                  *simple_block(plan["plyometric"], program["block_detail"]), ""]
+                  *simple_block(plan["plyometric"], program["block_detail"], log), ""]
     lines += [
         "**2. Lifting.** One set per exercise (a 2nd is optional), or 2 where it says 2 sets, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, "
         "lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. "
@@ -247,10 +257,10 @@ def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -
     if plan.get("isometric"):
         lines += ["", "**Isometric.** Last, after the forearms."]
         for name in plan["isometric"]:
-            lines += ["", *simple_block(name, program["block_detail"])]
+            lines += ["", *simple_block(name, program["block_detail"], log)]
     if plan["neck"]:
         lines += ["", "**Neck isometrics:** front, back, left, right. 2 rounds of 10-second holds each. Stop if it hurts."]
-    extra = ", plyometric reps and hold times" if plan.get("plyometric") else ""
+    extra = ", jump and push-up reps (with box height or level) and hold times in seconds" if plan.get("plyometric") else ""
     lines += ["", f"When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds{extra}."]
     return "\n".join(lines) + "\n"
 

@@ -6,6 +6,8 @@
 
 ### Explosive push-up
 - **Do:** 3 sets × 5 reps, 1–2 min rest. Not to failure: stop the set when the reps slow down.
+- **Last time:** no log yet
+- **Progress:** All 15 reps fast, two sessions in a row: next level. 1) hands on a bench, 2) floor, fast, 3) hands leave the floor, 4) clap, 5) clap with feet on a low step.
 - **Form:** Hands slightly wider than your shoulders, body in one straight line. Lower under control, then push up as fast as you can. Hands leaving the floor or a clap is optional: start with fast normal push-ups, or hands on a bench if 5 fast reps are hard.
 - **Common mistakes:**
   - Hips sagging.
@@ -91,7 +93,9 @@
 **Isometric.** Last, after the forearms.
 
 ### Plank
-- **Do:** 2 holds × 45 s, 30–60 s rest.
+- **Do:** 2 holds × 45 s, 30–60 s rest. Longest useful hold: 60 s.
+- **Last time:** no log yet
+- **Progress:** Add about 5 s each session. Both holds reach 60 s with a flat back: add a 2.5 kg plate on your upper back (ask someone to place it) and restart at 30 s. Build back to 60 s, then add 2.5 kg again.
 - **Form:** Elbows under your shoulders, body straight from head to heels, abs and glutes tight. Keep breathing.
 - **Common mistakes:**
   - Hips sagging or sticking up.
@@ -99,11 +103,13 @@
 
 ### Side plank
 - **Do:** 2 holds × 30 s on each side.
+- **Last time:** no log yet
+- **Progress:** Add about 5 s each session. Both sides reach 45 s: lift the top leg and restart at 20 s. At 45 s again: hold a light dumbbell on your hip, 2.5 kg at a time.
 - **Form:** Elbow under your shoulder, feet stacked, hips high, body in one line.
 - **Common mistakes:**
   - Hips dropping.
   - Rolling your chest towards the floor.
 
-When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds, plyometric reps and hold times.
+When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds, jump and push-up reps (with box height or level) and hold times in seconds.
 
 <sub>Built from workout-log.csv (last logged session 2026-12-28) by scripts/build_plans.py. Do not edit by hand.</sub>

@@ -6,7 +6,9 @@
 
 ### Jump squat
 - **Do:** 3 sets × 5 reps, 1–2 min rest. Not to failure: stop the set when the jumps get lower.
-- **Form:** Bodyweight only, on the foam floor. Dip to about a half squat, jump as high as you can, land softly on the whole foot with bent knees, reset, then jump again. A box jump onto a stable box is fine instead: step down, don't jump down.
+- **Last time:** no log yet
+- **Progress:** All 15 jumps high with soft landings, two sessions in a row: hold a 2.5 kg dumbbell in each hand, then go up one dumbbell size at a time. If the jumps get clearly lower, go back down.
+- **Form:** On the foam floor. Dip to about a half squat, jump as high as you can, land softly on the whole foot with bent knees, reset, then jump again.
 - **Common mistakes:**
   - Landing with stiff, straight legs.
   - Knees caving in on landing.
@@ -117,6 +119,8 @@
 
 ### Wall sit
 - **Do:** 2 holds × 45 s, 60 s rest.
+- **Last time:** no log yet
+- **Progress:** Add about 5 s each session. Both holds reach 60 s: put a 5 kg plate on your thighs and restart at 30 s. Build back to 60 s, then add 5 kg again.
 - **Form:** Back flat on the wall, thighs about parallel to the floor, knees above your ankles.
 - **Common mistakes:**
   - Hands pushing on your thighs.
@@ -125,6 +129,6 @@
 
 **Neck isometrics:** front, back, left, right. 2 rounds of 10-second holds each. Stop if it hurts.
 
-When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds, plyometric reps and hold times.
+When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds, jump and push-up reps (with box height or level) and hold times in seconds.
 
 <sub>Built from workout-log.csv (last logged session 2026-12-28) by scripts/build_plans.py. Do not edit by hand.</sub>
