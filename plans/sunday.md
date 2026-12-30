@@ -15,7 +15,7 @@
   - Rushing the next jump before you are stable.
   - Jumping with sore shins or Achilles: skip the jumps that day.
 
-**2. Lifting.** One set per exercise (a 2nd is optional), or 2 where it says 2 sets, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and RDL stop at technical failure and the conventional deadlift 1 rep before failure, no partials.
+**2. Lifting.** One set per exercise (a 2nd is optional), or 2 where it says 2 sets, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and back extension bench stop at technical failure and the conventional deadlift 1 rep before failure, no partials.
 
 ### 1. Angled leg press
 - **Sets:** 1
@@ -29,17 +29,17 @@
   - Heels lifting off the plate.
   - Loading more weight and doing half reps.
 
-### 2. Romanian deadlift (barbell)
+### 2. Back extension bench
 - **Sets:** 1
-- **Weight:** **37.5 kg** (−2.5: only 6 reps last time)
-- **Last time:** 40 kg × 6, 27 Dec
-- **Form:** Start standing, knees slightly bent. Push your hips straight back, bar sliding down your thighs, back flat. Stop when the hamstrings are fully stretched, usually just below the knee, then drive the hips forward. Stop at technical failure; no partials.
+- **Weight:** **bodyweight** (aim for 15 clean reps, then add 2.5 kg)
+- **Last time:** no log yet
+- **Form:** 45° back extension bench (Harco). Face down, pads on your upper thighs just below the hip bones, ankles locked in, arms crossed on your chest. Bend down from the hips with your back flat, 2–3 s, until your hamstrings are stretched. Come up until your body is one straight line, squeeze your glutes, hold 1 s. Stop when you can't do another clean rep; no partials.
 - **Common mistakes:**
-  - Rounded back: you went too low or too heavy.
-  - Squatting it down by bending the knees more and more.
-  - Bar drifting away from your legs.
-  - Chasing the floor instead of the hamstring stretch.
-  - Leaning back at the top.
+  - Leaning back past straight at the top.
+  - Swinging up fast instead of lifting slowly.
+  - Rounding your back at the bottom.
+  - Pads too high, on your stomach or hip bones, so you can't bend at the hips.
+  - Holding a plate before you can do 15 clean reps without one.
 
 ### 3. Leg extension
 - **Sets:** 1

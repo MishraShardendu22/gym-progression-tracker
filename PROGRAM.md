@@ -9,7 +9,7 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 - **Load:** the heaviest load that allows 10+ clean reps.
 - **Lowering:** each rep goes down in 2–3 s, with a short pause in the stretch.
 - **Failure and partials:** go to failure, then keep doing half reps in the stretched half of the movement until you can't move the weight. This is called lengthened partials. Training at long muscle lengths grows muscle at least as well as full range alone (Wolf 2023 meta-analysis; Pedrosa 2022 leg extension; Kassiano 2023 calves).
-- **Exceptions:** Smith machine squat and barbell RDL stop at technical failure, with no partials. Conventional deadlift is 1 heavy set of 3–6 reps, stopping 1 rep before failure.
+- **Exceptions:** Smith machine squat and back extension bench stop at technical failure, with no partials. The back extension bench starts at bodyweight: at 15 clean reps, hold a 2.5 kg plate on your chest, then add 2.5 kg each time you reach 15 again. Conventional deadlift is 1 heavy set of 3–6 reps, stopping 1 rep before failure.
 - **Warm-up:** easy skipping only, 3 min, enough to feel warm. No warm-up sets.
 - Never move a missed workout to another day.
 
@@ -23,7 +23,7 @@ Six training days, **Wednesday is the only rest day**. Every muscle is trained t
 | **Thu** | Legs A + neck | Smith machine squat · Conventional deadlift · Seated leg curl · Leg extension · Smith calf raise · Tibialis raise · Plate-loaded ab crunch |
 | **Fri** | Chest + Back B | Smith bench · Pectoral fly · Pull-ups ×2 · Seated cable row |
 | **Sat** | Shoulders + Arms B | Cable lateral raise · Rear-delt fly · Overhead cable triceps extension · Machine preacher curl |
-| **Sun** | Legs B + neck | Angled leg press · Romanian deadlift (barbell) · Leg extension · Hip adduction · Hip abduction · Smith calf raise · Plate-loaded ab crunch |
+| **Sun** | Legs B + neck | Angled leg press · Back extension bench · Leg extension · Hip adduction · Hip abduction · Smith calf raise · Plate-loaded ab crunch |
 
 ## Every training day (Mon, Tue, Thu–Sun), in this order
 1. **Warm-up:** easy skipping, 3 min. This is on top of the skipping rounds after lifting.
@@ -79,8 +79,9 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Biceps | Incline DB curl (Tue), machine preacher curl (Sat) | Incline curls grew the biceps more; preacher curls grew the brachialis and brachioradialis more (2026 MRI study, PMID 42829982). |
 | Triceps | Overhead cable triceps extension ×2 | Overhead extensions grew the triceps about 40% more than pushdowns (Maeo 2023). |
 | Quads | Smith squat, angled leg press, leg extension ×2 | Deep squats grow quads, glutes and adductors more than half squats (Kubo 2019). Leg extension isolates the quads. |
-| Hamstrings | Seated leg curl (Thu), barbell RDL (Sun) | Seated curls grew hamstrings more than lying curls, 14% vs 9% (Maeo 2021). Stiff-leg deadlifts mainly grew the semimembranosus, knee-flexion (Nordic) work the semitendinosus (PMID 40586278), so both stay. |
-| Glutes, adductors | Squat, leg press, conventional deadlift, RDL, hip adduction | The adductors are a large part of the thigh and only get trained hard with deep squats or the machine. |
+| Hamstrings | Seated leg curl (Thu), back extension bench (Sun) | Seated curls grew hamstrings more than lying curls, 14% vs 9% (Maeo 2021). Stiff-leg deadlifts mainly grew the semimembranosus, knee-flexion (Nordic) work the semitendinosus (PMID 40586278), so a hip-hinge exercise stays next to the curl. Since 2026-12-30 that is the back extension bench: less load on the back than a barbell RDL. |
+| Glutes, adductors | Squat, leg press, conventional deadlift, back extension bench, hip adduction | The adductors are a large part of the thigh and only get trained hard with deep squats or the machine. |
+| Lower back | Conventional deadlift (Thu), back extension bench (Sun) | The bench trains the lower back directly without a heavy bar. |
 | Outer hips (gluteus medius, minimus) | Hip abduction | Squats, leg press and deadlifts mostly train the gluteus maximus; this is the only direct work for the side of the hip. |
 | Calves | Smith calf raise, standing, knees straight, ×2 (Thu, Sun) | Standing grew the gastrocnemius far more than seated (9–12% vs under 2%) and the soleus about the same (Kinoshita 2023), so seated is not needed. Bottom-half reps grew the medial gastrocnemius more than full range (Kassiano 2023). |
 | Shins | Tibialis raise (Thu) | Only direct work for the tibialis anterior. |
@@ -103,7 +104,8 @@ Every pick loads the muscle hard in its stretched position, which research links
 | Lat pulldown / seated row machine | Lat pulldown, seated cable row | not recorded |
 | Plate-loaded low row (chest pad) | Chest-supported low row | – |
 | Smith machine | Smith machine squat, Smith bench, Smith incline, Smith calf raise, Smith shrug | – |
-| Barbells | Conventional deadlift, barbell RDL | – |
+| Barbells | Conventional deadlift | – |
+| 45° back extension bench (Harco) | Back extension bench | – |
 | Leg extension / leg curl combo | Leg extension, seated leg curl | not recorded |
 | Plate-loaded angled leg press | Angled leg press | – |
 | Hip adductor / abductor machine | Hip adduction, hip abduction | – |

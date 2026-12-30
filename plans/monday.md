@@ -15,7 +15,7 @@
   - Elbows straight out to the sides.
   - Head dropping forward.
 
-**2. Lifting.** One set per exercise (a 2nd is optional), or 2 where it says 2 sets, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and RDL stop at technical failure and the conventional deadlift 1 rep before failure, no partials.
+**2. Lifting.** One set per exercise (a 2nd is optional), or 2 where it says 2 sets, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. Squat and back extension bench stop at technical failure and the conventional deadlift 1 rep before failure, no partials.
 
 ### 1. Smith incline
 - **Sets:** 1

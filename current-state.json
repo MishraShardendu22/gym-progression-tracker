@@ -7,13 +7,13 @@
     "thursday": "Legs A: Smith machine squat, Conventional deadlift, Seated leg curl, Leg extension, Smith calf raise, Tibialis raise, Plate-loaded ab crunch; box jumps before lifting, wall sit and neck isometrics last",
     "friday": "Chest + Back B: Smith bench, Pectoral fly, Pull-ups (2 sets), Seated cable row; normal push-ups before lifting, plank and side plank last",
     "saturday": "Shoulders + Arms B: Cable lateral raise, Rear-delt fly, Overhead cable triceps extension, Machine preacher curl",
-    "sunday": "Legs B: Angled leg press, Romanian deadlift (barbell), Leg extension, Hip adduction, Hip abduction, Smith calf raise, Plate-loaded ab crunch; jump squats before lifting, wall sit and neck isometrics last",
+    "sunday": "Legs B: Angled leg press, Back extension bench, Leg extension, Hip adduction, Hip abduction, Smith calf raise, Plate-loaded ab crunch; jump squats before lifting, wall sit and neck isometrics last",
     "every_day": "Every day except Wednesday: 3 min easy skipping warm-up, lifting, skipping (6×1 min week of 21 Dec, 6×2 min from 28 Dec, 7–8×3 min from 4 Jan; half on legs days), shadowboxing 2 rounds, bag work 2 rounds (no bag: shadowboxing 3–4 rounds), then wrist curl (Mon/Thu/Sat) or reverse wrist curl (Tue/Fri/Sun), 1 set to failure."
   },
   "fixed_exercises": {
     "default_working_sets": 1,
     "optional_second_set": true,
-    "failure_rule": "Every set to failure, then lengthened partials; Smith squat and barbell RDL stop at technical failure. Conventional deadlift: 3–6 reps, stop 1 rep before failure.",
+    "failure_rule": "Every set to failure, then lengthened partials; Smith squat and back extension bench stop at technical failure. Conventional deadlift: 3–6 reps, stop 1 rep before failure.",
     "lat_pulldown": {
       "days": [
         "Monday"
@@ -188,18 +188,6 @@
         }
       ],
       "status": "2026-12-29: 41.25 kg × 8 (reported as 37.5 + 3.75 kg), below the 10-rep load-PR threshold. Existing 33.75 kg × 10 load PR retained."
-    },
-    "barbell_romanian_deadlift": {
-      "total_load_kg": 40,
-      "latest_sets": [
-        {
-          "load_kg": 40,
-          "reps": 6,
-          "date": "2026-12-27",
-          "load_basis": "total"
-        }
-      ],
-      "status": "2026-12-27: barbell RDL 40 kg total × 6; stopped at technical limit to avoid injury."
     },
     "smith_machine_squat": {
       "latest_sets": [
@@ -573,8 +561,13 @@
       {
         "item": "Barbells",
         "exercises": [
-          "Conventional deadlift",
-          "Romanian deadlift (barbell)"
+          "Conventional deadlift"
+        ]
+      },
+      {
+        "item": "45° back extension bench (Harco)",
+        "exercises": [
+          "Back extension bench"
         ]
       },
       {
@@ -611,7 +604,7 @@
   "training_method": {
     "working_sets": "1 per exercise to failure, then lengthened partials; lat pulldown and pull-ups 2 sets, 2–3 min rest; optional 2nd set on the rest",
     "rep_rule": "Heaviest practical load allowing at least 10 clean reps, then continue to failure. 10 is a floor, not a cap.",
-    "failure_definition": "Next clean concentric rep impossible, then half reps in the stretched half until the weight won't move. Smith squat, barbell RDL and neck stop at technical failure.",
+    "failure_definition": "Next clean concentric rep impossible, then half reps in the stretched half until the weight won't move. Smith squat, back extension bench and neck stop at technical failure.",
     "next_session_load_rule": "Above 10 at failure: smallest practical increase. Below 10: hold or reduce. Exactly 10: hold unless trend supports increase.",
     "warm_up": "Easy skipping, 3 min, until warm.",
     "exercise_order": "Follow PROGRAM.md: warm-up, plyometric (Mon/Thu/Fri/Sun), lifting, skipping, shadowboxing, bag work, forearms, isometric holds (Mon/Thu/Fri/Sun); neck isometrics on Thursday and Sunday.",

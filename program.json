@@ -106,7 +106,7 @@
       "name": "Legs B",
       "exercises": [
         "Angled leg press",
-        "Romanian deadlift (barbell)",
+        "Back extension bench",
         "Leg extension",
         "Hip adduction",
         "Hip abduction",
@@ -225,7 +225,13 @@
     "pushups": "Push-up",
     "normal push-up": "Push-up",
     "normal push-ups": "Push-up",
-    "normal push ups": "Push-up"
+    "normal push ups": "Push-up",
+    "back extensions": "Back extension bench",
+    "45 degree back extension": "Back extension bench",
+    "45-degree back extension": "Back extension bench",
+    "roman chair": "Back extension bench",
+    "hyperextension": "Back extension bench",
+    "hyperextensions": "Back extension bench"
   },
   "alias_prefixes": {
     "lat pulldown": "Lat pulldown",
@@ -255,7 +261,7 @@
     "Machine preacher curl": "Life Fitness biceps / triceps machine, on the biceps curl side. Set the seat so the backs of your upper arms lie flat on the pad and your elbows line up with the machine's pivot. Lower in 2–3 s until the arms are almost straight.",
     "Smith machine squat": "Bar on the upper back, not the neck. Feet shoulder-width and slightly in front of the bar, toes slightly out. Breathe in, tighten your abs, go as deep as you can with a flat back, push through the whole foot. Safety stops just below your lowest position. Stop at technical failure; no partials.",
     "Conventional deadlift": "Bar over mid-foot, shins close to it. Hinge down, back flat, arms straight. Breathe in, tighten your abs, pull the slack out of the bar, then push the floor away. Bar stays against your legs. Stand tall, lower under control. 1 set of 3–6 reps, stop 1 rep before failure; no partials. Straps only when your grip fails first.",
-    "Romanian deadlift (barbell)": "Start standing, knees slightly bent. Push your hips straight back, bar sliding down your thighs, back flat. Stop when the hamstrings are fully stretched, usually just below the knee, then drive the hips forward. Stop at technical failure; no partials.",
+    "Back extension bench": "45° back extension bench (Harco). Face down, pads on your upper thighs just below the hip bones, ankles locked in, arms crossed on your chest. Bend down from the hips with your back flat, 2–3 s, until your hamstrings are stretched. Come up until your body is one straight line, squeeze your glutes, hold 1 s. Stop when you can't do another clean rep; no partials.",
     "Seated leg curl": "Leg extension / leg curl combo machine in curl mode. Knees lined up with the machine's pivot, thigh pad tight. Sit tall or lean slightly forward for more hamstring stretch. Curl all the way down, return in 2–3 s until the legs are almost straight. Seated beats lying for growth (Maeo 2021).",
     "Leg extension": "Knees lined up with the machine's pivot, pad just above the ankles. Lean back as far as the seat allows: that stretches the front of the thigh more. Straighten fully, hold 1 s, lower in 2–3 s to a deep bend. Partials go in the bottom (bent-knee) half.",
     "Angled leg press": "Feet shoulder-width in the middle of the plate, back and hips flat on the pad. Lower until your knees are deeply bent, push through the whole foot, stop just before the knees lock.",
@@ -373,12 +379,12 @@
       "Leaning back at the top: just stand straight.",
       "Grinding out a last ugly rep. Sharp pain, or pain or numbness down a leg: stop the session."
     ],
-    "Romanian deadlift (barbell)": [
-      "Rounded back: you went too low or too heavy.",
-      "Squatting it down by bending the knees more and more.",
-      "Bar drifting away from your legs.",
-      "Chasing the floor instead of the hamstring stretch.",
-      "Leaning back at the top."
+    "Back extension bench": [
+      "Leaning back past straight at the top.",
+      "Swinging up fast instead of lifting slowly.",
+      "Rounding your back at the bottom.",
+      "Pads too high, on your stomach or hip bones, so you can't bend at the hips.",
+      "Holding a plate before you can do 15 clean reps without one."
     ],
     "Seated leg curl": [
       "Thighs or hips lifting off the seat.",

@@ -13,7 +13,7 @@ The newest explicit user instruction wins.
 ## 1. Goal and method
 - **Goal:** maximum muscle growth and strength, both (user, 2026-12-29). On 2026-12-29 the user kept the lifting method as it is: don't propose more sets or lower reps for the lifts.
 - **Every exercise:** 1 working set to failure with clean technique, then lengthened partials (half reps in the stretched half) until the weight won't move. Lat pulldown and pull-ups: 2 working sets, 2–3 min rest. For the rest, 1 set is planned; the user sometimes adds one more when the first felt bad. Log it, judge by the best set, and keep the plan at 1 set.
-- **Exceptions:** Smith machine squat and barbell RDL stop at technical failure, with no partials. Conventional deadlift: 3–6 reps, stop 1 rep before failure.
+- **Exceptions:** Smith machine squat and back extension bench stop at technical failure, with no partials. Conventional deadlift: 3–6 reps, stop 1 rep before failure.
 - **Tempo:** lower each rep in 2–3 s, with a short pause in the stretch.
 - **Load selection:** use the heaviest practical load that allows at least 10 clean reps. For next time, judging by the best set of the session:
   - above 10 reps: smallest practical increase;

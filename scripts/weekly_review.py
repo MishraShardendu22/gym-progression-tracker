@@ -31,6 +31,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 IST = timezone(timedelta(hours=5, minutes=30))
 BODYWEIGHT_EX = {"Pull-ups", "Tibialis raise"}
+# Bodyweight exercises done with a plate later: rough body weight lifted (kg), so
+# sets with and without a plate can be compared.
+BODY_LOAD = {"Back extension bench": 30}
 NOT_LIFTS = {"Easy skipping", "Skipping", "Shadowboxing", "Bag work"}
 STEP_KCAL = 200
 
@@ -69,7 +72,9 @@ def scores(program: dict) -> dict[str, dict[date, float]]:
             if not reps or row.get("set_type", "working") not in ("working", ""):
                 continue
             load = num(row["load_kg"])
-            if ex in BODYWEIGHT_EX or row["load_basis"] == "bodyweight":
+            if ex in BODY_LOAD:
+                score = (BODY_LOAD[ex] + (load or 0)) * (1 + reps / 30)
+            elif ex in BODYWEIGHT_EX or row["load_basis"] == "bodyweight":
                 if row["load_basis"] == "added weight":
                     continue
                 score = reps

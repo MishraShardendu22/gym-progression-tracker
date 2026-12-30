@@ -599,3 +599,9 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Shoulder press setting 5: 33.75 kg × 6, below 10 reps; existing 26.25 kg × 10 load PR retained.
 - Incline dumbbell curl: 10 kg per dumbbell × 8, below 10 reps.
 - Warm-up, post-lifting skipping, shadowboxing, bag work and reverse wrist curl were not reported; no completion inferred.
+
+## Program change: 2026-12-30 (back extension bench replaces the barbell RDL)
+- **Sun:** the 45° back extension bench replaces the barbell RDL (user confirmed). On 27 Dec the user stopped the RDL at 40 kg × 6 to avoid injury; the bench trains the same hip hinge with much less load on the back. Trade-off: it is harder to load, so it may grow the hamstrings a bit less. The seated leg curl on Thursday stays.
+- Starts at bodyweight, 1 set, no partials. At 15 clean reps: hold a 2.5 kg plate, then add 2.5 kg each time 15 is reached.
+- Conventional deadlift on Thursday is unchanged. Barbell RDL log rows stay as they are; its record moved to `archive/`.
+- First session: Sunday 2027-01-03.

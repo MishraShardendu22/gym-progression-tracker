@@ -82,6 +82,20 @@ def fmt_sets(sets: list[dict], ex: str) -> str:
     return ", ".join(parts)
 
 
+# Bodyweight first, then a plate held on the chest: (reps that earn a plate, step in kg).
+PLATE = {"Back extension bench": (15, 2.5)}
+
+
+def plate_target(ex: str, sets: list[dict]) -> str:
+    goal, step = PLATE[ex]
+    top = max((num(r["load_kg"]) or 0 for r in sets), default=0)
+    reps = max((int(num(r["reps"]) or 0) for r in sets if (num(r["load_kg"]) or 0) == top), default=0)
+    if reps >= goal:
+        return f"**{kg(top + step)} kg plate on your chest** (you got {reps} reps)"
+    held = f"{kg(top)} kg plate" if top else "bodyweight"
+    return f"**{held}** (aim for {goal} clean reps, then add {kg(step)} kg)"
+
+
 # Heavy lifts use a low rep range instead of 10+.
 HEAVY = {"Conventional deadlift": (3, 6)}
 
@@ -136,6 +150,8 @@ def exercise_row(ex: str, log: dict[str, list[dict]], settings: dict[str, str], 
     setting = settings.get(ex, "–")
     if not rows and ex in BODYWEIGHT:
         return f"| {ex} | {setting} | no log yet | max clean reps | {SETS.get(ex, 1)} |"
+    if not rows and ex in PLATE:
+        return f"| {ex} | {setting} | no log yet | {plate_target(ex, [])} | {SETS.get(ex, 1)} |"
     if not rows:
         return f"| {ex} | {setting} | no log yet | pick a load for 10+ reps, report what you used | {SETS.get(ex, 1)} |"
     date, sets = last_session(rows)
@@ -144,6 +160,8 @@ def exercise_row(ex: str, log: dict[str, list[dict]], settings: dict[str, str], 
     if ex in BODYWEIGHT:
         best = max(int(num(r["reps"]) or 0) for r in rows)
         target = f"**max clean reps** (best {best})"
+    elif ex in PLATE:
+        target = plate_target(ex, sets)
     elif ex in FOREARM:
         load = max(num(r["load_kg"]) or 0 for r in sets)
         target = f"**{kg(load)} kg, 1 set to failure**"
@@ -237,7 +255,7 @@ def build_day(day: str, plan: dict, program: dict, log: dict, week: list[str]) -
     lines += [
         "**2. Lifting.** One set per exercise (a 2nd is optional), or 2 where it says 2 sets, with 2–3 min rest. Heaviest load you can do for 10+ clean reps, "
         "lower each rep in 2–3 s, go to failure, then keep doing half reps in the stretched half until you can't move it. "
-        "Squat and RDL stop at technical failure and the conventional deadlift 1 rep before failure, no partials.",
+        "Squat and back extension bench stop at technical failure and the conventional deadlift 1 rep before failure, no partials.",
     ]
     for i, e in enumerate(plan["exercises"], 1):
         lines += ["", *exercise_block(f"{i}. {e}", exercise_row(e, log, settings), cues.get(e), mistakes.get(e))]

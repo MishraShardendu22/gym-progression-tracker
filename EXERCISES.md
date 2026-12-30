@@ -1,6 +1,6 @@
 # Exercise Catalogue
 
-Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-29 (week starts Monday, Wednesday rest).
+Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-30 (week starts Monday, Wednesday rest).
 
 - Latest performance: [`current-state.json`](current-state.json).
 - PRs: [`personal-records.csv`](personal-records.csv).
@@ -24,7 +24,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-29
 | Seated leg curl | Leg curl | Leg extension / leg curl combo | machine stack | Thu |
 | Leg extension | – | Leg extension / leg curl combo | machine stack | Thu, Sun |
 | Conventional deadlift | Deadlift | Barbell | total | Thu |
-| Romanian deadlift (barbell) | Barbell RDL, RDL | Barbell | total | Sun |
+| Back extension bench | Back extensions, roman chair, hyperextension; from 2026-12-30 also a plain "back extension" | 45° back extension bench | bodyweight / added weight (plate) | Sun |
 | Smith calf raise | Smith machine calf raise; from 2026-12-26 also a plain "calf raise" | Smith machine + stable plate or step | total | Thu, Sun |
 | Tibialis raise | Tibialis raises | Wall | bodyweight | Thu |
 | Plate-loaded ab crunch | Abdominal oblique crunch, oblique crunch, ab crunch machine | Plate-loaded abdominal crunch machine | total | Thu, Sun |
@@ -52,5 +52,7 @@ Canonical exercise names to use in `workout-log.csv`. Program version 2026-12-29
 | Neck isometric (front/back/left/right) | – | None | – | Thu, Sun: 2 × 10-second holds per direction |
 
 Only these exercises are done now. Do not schedule, suggest or log any other exercise unless the user asks for it or reports it. Older names in `workout-log.csv` and `sessions/` are past sessions and stay as logged.
+
+Back extension bench is not the old "Back extension" (seated machine with a weight stack, last done 2026-12-09). Never log the bench under the old name.
 
 Pectoral fly and rear-delt fly are separate exercises on the same machine. Rows before 2026-12-08 labelled rear-delt fly are pectoral fly.

@@ -203,5 +203,17 @@
       }
     ],
     "status": "2026-12-25: 17.6 kg × 8, one working set. User called this straight-arm cable row; canonical name used. Below the 10-rep load-PR threshold."
+  },
+  "barbell_romanian_deadlift": {
+    "total_load_kg": 40,
+    "latest_sets": [
+      {
+        "load_kg": 40,
+        "reps": 6,
+        "date": "2026-12-27",
+        "load_basis": "total"
+      }
+    ],
+    "status": "2026-12-27: barbell RDL 40 kg total × 6; stopped at technical limit to avoid injury."
   }
 }
