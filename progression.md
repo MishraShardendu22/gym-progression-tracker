@@ -605,3 +605,12 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Starts at bodyweight, 1 set, no partials. At 15 clean reps: hold a 2.5 kg plate, then add 2.5 kg each time 15 is reached.
 - Conventional deadlift on Thursday is unchanged. Barbell RDL log rows stay as they are; its record moved to `archive/`.
 - First session: Sunday 2027-01-03.
+
+## Confirmed update: 2026-12-31 Thursday
+- Smith calf raise: 60 kg × 14, then 65 kg × 11. The 65 kg set is a new qualifying load PR; increase by the smallest practical increment next exposure.
+- Seated leg curl: 70 kg × 17, then 90 kg × 9. The 70 kg set is the best qualifying set; the 90 kg set is below the 10-rep threshold. Progress from the best qualifying set.
+- Smith machine squat: 35 kg × 2, then 20 kg × 1, 30 kg × 1, 35 kg × 1 and 40 kg × 1. All five sets retained; no qualifying load PR. Use a load that permits at least 10 clean reps next exposure.
+- Plate-loaded ab crunch: 10 kg × 5, below the 10-rep threshold; hold or reduce.
+- Leg extension: 70 kg × 9, below the 10-rep threshold; hold or reduce.
+- The reported “90 kg curl” is recorded as seated leg curl based on the Legs A session context.
+- Warm-up, box jumps, deadlift, skipping, boxing, wrist curl, wall sit and neck isometrics were not reported; no completion inferred.
