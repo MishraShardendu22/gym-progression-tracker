@@ -43,8 +43,8 @@
 
 ### 3. Leg extension
 - **Sets:** 1
-- **Weight:** **53.75 kg** (+3.75: you got 15 reps)
-- **Last time:** 50 kg × 15, 27 Dec
+- **Weight:** **70 kg** (same: aim for 10+)
+- **Last time:** 70 kg × 9, 31 Dec
 - **Form:** Knees lined up with the machine's pivot, pad just above the ankles. Lean back as far as the seat allows: that stretches the front of the thigh more. Straighten fully, hold 1 s, lower in 2–3 s to a deep bend. Partials go in the bottom (bent-knee) half.
 - **Common mistakes:**
   - Kicking the weight up with a swing.
@@ -76,8 +76,8 @@
 
 ### 6. Smith calf raise
 - **Sets:** 1
-- **Weight:** **62.5 kg** (+2.5: you got 19 reps)
-- **Last time:** 60 kg × 19, 27 Dec
+- **Weight:** **67.5 kg** (+2.5: you got 11 reps)
+- **Last time:** 60 kg × 14, 65 kg × 11, 31 Dec
 - **Form:** Bar on the upper back, balls of the feet on a stable plate or step so your heels can drop below it. Knees straight. Pause 2 s in the bottom stretch, rise as high as you can. Safety stops just below the lowest bar position. Partials in the bottom half (Kassiano 2023).
 - **Common mistakes:**
   - Bouncing out of the bottom: that strains the Achilles tendon.
@@ -88,8 +88,8 @@
 
 ### 7. Plate-loaded ab crunch
 - **Sets:** 1
-- **Weight:** **7.5 kg** (same: aim for 10+)
-- **Last time:** 7.5 kg × 10, 27 Dec
+- **Weight:** **7.5 kg** (−2.5: only 5 reps last time)
+- **Last time:** 10 kg × 5, 31 Dec
 - **Form:** Harco abdominal crunch machine. Breathe out and curl your ribs towards your hips, hold 1 s, return in 2–3 s until your abs stretch.
 - **Common mistakes:**
   - Pulling with your arms or neck.
@@ -131,4 +131,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds, jump and push-up reps (with box height or level) and hold times in seconds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-29) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2026-12-31) by scripts/build_plans.py. Do not edit by hand.</sub>
