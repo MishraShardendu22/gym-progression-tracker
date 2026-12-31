@@ -19,8 +19,8 @@
 
 ### 1. Angled leg press
 - **Sets:** 1
-- **Weight:** **67.5 kg** (+2.5: you got 19 reps)
-- **Last time:** 65 kg × 19, 27 Dec
+- **Weight:** **90 kg** (same: aim for 10+)
+- **Last time:** 90 kg × 9, 31 Dec
 - **Form:** Feet shoulder-width in the middle of the plate, back and hips flat on the pad. Lower until your knees are deeply bent, push through the whole foot, stop just before the knees lock.
 - **Common mistakes:**
   - Hips and lower back rolling off the pad at the bottom: stop a little higher.
