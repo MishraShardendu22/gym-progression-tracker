@@ -607,6 +607,7 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - First session: Sunday 2027-01-03.
 
 ## Confirmed update: 2026-12-31 Thursday
+- Angled leg press: 90 kg × 9, below the 10-rep load-PR threshold; existing 65 kg × 19 qualifying record retained.
 - Smith calf raise: 60 kg × 14, then 65 kg × 11. The 65 kg set is a new qualifying load PR; increase by the smallest practical increment next exposure.
 - Seated leg curl: 70 kg × 17, then 90 kg × 9. The 70 kg set is the best qualifying set; the 90 kg set is below the 10-rep threshold. Progress from the best qualifying set.
 - Smith machine squat: 35 kg × 2, then 20 kg × 1, 30 kg × 1, 35 kg × 1 and 40 kg × 1. All five sets retained; no qualifying load PR. Use a load that permits at least 10 clean reps next exposure.
