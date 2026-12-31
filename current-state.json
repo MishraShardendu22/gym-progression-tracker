@@ -294,13 +294,13 @@
     "angled_leg_press": {
       "latest_sets": [
         {
-          "load_kg": 65,
-          "reps": 19,
-          "date": "2026-12-27",
+          "load_kg": 90,
+          "reps": 9,
+          "date": "2026-12-31",
           "load_basis": "total"
         }
       ],
-      "status": "2026-12-27: angled leg press 65 kg total × 19; new qualifying load PR."
+      "status": "2026-12-31: angled leg press 90 kg total × 9; below the 10-rep load-PR threshold. Existing qualifying 65 kg × 19 record retained."
     },
     "seated_leg_curl": {
       "latest_sets": [
