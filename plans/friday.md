@@ -20,7 +20,7 @@
 ### 1. Smith bench
 - **Sets:** 1
 - **Weight:** **40 kg** (same: aim for 10+)
-- **Last time:** 35 kg × 9, 40 kg × 9, 25 Dec
+- **Last time:** 40 kg × 8, 1 Jan
 - **Form:** Flat bench, bar touching the lower chest, elbows about 45° from the body. Shoulder blades pulled back and down, feet flat. Lower for 2–3 s, press up. Safety stops: the bar can just touch your chest and go no lower. Stop at technical failure; no partials.
 - **Common mistakes:**
   - Bar coming down to the neck or collarbones.
@@ -102,4 +102,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds, jump and push-up reps (with box height or level) and hold times in seconds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-31) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2027-01-02) by scripts/build_plans.py. Do not edit by hand.</sub>

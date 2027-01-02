@@ -17,8 +17,8 @@
 
 ### 2. Rear-delt fly
 - **Sets:** 1
-- **Weight:** **41.25 kg** (same: aim for 10+)
-- **Last time:** 41.25 kg × 8, 29 Dec
+- **Weight:** **40 kg** (same: aim for 10+)
+- **Last time:** 40 kg × 8, 2 Jan
 - **Form:** Pec-fly machine reversed, chest on the pad, handles at shoulder height. Palms facing each other (more rear-delt activity than palms down, Schoenfeld 2013). Sweep your arms out and back, elbows slightly bent.
 - **Common mistakes:**
   - Squeezing the shoulder blades hard together, so the upper back takes over.
@@ -29,7 +29,7 @@
 ### 3. Overhead cable triceps extension
 - **Sets:** 1
 - **Weight:** **10 kg** (same: aim for 10+)
-- **Last time:** 12.5 kg × 5, 10 kg × 10, 29 Dec
+- **Last time:** 10 kg × 10, 2 Jan
 - **Form:** Rope, facing away from the pulley, elbows next to your head. Bend until the hands are behind your head, then straighten your arms fully. Grows triceps more than pushdowns (Maeo 2023).
 - **Common mistakes:**
   - Elbows flaring out wide or moving up and down.
@@ -39,8 +39,8 @@
 
 ### 4. Machine preacher curl
 - **Sets:** 1
-- **Weight:** **33.75 kg** (same: aim for 10+)
-- **Last time:** 33.75 kg × 8, 26 Dec
+- **Weight:** **41.25 kg** (+3.75: you got 11 reps)
+- **Last time:** 37.5 kg × 11, 2 Jan
 - **Form:** Life Fitness biceps / triceps machine, on the biceps curl side. Set the seat so the backs of your upper arms lie flat on the pad and your elbows line up with the machine's pivot. Lower in 2–3 s until the arms are almost straight.
 - **Common mistakes:**
   - Dropping or bouncing the weight at the bottom: that strains the biceps tendon.
@@ -68,4 +68,4 @@
 
 When done, send ChatGPT every set as `exercise: load × reps`, plus skipping and boxing rounds.
 
-<sub>Built from workout-log.csv (last logged session 2026-12-31) by scripts/build_plans.py. Do not edit by hand.</sub>
+<sub>Built from workout-log.csv (last logged session 2027-01-02) by scripts/build_plans.py. Do not edit by hand.</sub>
