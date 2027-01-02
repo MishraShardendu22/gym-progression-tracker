@@ -456,3 +456,7 @@ date,day,exercise,machine_setting,set_type,set_number,load_kg,load_basis,reps,ri
 2026-12-31,Thursday,Smith machine squat,,working,4,35,total,1,,
 2026-12-31,Thursday,Smith machine squat,,working,5,40,total,1,,
 2026-12-31,Thursday,Angled leg press,,working,1,90,total,9,,User-reported additional set.
+2027-01-01,Friday,Smith bench,,working,1,40,total,8,,
+2027-01-02,Saturday,Machine preacher curl,,working,1,37.5,machine stack,11,,
+2027-01-02,Saturday,Overhead cable triceps extension,,working,1,10,machine stack,10,,
+2027-01-02,Saturday,Rear-delt fly,,working,1,40,machine stack,8,,

@@ -615,3 +615,12 @@ Replaces the 2026-12-06, 2026-12-07 and 2026-12-09 splits. Full details are in P
 - Leg extension: 70 kg × 9, below the 10-rep threshold; hold or reduce.
 - The reported “90 kg curl” is recorded as seated leg curl based on the Legs A session context.
 - Warm-up, box jumps, deadlift, skipping, boxing, wrist curl, wall sit and neck isometrics were not reported; no completion inferred.
+
+## Confirmed update: 2027-01-01 Friday
+- Smith bench: 40 kg total × 8, below the 10-rep load-PR threshold; hold or reduce next exposure.
+- Other exercises were not included in this report.
+
+## Confirmed update: 2027-01-02 Saturday
+- Machine preacher curl: 37.5 kg machine stack × 11, new qualifying load PR; increase by the smallest practical increment next exposure.
+- Overhead cable triceps extension: 10 kg machine stack × 10; existing 12.5 kg × 20 performance and user-reported 15 kg PR remain higher.
+- Rear-delt fly: 40 kg machine stack × 8, below the 10-rep load-PR threshold; existing 33.75 kg × 10 qualifying record retained.
